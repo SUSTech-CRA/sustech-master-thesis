@@ -40,11 +40,15 @@ through LaTeX.
 
 \endpreamble
 
-% l3build unpacks the graduate class without the undergraduate template.
-\ifdefined\graduateonly
-  \def\ugclass{}
-\else
-  \def\ugclass{\file{undergraduate/\jobname-undergraduate.cls}{\from{\jobname.dtx}{undergraduate}}}
+% The graduate archive and l3build unpack directory omit undergraduate sources.
+\def\ugclass{}
+\newread\ugtemplate
+\ifdefined\graduateonly\else
+  \openin\ugtemplate=./undergraduate/main.tex\relax
+  \ifeof\ugtemplate\else
+    \def\ugclass{\file{undergraduate/\jobname-undergraduate.cls}{\from{\jobname.dtx}{undergraduate}}}
+  \fi
+  \closein\ugtemplate
 \fi
 
 \generate{\file{\jobname.cls}{\from{\jobname.dtx}{cls}}

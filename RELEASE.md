@@ -68,11 +68,15 @@ git diff --stat
 make doc test
 ```
 
-如需同时生成发布归档，可运行：
+在完整的 Git 工作树中运行以下命令，生成与发布流程相同的附件。打包脚本读取 Git 跟踪的文件和指定的生成文件，需使用 Python 3.9 或更高版本。
 
 ```shell
-make dist-github
+make dist VERSION=vX.Y.Z
 ```
+
+附件位于 `dist/vX.Y.Z/`。省略 `VERSION` 时使用 `dev-build` 文件名。开发版 CI 另在编译前运行 `test/update-dist.py --dev --sha` 写入提交标识。
+
+CI 在 TeX Live 容器内运行 `make dist-github`，再在宿主机运行 `python3 test/package-release.py <版本>`。本科中英文预览仅在发布构建中生成，不加入回归测试。
 
 ## 3. 提交并推送
 
@@ -97,8 +101,8 @@ git push origin vX.Y.Z
 
 推送 tag 后，Release 工作流会执行以下操作：
 
-1. 构建模板说明书、示例文档和 `sustechthesis.cls`；
-2. 生成版本压缩包；
+1. 构建两份文档类、模板说明书和中英文 PDF 预览；
+2. 分别打包本科、硕博和全部模板；
 3. 创建对应 tag 的 GitHub Release 草稿并上传构建产物。
 
 ## 5. 发布 GitHub Release
@@ -120,12 +124,12 @@ git push origin vX.Y.Z
 [`vA.B.C...vX.Y.Z`](https://github.com/SUSTech-CRA/sustech-master-thesis/compare/vA.B.C...vX.Y.Z)
 ```
 
-发布前确认以下附件齐全：
+推送到 `master` 时更新 `dev-latest`。推送版本标签时只更新对应的正式版草稿。两个渠道均应包含以下 17 个附件，其中 `<版本>` 为 `dev-build` 或 `vX.Y.Z`。
 
-- `sustechthesis.cls`；
-- `sustechthesis.pdf`；
-- 中文、英文及报告示例 PDF；
-- `sustech-thesis-vX.Y.Z.zip`。
+- 三个压缩包 `sustech-thesis-undergraduate-<版本>.zip`、`sustech-thesis-graduate-<版本>.zip`、`sustech-thesis-all-<版本>.zip`。
+- 两份文档类 `sustechthesis.cls` 和 `sustechthesis-undergraduate.cls`。
+- 本科预览 `sustechthesis-undergraduate-cn.pdf` 和 `sustechthesis-undergraduate-en.pdf`。
+- 硕博论文中英文预览、Biber 示例、三类报告的中英文预览，以及 `sustechthesis.pdf` 说明书，共 10 份 PDF。
 
 确认版本号、发布日期、正文和附件无误后，将草稿正式发布。
 

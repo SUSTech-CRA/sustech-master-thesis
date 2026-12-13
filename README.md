@@ -1,4 +1,4 @@
-# 南方科技大学研究生学位论文模板 sustechthesis (SUSTech Thesis Template for Graduate Students)
+# 南方科技大学本科及研究生学位论文模板 sustechthesis (SUSTech Thesis Template)
 
 [![Actions Status](https://github.com/SUSTech-CRA/sustech-master-thesis/actions/workflows/verify-compile.yml/badge.svg)](https://github.com/SUSTech-CRA/sustech-master-thesis/actions/workflows/verify-compile.yml)
 [![GitHub downloads](https://img.shields.io/github/downloads/SUSTech-CRA/sustech-master-thesis/total)](https://github.com/SUSTech-CRA/sustech-master-thesis/releases)
@@ -9,17 +9,20 @@
 
 ## 下载
 
-推荐下载 **[发布版](https://github.com/SUSTech-CRA/sustech-master-thesis/releases/latest)** 或 **[开发版-预构建](https://github.com/SUSTech-CRA/sustech-master-thesis/releases/tag/dev-latest)** 的模板，里面包括模板使用说明以及示例文档：
+从 [正式版](https://github.com/SUSTech-CRA/sustech-master-thesis/releases/latest) 或 [开发版预构建](https://github.com/SUSTech-CRA/sustech-master-thesis/releases/tag/dev-latest) 的 **Assets** 中选择一个压缩包。文件名中的 `<版本>` 对应正式版标签（如 `v1.5.1`）或 `dev-build`。
 
-* 模板使用说明（**sustechthesis.pdf**）
-* 学位论文示例文档（**sustechthesis-example.tex**）
-* 报告示例文档（**sustechthesis-example-report.tex**），包括开题报告、年度考核报告、专业学位研究生实践计划
+| 适用对象 | 压缩包 | 解压后的入口 |
+| --- | --- | --- |
+| 本科 | `sustech-thesis-undergraduate-<版本>.zip` | 根目录的 `main.tex`、`main_english.tex` 或 `.tmu` 文件 |
+| 硕博 | `sustech-thesis-graduate-<版本>.zip` | `sustechthesis-example.tex` 和 `sustechthesis-example-report.tex` |
+| 全部 | `sustech-thesis-all-<版本>.zip` | 硕博模板在根目录，本科模板在 `undergraduate/` |
 
-> 注：模板使用说明尚不完善，仅供参考。主要功能在 `sustech-setup.tex` 配置文件中已有注释说明。
+三个包均已包含对应的文档类，可以直接编译。GitHub 自动生成的 Source code 压缩包不含文档类，使用源码时请先[生成类文件](#开发版)。
 
-**发布版** 包含预生成的 `cls` 模板类文件和文档。**发布版** 一般会比 **开发版-预构建** 晚更新，如急需使用最新版可以使用 **开发版-预构建**。
+如需先看排版效果，可直接下载同一页面的 PDF。中文和英文示例分别以 `-cn.pdf` 和 `-en.pdf` 结尾。
 
-开发版仅供开发者和需要使用最新功能的高级 TeX 用户使用，不提供任何保证。开发版不含 `cls` 模板类文件，如需生成请参考[升级-开发版](#开发版)。
+* 本科论文预览为 `sustechthesis-undergraduate-cn.pdf` 和 `sustechthesis-undergraduate-en.pdf`。
+* 硕博论文预览为 `sustechthesis-example-cn.pdf` 和 `sustechthesis-example-en.pdf`，另有 Biber 示例、开题报告、年度考核报告、专业学位研究生实践计划和模板说明书 `sustechthesis.pdf`。
 
 下载途径：
 
@@ -46,8 +49,8 @@
 
 本科模板使用独立的文档类，无需修改根目录的 `sustech-setup.tex`。开发版预构建的本科和研究生示例封面均显示提交哈希的前 7 位，例如 `vABC1234.DEV.BUILD`。
 
-1. 在仓库根目录运行 `make cls` 或 `xetex sustechthesis.ins`，生成 `undergraduate/sustechthesis-undergraduate.cls`。
-2. 进入 `undergraduate/` 目录，运行 `latexmk main.tex` 编译中文示例，或运行 `latexmk main_english.tex` 编译英文示例。
+1. 使用源码时，在仓库根目录运行 `make cls` 或 `xetex sustechthesis.ins`。使用发布包时跳过此步。
+2. 在 `main.tex` 所在目录运行 `latexmk main.tex` 编译中文示例，或运行 `latexmk main_english.tex` 编译英文示例。
 
 ### 编译前的建议
 
@@ -231,7 +234,11 @@ docker run -it --rm \
 
 ### 发布版
 
-下载发布版的 zip 包，复制其中的 `sustechthesis.*` 开头的文件，覆盖现有项目内的旧文件即可（必须包括 `dtx`、`ins`、`cls`）。
+下载对应的发布包，保留自己的论文正文和配置文件。
+
+* 本科 LaTeX 模板更新 `main.tex` 所在目录中的 `sustechthesis-undergraduate.cls`。
+* 硕博模板更新根目录的 `sustechthesis.dtx`、`sustechthesis.ins` 和 `sustechthesis.cls`。
+* 使用全部模板包时，按上述目录分别更新。
 
 ### 开发版
 

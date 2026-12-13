@@ -1,6 +1,3 @@
-# FILE GENERATED WITH: npx ghat fregante/ghatemplates/action-release
-# SOURCE: https://github.com/fregante/ghatemplates
-
 name: Release
 
 on:
@@ -17,12 +14,13 @@ jobs:
   build_latex:
     runs-on: ubuntu-latest
     if: github.repository_owner == 'SUSTech-CRA'
+    env:
+      VERSION: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || 'dev-build' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v6
 
       - uses: actions/setup-python@v6
-        if: ${{ !startsWith(github.ref, 'refs/tags/v') }}
         with:
           python-version: '3.12'
 
@@ -36,34 +34,27 @@ jobs:
         with:
           args: make dist-github
 
-      - name: Archive Release
-        run: zip -r sustech-thesis-dev-build.zip . -x '*.git*' '*/node_modules/*' '.editorconfig' 'sustech-thesis-dev-build.zip'
+      - name: Package templates and previews
+        run: python3 test/package-release.py "$VERSION"
 
-      - name: Upload release artifact
-        uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@v7
         with:
-          name: 'sustech-thesis-dev-build'
-          path: 'sustech-thesis-dev-build.zip'
-
-      - name: Upload Pre-release artifact
-        uses: actions/upload-artifact@v7
-        with:
-          name: 'pre-release-artifacts_action_build'
-          path: |
-            sustechthesis.cls
-            sustechthesis.pdf
-            public-test/*.pdf
+          name: release-assets
+          path: dist/${{ env.VERSION }}/
+          if-no-files-found: error
 
   pre-release:
     name: "Pre Release"
     runs-on: "ubuntu-latest"
     needs: build_latex
-    if: github.event_name == 'push'
+    if: github.ref == 'refs/heads/master'
     permissions:
       contents: write
     steps:
       - uses: actions/download-artifact@v8
-        name: Download artifact
+        with:
+          name: release-assets
+          path: assets
 
       - name: Publish pre-release
         env:
@@ -77,10 +68,7 @@ jobs:
           fi
 
           gh release create dev-latest \
-            pre-release-artifacts_action_build/sustechthesis.cls \
-            pre-release-artifacts_action_build/sustechthesis.pdf \
-            pre-release-artifacts_action_build/public-test/*.pdf \
-            sustech-thesis-dev-build/sustech-thesis-dev-build.zip \
+            assets/*.zip assets/*.pdf assets/*.cls \
             --target "${GITHUB_SHA}" \
             --title "Dev Build（预发布）" \
             --prerelease \
@@ -95,27 +83,17 @@ jobs:
       contents: write
     steps:
       - uses: actions/download-artifact@v8
-        name: Download artifact
-
-      - name: Get the version
-        id: get_version
-        run: echo "version=${GITHUB_REF#refs/tags/}" >> "$GITHUB_OUTPUT"
-
-      - name: Rename artifact
-        run: cp sustech-thesis-dev-build/sustech-thesis-dev-build.zip sustech-thesis-dev-build/sustech-thesis-${{ steps.get_version.outputs.version }}.zip
+        with:
+          name: release-assets
+          path: assets
 
       - name: Create draft release
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          VERSION: ${{ steps.get_version.outputs.version }}
+          VERSION: ${{ github.ref_name }}
         run: |
-          assets=(
-            pre-release-artifacts_action_build/sustechthesis.cls
-            pre-release-artifacts_action_build/sustechthesis.pdf
-            pre-release-artifacts_action_build/public-test/*.pdf
-            "sustech-thesis-dev-build/sustech-thesis-${VERSION}.zip"
-          )
+          assets=(assets/*.zip assets/*.pdf assets/*.cls)
 
           if gh release view "${VERSION}" >/dev/null 2>&1; then
             gh release upload "${VERSION}" "${assets[@]}" --clobber

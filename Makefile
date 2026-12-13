@@ -5,7 +5,11 @@ THESIS  = sustechthesis-example
 REPORT  = sustechthesis-example-report
 
 SOURCES = $(PACKAGE).ins $(PACKAGE).dtx
-CLSFILE = dtx-style.sty $(PACKAGE).cls undergraduate/$(PACKAGE)-undergraduate.cls
+CLSFILE = dtx-style.sty $(PACKAGE).cls
+ifneq ($(wildcard undergraduate/main.tex),)
+CLSFILE += undergraduate/$(PACKAGE)-undergraduate.cls
+endif
+VERSION ?= dev-build
 
 LATEXMK = latexmk
 SHELL  := /bin/bash
@@ -18,7 +22,7 @@ else
 	RM = rm -f
 endif
 
-.PHONY: all all-dev clean cleanall thesis viewthesis report viewreport dist dist-github doc viewdoc cls test test-pdf test-regression test-portable wordcount FORCE_MAKE
+.PHONY: all all-dev clean cleanall thesis viewthesis report viewreport dist dist-github undergraduate-previews doc viewdoc cls test test-pdf test-regression test-portable wordcount FORCE_MAKE
 
 thesis: $(THESIS).pdf
 report: $(REPORT).pdf
@@ -34,12 +38,18 @@ $(CLSFILE): $(SOURCES)
 
 doc: $(PACKAGE).pdf
 
-dist-github: doc thesis test-portable test-pdf clean
+# Build undergraduate previews only for distribution, outside the test suite.
+undergraduate-previews: cls
+	mkdir -p public-test
+	cd undergraduate && $(LATEXMK) -outdir=build/release-cn main.tex
+	cd undergraduate && $(LATEXMK) -outdir=build/release-en main_english.tex
+	cp undergraduate/build/release-cn/main.pdf public-test/$(PACKAGE)-undergraduate-cn.pdf
+	cp undergraduate/build/release-en/main_english.pdf public-test/$(PACKAGE)-undergraduate-en.pdf
+
+dist-github: doc thesis test-portable test-pdf clean undergraduate-previews
 
 dist: dist-github
-	rm -rf dist/
-	mkdir -p dist/
-	zip -r dist/sustech-thesis-dev-build.zip . -x *.git* /*node_modules/* .editorconfig *dist/*
+	python3 test/package-release.py "$(VERSION)"
 
 $(PACKAGE).pdf: cls FORCE_MAKE
 	$(LATEXMK) $(PACKAGE).dtx
