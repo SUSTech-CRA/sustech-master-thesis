@@ -18,7 +18,7 @@ else
 	RM = rm -f
 endif
 
-.PHONY: all all-dev clean cleanall thesis viewthesis report viewreport dist dist-github doc viewdoc cls test wordcount FORCE_MAKE
+.PHONY: all all-dev clean cleanall thesis viewthesis report viewreport dist dist-github doc viewdoc cls test test-pdf test-regression test-portable wordcount FORCE_MAKE
 
 thesis: $(THESIS).pdf
 report: $(REPORT).pdf
@@ -34,7 +34,7 @@ $(CLSFILE): $(SOURCES)
 
 doc: $(PACKAGE).pdf
 
-dist-github: doc thesis test clean
+dist-github: doc thesis test-portable test-pdf clean
 
 dist: dist-github
 	rm -rf dist/
@@ -59,10 +59,20 @@ viewthesis: thesis
 viewreport: report
 	$(LATEXMK) -pv $(REPORT)
 
-test: cls FORCE_MAKE
+test: test-regression test-pdf
+
+test-regression:
+	l3build check
+
+# Full page traces depend on the TeX distribution and package versions.
+test-portable:
+	l3build check thesis english reports layout
+
+test-pdf: cls FORCE_MAKE
 	bash test/test.sh
 
 clean:
+	l3build clean
 	$(LATEXMK) -c $(PACKAGE).dtx $(THESIS) $(REPORT)
 	-@$(RM) -rf *.aux *.bbl *.blg
 	-@$(RM) -rf _minted-*

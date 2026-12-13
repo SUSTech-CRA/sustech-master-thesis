@@ -1,0 +1,16 @@
+\input regression-test.tex
+\documentclass[font=external,cjk-font=external]{sustechthesis}
+\begin{document}
+\makeatletter
+\START
+\TYPE{Defaults: \thu@degree, \thu@degree@type, \thu@doc@type, \thu@main@language}
+\TYPE{Labels: \figurename, \tablename, \listfigurename, \listtablename}
+\stepcounter{chapter}
+\stepcounter{figure}
+\stepcounter{table}
+\stepcounter{equation}
+\TYPE{Numbers: \thefigure, \thetable, \theequation}
+\stepcounter{chapter}
+\TYPE{Reset: \thefigure, \thetable, \theequation}
+\END
+\end{document}

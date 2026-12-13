@@ -1,0 +1,45 @@
+\input{regression-test.tex}
+\input{sustechthesis-log-test-config.tex}
+\documentclass[degree=doctor,language=chinese]{sustechthesis}
+
+\thusetup{
+  date         = {2020-12-20},
+  defense-date = {2020-12-20},
+}
+
+\begin{document}
+\START
+\showoutput
+
+\mainmatter
+
+\chapter{正文最后一章}
+
+正文内容。
+
+\backmatter
+\appendix
+
+\chapter{补充内容}
+
+附录是与论文内容密切相关、但编入正文又影响整篇论文编排的条理和逻辑性的资料。
+
+\section{图表示例}
+
+\subsection{表}
+
+\begin{table}[h]
+  \centering
+  \caption{附录中的表格}
+  \begin{tabular}{cccc}
+    \toprule
+    表头 1 & 表头 2 & 表头 3 & 表头 4 \\
+    \midrule
+    第 1 行 & & & \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\clearpage
+\OMIT
+\end{document}

@@ -1,0 +1,31 @@
+\input{regression-test.tex}
+\input{sustechthesis-log-test-config.tex}
+\documentclass[degree=doctor,language=chinese]{sustechthesis}
+
+\usepackage[backend=biber,style=gb7714-2015,gbalign=left]{biblatex}
+\addbibresource{refs.bib}
+
+\thusetup{
+  date         = {2020-12-20},
+  defense-date = {2020-12-20},
+}
+
+\begin{document}
+\START
+\showoutput
+
+\mainmatter
+
+\chapter{BibLaTeX}
+
+引用\citet{zhangkun1994}测试\par
+引用\citep{zhukezhen1973,dupont1974bone}测试\par
+引用\citep{zhengkaiqing1987,jiangxizhou1980,jianduju1994}测试\par
+
+\nocite{*}
+
+\printbibliography
+
+\clearpage
+\OMIT
+\end{document}

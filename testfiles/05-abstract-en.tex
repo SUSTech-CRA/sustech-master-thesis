@@ -1,0 +1,30 @@
+\input{regression-test.tex}
+\input{sustechthesis-log-test-config.tex}
+\documentclass[degree=doctor,language=chinese]{sustechthesis}
+
+\thusetup{
+  date         = {2020-12-20},
+  defense-date = {2020-12-20},
+}
+
+\begin{document}
+\START
+\showoutput
+
+\frontmatter
+
+\begin{abstract*}
+  The abstract is a highly condensed version of the research content and results of the thesis.
+  It should describe the problem studied and the purpose of the research, briefly introduce the
+  research methods and process, and summarize the research results and conclusions.
+
+  Keywords are used for indexing and should not exceed five terms.
+
+  \thusetup{
+    keywords* = {keyword 1, keyword 2, keyword 3, keyword 4, keyword 5},
+  }
+\end{abstract*}
+
+\clearpage
+\OMIT
+\end{document}
