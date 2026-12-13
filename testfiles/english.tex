@@ -1,0 +1,13 @@
+\input regression-test.tex
+\documentclass[degree=doctor,language=english,font=external,cjk-font=external]{sustechthesis}
+\makeatletter
+\input{report}
+\begin{document}
+\START
+\TYPE{Language: \thu@main@language}
+\TYPE{Contents: \contentsname, \listfigurename, \listtablename}
+\TYPE{Labels: \figurename, \tablename}
+\checkreport{proposal}
+\checkreport{progress}
+\END
+\end{document}

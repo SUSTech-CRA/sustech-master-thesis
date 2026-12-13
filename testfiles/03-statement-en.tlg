@@ -1,0 +1,1029 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(2)/m/n' will be
+(Font)              scaled to size 12.04628pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(2)/m/n' will be
+(Font)              scaled to size 8.79378pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(2)/m/n' will be
+(Font)              scaled to size 7.22777pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(3)/m/n' will be
+(Font)              scaled to size 12.0437pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(3)/m/n' will be
+(Font)              scaled to size 8.7919pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(3)/m/n' will be
+(Font)              scaled to size 7.22623pt on input line ....
+Completed box being shipped out [1]
+\vbox(710.18088+0.0)x439.87962
+.\hbox(0.0+0.0)x0.0
+..\kern -72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil
+...\kern -72.26999
+...\hbox(0.0+0.0)x0.0
+....\hbox(0.0+0.0)x0.0, shifted 845.04684
+.....\kern 0.0
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\hbox(0.0+0.0)x0.0, glue set 72.26999fil, shifted 72.26999
+.....\kern -72.26999
+.....\special{pdf:obj @pgfcolorspaces <<>>}
+.....\special{pdf:put @resources << /ColorSpace @pgfcolorspaces >>}
+.....\special{pdf:put @pgfcolorspaces <<  /pgfprgb [/Pattern /DeviceRGB]  >>}
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue -72.26997
+.\vbox(782.45085+0.0)x426.79135, shifted 13.08827
+..\vbox(76.82234+0.0)x426.79135, glue set 76.82234fil
+...\glue 0.0 plus 1.0fil
+...\hbox(0.0+0.0)x426.79135
+....\special{color push gray 0}
+....\hbox(0.0+0.0)x426.79135
+....\special{color pop}
+..\glue 8.5359
+..\glue(\lineskip) 0.0
+..\vbox(674.33032+0.0)x426.79135, glue set 16.22548fil
+...\write-{}
+...\special{color push gray 0}
+...\write-{}
+...\write-{}
+...\glue(\topskip) 12.0
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 20.12 plus -1.0
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\hbox(11.69212+0.19603)x426.79135, glue set 0.4674fil
+....\glue(\leftskip) 0.0 plus 1.0fil
+....\TU/arial(0)/b/n/16.06 DECLARATION
+....\glue 4.46198 plus 2.22874 minus 1.4888
+....\TU/arial(0)/b/n/16.06 OF
+....\glue 4.46198 plus 2.22874 minus 1.4888
+....\TU/arial(0)/b/n/16.06 ORIGINALITY
+....\glue 4.46198 plus 2.22874 minus 1.4888
+....\TU/arial(0)/b/n/16.06 AND
+....\glue 4.46198 plus 2.22874 minus 1.4888
+....\TU/arial(0)/b/n/16.06 AUTHORIZATION
+....\glue(\rightskip) 0.0 plus 1.0fil
+...\penalty 10150
+...\glue(\baselineskip) 8.18684
+...\hbox(11.69212+2.56425)x426.79135, glue set 0.13414fil
+....\glue(\leftskip) 0.0 plus 1.0fil
+....\TU/arial(0)/b/n/16.06 OF
+....\glue 4.46198 plus 2.22874 minus 1.4888
+....\TU/arial(0)/b/n/16.06 THESIS,
+....\glue 4.46198 plus 2.23099 minus 1.48732
+....\TU/arial(0)/b/n/16.06 SOUTHERN
+....\glue 4.46198 plus 2.22874 minus 1.4888
+....\TU/arial(0)/b/n/16.06 UNIVERSITY
+....\glue 4.46198 plus 2.22874 minus 1.4888
+....\TU/arial(0)/b/n/16.06 OF
+....\glue 4.46198 plus 2.22874 minus 1.4888
+....\TU/arial(0)/b/n/16.06 SCIENCE
+....\glue 4.46198 plus 2.22874 minus 1.4888
+....\TU/arial(0)/b/n/16.06 AND
+....\glue(\rightskip) 0.0 plus 1.0fil
+...\penalty 10150
+...\glue(\baselineskip) 5.81862
+...\hbox(11.69212+0.19603)x426.79135, glue set 156.73871fil
+....\glue(\leftskip) 0.0 plus 1.0fil
+....\TU/arial(0)/b/n/16.06 TECHNOLOGY
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 10000
+....\glue(\parfillskip) 0.0
+....\glue(\rightskip) 0.0 plus 1.0fil
+...\penalty 10000
+...\glue 36.135 plus -1.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\hbox(10.23059+2.95732)x426.79135, glue set 97.05093fil
+....\glue(\leftskip) 0.0 plus 1.0fil
+....\hbox(0.0+0.0)x0.0
+....\TU/arial(0)/b/n/14.05249 Declaration
+....\glue 3.90424 plus 1.95212 minus 1.3014
+....\TU/arial(0)/b/n/14.05249 of
+....\glue 3.90424 plus 1.95212 minus 1.3014
+....\TU/arial(0)/b/n/14.05249 Originality
+....\glue 3.90424 plus 1.95212 minus 1.3014
+....\TU/arial(0)/b/n/14.05249 of
+....\glue 3.90424 plus 1.95212 minus 1.3014
+....\TU/arial(0)/b/n/14.05249 Thesis
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 10000
+....\glue(\parfillskip) 0.0
+....\glue(\rightskip) 0.0 plus 1.0fil
+...\penalty 10000
+...\glue 6.02249
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 8.7544
+...\hbox(8.36328+2.59953)x426.79135, glue set 0.25052
+....\hbox(0.0+0.0)x24.09
+....\TU/times(0)/m/n/12.045 I
+....\glue 3.01125 plus 1.5041 minus 1.00473
+....\TU/times(0)/m/n/12.045 hereby
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 declare
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 that
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 this
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 thesis
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 is
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 my
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 own
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 original
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 work
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 under
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 guidance
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 of
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 my
+....\glue(\rightskip) 0.0
+...\penalty 10000
+...\glue(\baselineskip) 9.11218
+...\hbox(8.36328+2.59953)x426.79135, glue set 0.02846
+....\TU/times(0)/m/n/12.045 supervisor.
+....\glue 4.01498 plus 4.51685 minus 0.33458
+....\TU/times(0)/m/n/12.045 It
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 does
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 not
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 contain
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 any
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 research
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 results
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 that
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 others
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 have
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 published
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 or
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 written.
+....\glue(\rightskip) 0.0
+...\glue(\baselineskip) 9.11218
+...\hbox(8.36328+2.57602)x426.79135, glue set 0.63832
+....\TU/times(0)/m/n/12.045 All
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 sources
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 I
+....\glue 3.01125 plus 1.5041 minus 1.00473
+....\TU/times(0)/m/n/12.045 quoted
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 in
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 thesis
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 are
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 indicated
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 in
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 references
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 or
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 have
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 been
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 indicated
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 or
+....\glue(\rightskip) 0.0
+...\penalty 150
+...\glue(\baselineskip) 9.1357
+...\hbox(8.36328+2.59953)x426.79135, glue set 89.98627fil
+....\TU/times(0)/m/n/12.045 acknowledged.
+....\glue 4.01498 plus 4.51685 minus 0.33458
+....\TU/times(0)/m/n/12.045 I
+....\glue 3.01125 plus 1.5041 minus 1.00473
+....\TU/times(0)/m/n/12.045 shall
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 bear
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 legal
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 liabilities
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 of
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 above
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 statement.
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 12.045
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 3.99702
+...\hbox(13.47844+6.59654)x426.79135, glue set 111.71759fil
+....\hbox(0.0+0.0)x0.0
+....\hbox(13.47844+6.59654)x315.07376
+.....\mathon
+.....\vbox(13.47844+6.59654)x315.07376
+......\hbox(14.05243+6.02255)x315.07376
+.......\glue(\tabskip) 0.0
+.......\hbox(14.05243+6.02255)x276.98997
+........\rule(14.05243+6.02255)x0.0
+........\glue 6.0
+........\glue 0.00002
+........\glue 12.045
+........\glue 12.045
+........\hbox(8.36328+2.59953)x240.89996, glue set 191.39078fil
+.........\TU/times(0)/m/n/12.045 Signature:
+.........\kern -0.0002
+.........\kern 0.0002
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil
+........\glue 6.0
+.......\glue(\tabskip) 0.0
+.......\hbox(14.05243+6.02255)x38.08379
+........\glue 6.0
+........\glue 0.00002
+........\TU/times(0)/m/n/12.045 Date:
+........\glue 0.0 plus 1.0fil
+........\glue 6.0
+.......\glue(\tabskip) 0.0
+.....\mathoff
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -300
+...\glue 24.09
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 3.24786
+...\hbox(10.23059+0.16466)x426.79135, glue set 86.52528fil
+....\glue(\leftskip) 0.0 plus 1.0fil
+....\hbox(0.0+0.0)x0.0
+....\TU/arial(0)/b/n/14.05249 Declaration
+....\glue 3.90424 plus 1.95212 minus 1.3014
+....\TU/arial(0)/b/n/14.05249 of
+....\glue 3.90424 plus 1.95212 minus 1.3014
+....\TU/arial(0)/b/n/14.05249 Authorization
+....\glue 3.90424 plus 1.95212 minus 1.3014
+....\TU/arial(0)/b/n/14.05249 of
+....\glue 3.90424 plus 1.95212 minus 1.3014
+....\TU/arial(0)/b/n/14.05249 Thesis
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 10000
+....\glue(\parfillskip) 0.0
+....\glue(\rightskip) 0.0 plus 1.0fil
+...\penalty 10000
+...\glue 6.02249
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 11.54706
+...\hbox(8.36328+2.59953)x426.79135, glue set - 0.53825
+....\hbox(0.0+0.0)x24.09
+....\TU/times(0)/m/n/12.045 I
+....\glue 3.01125 plus 1.5041 minus 1.00473
+....\TU/times(0)/m/n/12.045 fully
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 understand
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 regulations
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 regarding
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 collection,
+....\glue 3.01125 plus 1.88202 minus 0.80298
+....\TU/times(0)/m/n/12.045 retention
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 and
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 use
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 of
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 thesis
+....\glue(\rightskip) 0.0
+...\penalty 10150
+...\glue(\baselineskip) 9.11218
+...\hbox(8.36328+2.59953)x426.79135, glue set 180.55113fil
+....\TU/times(0)/m/n/12.045 of
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 Southern
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 University
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 of
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 Science
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 and
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 Technology.
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0 plus 1.0
+...\glue 0.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 9.11218
+...\hbox(8.36328+2.59953)x426.79135, glue set 57.60156fil
+....\hbox(8.13979+0.16466)x39.14624
+.....\glue 30.11249
+.....\glue 0.0
+.....\glue -6.02249
+.....\hbox(8.13979+0.16466)x9.03375
+......\special{color push gray 0}
+......\penalty 10000
+......\TU/times(0)/m/n/12.045 1.
+......\kern -0.0002
+......\kern 0.0002
+......\glue 0.0 plus 1.0fil
+......\special{color pop}
+.....\glue 6.02249
+....\penalty 0
+....\TU/times(0)/m/n/12.045 Submit
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 electronic
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 version
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 of
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 thesis
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 as
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 required
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 by
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 University.
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 9.11218
+...\hbox(8.36328+2.59953)x426.79135, glue set 0.8876
+....\hbox(8.13979+0.16466)x39.14624
+.....\glue 30.11249
+.....\glue 0.0
+.....\glue -6.02249
+.....\hbox(8.13979+0.16466)x9.03375
+......\special{color push gray 0}
+......\penalty 10000
+......\TU/times(0)/m/n/12.045 2.
+......\kern -0.0002
+......\kern 0.0002
+......\glue 0.0 plus 1.0fil
+......\special{color pop}
+.....\glue 6.02249
+....\penalty 0
+....\TU/times(0)/m/n/12.045 The
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 University
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 has
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 right
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 to
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 retain
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 and
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 send
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 electronic
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 version
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 to
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 other
+....\glue(\rightskip) 0.0
+...\penalty 300
+...\glue(\baselineskip) 9.11218
+...\hbox(8.36328+2.59953)x426.79135, glue set 154.82028fil
+....\TU/times(0)/m/n/12.045 institutions
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 that
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 allow
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 thesis
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 to
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 be
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 read
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 by
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 public.
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 9.11218
+...\hbox(8.36328+2.59953)x426.79135, glue set - 0.33275
+....\hbox(8.13979+0.16466)x39.14624
+.....\glue 30.11249
+.....\glue 0.0
+.....\glue -6.02249
+.....\hbox(8.13979+0.16466)x9.03375
+......\special{color push gray 0}
+......\penalty 10000
+......\TU/times(0)/m/n/12.045 3.
+......\kern -0.0002
+......\kern 0.0002
+......\glue 0.0 plus 1.0fil
+......\special{color pop}
+.....\glue 6.02249
+....\penalty 0
+....\TU/times(0)/m/n/12.045 The
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 University
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 may
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 save
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 all
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 or
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 part
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 of
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 thesis
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 in
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 certain
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 databases
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 for
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 retrieval,
+....\glue(\rightskip) 0.0
+...\penalty 150
+...\glue(\baselineskip) 9.11218
+...\hbox(8.36328+2.59953)x426.79135, glue set 0.23206
+....\TU/times(0)/m/n/12.045 and
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 may
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 save
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 it
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 with
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 digital,
+....\glue 3.01125 plus 1.88202 minus 0.80298
+....\TU/times(0)/m/n/12.045 cloud
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 storage
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 or
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 other
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 methods
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 for
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 purpose
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 of
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 teaching
+....\glue(\rightskip) 0.0
+...\glue(\baselineskip) 9.11218
+...\hbox(8.36328+2.59953)x426.79135, glue set 0.74187
+....\TU/times(0)/m/n/12.045 and
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 scientific
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 research.
+....\glue 4.01498 plus 4.51685 minus 0.33458
+....\TU/times(0)/m/n/12.045 I
+....\glue 3.01125 plus 1.5041 minus 1.00473
+....\TU/times(0)/m/n/12.045 agree
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 that
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 full
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 text
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 of
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 thesis
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 can
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 be
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 viewed
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 online
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 or
+....\glue(\rightskip) 0.0
+...\penalty 150
+...\glue(\baselineskip) 9.11218
+...\hbox(8.36328+2.57602)x426.79135, glue set 231.1013fil
+....\TU/times(0)/m/n/12.045 downloaded
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 within
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 campus
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 network.
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0
+...\glue 0.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 8.27702
+...\hbox(9.22195+2.59953)x426.79135, glue set 0.10883
+....\hbox(9.22195+0.42345)x54.2025
+.....\glue 24.09
+.....\glue 0.0
+.....\glue 0.0
+.....\hbox(9.22195+0.42345)x30.1125
+......\special{color push gray 0}
+......\penalty 10000
+......\glue 6.82236 minus 5.08148
+......\rule(0.0+0.0)x-6.82236
+......\TU/SimSun.ttc(0)/m/n/12.045 （
+......\penalty 10000
+......\glue 0.0
+......\TU/times(0)/m/n/12.045 1
+......\penalty 10000
+......\TU/SimSun.ttc(0)/m/n/12.045 ）
+......\rule(0.0+0.0)x-6.82236
+......\kern 0.00041
+......\kern -0.00041
+......\kern -0.99623
+......\kern 0.99623
+......\glue 6.82236 minus 5.08148
+......\glue 0.0 plus 1.0fil
+......\special{color pop}
+.....\glue 0.0
+....\penalty 0
+....\TU/times(0)/m/n/12.045 I
+....\glue 3.01125 plus 1.5041 minus 1.00473
+....\TU/times(0)/m/n/12.045 agree
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 that
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 once
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 submitted,
+....\glue 3.01125 plus 1.88202 minus 0.80298
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 thesis
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 can
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 be
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 retrieved
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 online
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 and
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 first
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 16
+....\glue(\rightskip) 0.0
+...\penalty 300
+...\glue(\baselineskip) 9.11218
+...\hbox(8.36328+2.59953)x426.79135, glue set 190.64941fil
+....\TU/times(0)/m/n/12.045 pages
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 can
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 be
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 viewed
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 within
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 campus
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 network.
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 7.03806
+...\hbox(10.43741+2.59953)x426.79135, glue set 0.08282
+....\hbox(9.22195+0.42345)x54.2025
+.....\glue 24.09
+.....\glue 0.0
+.....\glue 0.0
+.....\hbox(9.22195+0.42345)x30.1125
+......\special{color push gray 0}
+......\penalty 10000
+......\glue 6.82236 minus 5.08148
+......\rule(0.0+0.0)x-6.82236
+......\TU/SimSun.ttc(0)/m/n/12.045 （
+......\penalty 10000
+......\glue 0.0
+......\TU/times(0)/m/n/12.045 2
+......\penalty 10000
+......\TU/SimSun.ttc(0)/m/n/12.045 ）
+......\rule(0.0+0.0)x-6.82236
+......\kern 0.00041
+......\kern -0.00041
+......\kern -0.99623
+......\kern 0.99623
+......\glue 6.82236 minus 5.08148
+......\glue 0.0 plus 1.0fil
+......\special{color pop}
+.....\glue 0.0
+....\penalty 0
+....\TU/times(0)/m/n/12.045 I
+....\glue 3.01125 plus 1.5041 minus 1.00473
+....\TU/times(0)/m/n/12.045 agree
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 that
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\hbox(12.84497+0.0)x12.84497, shifted 2.40756
+.....\glue 6.42249
+.....\hbox(0.0+0.0)x0.0, shifted -6.42249
+......\special{pdf:bcontent}
+......\special{pdf:code q }
+......\special{pdf:code 0 G }
+......\special{pdf:code 0 g }
+......\special{pdf:code 0.3985 w }
+......\hbox(0.0+0.0)x0.0
+.......\special{pdf:code q }
+.......\glue 0.0
+.......\hbox(0.0+0.0)x0.0
+........\hbox(0.0+0.0)x0.0
+.........\special{pdf:code q }
+.........\special{pdf:code 0.79701 w }
+.........\glue 0.0
+.........\glue 0.0
+.........\glue 0.0
+.........\glue 0.0
+.........\special{pdf:code q }
+.........\special{pdf:code 0.79701 w }
+.........\special{pdf:code -6.00006 -6.00006 12.00014 12.00014 re }
+.........\special{pdf:code S }
+.........\glue 0.0
+.........\special{pdf:code Q }
+.........\special{pdf:code q }
+.........\special{pdf:code q -1 0 0 -1 0 0 cm q}
+.........\special{pdf: econtent}
+.........\special{pdf: bcontent}
+.........\special{pdf:code -1 0 0 -1 0 0 cm}
+.........\special{pdf:code q}
+.........\special{pdf: econtent}
+.........\special{pdf:code 0 J [] 0 d}
+.........\special{pdf:bcolor [1]}
+.........\special{pdf:bcolor [0]}
+.........\special{pdf:btrans matrix 1.0 0.0 0.0 1.0 0.0 0.0}
+.........\hbox(0.0+0.0)x0.0
+..........\hbox(0.0+0.0)x0.0
+...........\special{pdf:code 0 G }
+...........\special{pdf:code 0 g }
+...........\hbox(0.0+0.0)x0.0
+...........\glue 0.0
+.........\special{pdf:etrans}
+.........\special{pdf:ecolor}
+.........\special{pdf:ecolor}
+.........\special{pdf: bcontent}
+.........\special{pdf:code Q Q Q}
+.........\special{pdf:code Q }
+.........\glue 0.0
+.........\glue 0.0
+.........\special{pdf:code Q }
+.......\glue 0.0
+.......\glue 0.0
+.......\special{pdf:code Q }
+.......\glue 0.0 plus 1.0fil minus 1.0fil
+......\special{pdf:code n }
+......\special{pdf:code Q }
+......\special{pdf:econtent}
+......\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 upon
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 submission/
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\hbox(12.84497+0.0)x12.84497, shifted 2.40756
+.....\glue 6.42249
+.....\hbox(0.0+0.0)x0.0, shifted -6.42249
+......\special{pdf:bcontent}
+......\special{pdf:code q }
+......\special{pdf:code 0 G }
+......\special{pdf:code 0 g }
+......\special{pdf:code 0.3985 w }
+......\hbox(0.0+0.0)x0.0
+.......\special{pdf:code q }
+.......\glue 0.0
+.......\hbox(0.0+0.0)x0.0
+........\hbox(0.0+0.0)x0.0
+.........\special{pdf:code q }
+.........\special{pdf:code 0.79701 w }
+.........\glue 0.0
+.........\glue 0.0
+.........\glue 0.0
+.........\glue 0.0
+.........\special{pdf:code q }
+.........\special{pdf:code 0.79701 w }
+.........\special{pdf:code -6.00006 -6.00006 12.00014 12.00014 re }
+.........\special{pdf:code S }
+.........\glue 0.0
+.........\special{pdf:code Q }
+.........\special{pdf:code q }
+.........\special{pdf:code q -1 0 0 -1 0 0 cm q}
+.........\special{pdf: econtent}
+.........\special{pdf: bcontent}
+.........\special{pdf:code -1 0 0 -1 0 0 cm}
+.........\special{pdf:code q}
+.........\special{pdf: econtent}
+.........\special{pdf:code 0 J [] 0 d}
+.........\special{pdf:bcolor [1]}
+.........\special{pdf:bcolor [0]}
+.........\special{pdf:btrans matrix 1.0 0.0 0.0 1.0 0.0 0.0}
+.........\hbox(0.0+0.0)x0.0
+..........\hbox(0.0+0.0)x0.0
+...........\special{pdf:code 0 G }
+...........\special{pdf:code 0 g }
+...........\hbox(0.0+0.0)x0.0
+...........\glue 0.0
+.........\special{pdf:etrans}
+.........\special{pdf:ecolor}
+.........\special{pdf:ecolor}
+.........\special{pdf: bcontent}
+.........\special{pdf:code Q Q Q}
+.........\special{pdf:code Q }
+.........\glue 0.0
+.........\glue 0.0
+.........\special{pdf:code Q }
+.......\glue 0.0
+.......\glue 0.0
+.......\special{pdf:code Q }
+.......\glue 0.0 plus 1.0fil minus 1.0fil
+......\special{pdf:code n }
+......\special{pdf:code Q }
+......\special{pdf:econtent}
+......\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 12
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 months
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 after
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 submission,
+....\glue 3.01125 plus 1.88202 minus 0.80298
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 full
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 text
+....\glue(\rightskip) 0.0
+...\penalty 300
+...\glue(\baselineskip) 9.11218
+...\hbox(8.36328+2.59953)x426.79135, glue set 145.48657fil
+....\TU/times(0)/m/n/12.045 of
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 thesis
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 can
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 be
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 viewed
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 and
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 downloaded
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 by
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 the
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 public.
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0
+...\penalty -51
+...\glue 0.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 9.11218
+...\hbox(8.36328+2.59953)x426.79135, glue set 105.66983fil
+....\hbox(8.13979+0.16466)x39.14624
+.....\glue 30.11249
+.....\glue 0.0
+.....\glue -6.02249
+.....\hbox(8.13979+0.16466)x9.03375
+......\special{color push gray 0}
+......\penalty 10000
+......\TU/times(0)/m/n/12.045 4.
+......\kern -0.0002
+......\kern 0.0002
+......\glue 0.0 plus 1.0fil
+......\special{color pop}
+.....\glue 6.02249
+....\penalty 0
+....\TU/times(0)/m/n/12.045 This
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 authorization
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 applies
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 to
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 decrypted
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 confidential
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 thesis.
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\lineskip) 1.0
+...\hbox(43.59091+36.70901)x426.79135, glue set 111.71759fil
+....\hbox(0.0+0.0)x0.0
+....\hbox(43.59091+36.70901)x315.07376
+.....\mathon
+.....\vbox(43.59091+36.70901)x315.07376
+......\hbox(28.10486+12.0451)x315.07376
+.......\glue(\tabskip) 0.0
+.......\hbox(28.10486+12.0451)x276.98997
+........\rule(28.10486+12.0451)x0.0
+........\glue 6.0
+........\glue 0.00002
+........\glue 12.045
+........\glue 12.045
+........\hbox(8.36328+2.59953)x240.89996, glue set 141.21114fil
+.........\TU/times(0)/m/n/12.045 Signature
+.........\glue 3.01125 plus 1.50562 minus 1.00374
+.........\TU/times(0)/m/n/12.045 of
+.........\glue 3.01125 plus 1.50562 minus 1.00374
+.........\TU/times(0)/m/n/12.045 Author:
+.........\kern -0.0002
+.........\kern 0.0002
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil
+........\glue 6.0
+.......\glue(\tabskip) 0.0
+.......\hbox(28.10486+12.0451)x38.08379
+........\glue 6.0
+........\glue 0.00002
+........\TU/times(0)/m/n/12.045 Date:
+........\glue 0.0 plus 1.0fil
+........\glue 6.0
+.......\glue(\tabskip) 0.0
+......\glue(\lineskip) 0.0
+......\hbox(28.10486+12.0451)x315.07376
+.......\glue(\tabskip) 0.0
+.......\hbox(28.10486+12.0451)x276.98997
+........\rule(28.10486+12.0451)x0.0
+........\glue 6.0
+........\glue 0.00002
+........\glue 12.045
+........\glue 12.045
+........\hbox(8.36328+2.59953)x240.89996, glue set 123.14365fil
+.........\TU/times(0)/m/n/12.045 Signature
+.........\glue 3.01125 plus 1.50562 minus 1.00374
+.........\TU/times(0)/m/n/12.045 of
+.........\glue 3.01125 plus 1.50562 minus 1.00374
+.........\TU/times(0)/m/n/12.045 Supervisor:
+.........\kern -0.0002
+.........\kern 0.0002
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil
+........\glue 6.0
+.......\glue(\tabskip) 0.0
+.......\hbox(28.10486+12.0451)x38.08379
+........\glue 6.0
+........\glue 0.00002
+........\TU/times(0)/m/n/12.045 Date:
+........\glue 0.0 plus 1.0fil
+........\glue 6.0
+.......\glue(\tabskip) 0.0
+.....\mathoff
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue -6.0
+...\glue 0.0 plus 1.0fil
+...\glue 0.0
+...\glue 0.0 plus 0.0001fil
+..\glue(\baselineskip) 22.76228
+..\hbox(0.0+0.0)x426.79135
+...\special{color push gray 0}
+...\hbox(0.0+0.0)x426.79135
+...\special{color pop}
+.\kern -710.18088
+.\hbox(0.0+0.0)x0.0
+..\kern -72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil
+...\kern -72.26999
+...\hbox(0.0+0.0)x0.0
+....\hbox(0.0+0.0)x0.0, shifted 845.04684
+.....\kern 0.0
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\kern 710.18088
+.\kern 0.0

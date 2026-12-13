@@ -1,0 +1,57 @@
+\input{regression-test.tex}
+\input{sustechthesis-log-test-config.tex}
+\documentclass[degree=doctor,language=chinese]{sustechthesis}
+
+\thusetup{
+  date         = {2020-12-20},
+  defense-date = {2020-12-20},
+}
+
+\begin{document}
+\START
+\showoutput
+
+\mainmatter
+
+\chapter{正文排版}
+
+\section{段落与脚注}
+
+本章测试正文排版。脚注处序号“①，……，⑩”的字体是“正文”，不是“上标”。\footnote{%
+  脚注的段落格式为：单倍行距，段前空 0 磅，段后空 0 磅，悬挂缩进 1.5 字符。
+}
+
+如果章标题过长需要分行书写的话，则第一行段前空 24 磅，段后空 0 磅。
+
+\section{公式}
+
+\begin{equation}
+  E = m c^2
+  \label{eq:emc}
+\end{equation}
+
+式~\eqref{eq:emc} 是质能方程。
+
+\section{图表}
+
+\begin{figure}[h]
+  \centering
+  \rule{1cm}{1cm}
+  \caption{图序与图题置于图的下方}
+\end{figure}
+
+\begin{table}[h]
+  \centering
+  \caption{表序与表题置于表的上方}
+  \begin{tabular}{cccc}
+    \toprule
+    表头 1 & 表头 2 & 表头 3 & 表头 4 \\
+    \midrule
+    第 1 行 & & & \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\clearpage
+\OMIT
+\end{document}

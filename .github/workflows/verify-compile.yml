@@ -3,6 +3,44 @@ name: Verify and sync
 on: [push, pull_request]
 
 jobs:
+  regression:
+    name: Full l3build regression (TeX Live 2025)
+    runs-on: ubuntu-latest
+    container: texlive/texlive:TL2025-historic
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Check all regression cases
+        shell: bash
+        run: make test-regression 2>&1 | tee regression.log
+
+      - name: Collect failed cases
+        if: failure()
+        shell: bash
+        run: |
+          mkdir -p regression-failures
+          shopt -s globstar nullglob
+          for diff in build/test*/**/*.diff; do
+            stem=${diff%.diff}
+            base=${stem%.xetex}
+            for file in "$diff" "$stem.log" "$base.log" "$base.blg"; do
+              if [[ -f "$file" ]]; then
+                cp --parents "$file" regression-failures/
+              fi
+            done
+          done
+
+      - name: Upload regression diagnostics
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: l3build-failures-TL2025
+          retention-days: 14
+          path: |
+            regression.log
+            regression-failures/
+            build/unpacked/*.log
+
   build_latex:
     runs-on: ubuntu-latest
     strategy:
@@ -29,7 +67,7 @@ jobs:
         run: python test/update-dist.py --dev --sha ${GITHUB_SHA}
 
       - name: run texlive docker container
-        run: make doc test
+        run: make doc test-portable test-pdf
 
       - name: Publish PDF as actions assets
         uses: actions/upload-artifact@v7

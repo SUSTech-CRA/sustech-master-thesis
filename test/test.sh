@@ -1,38 +1,39 @@
-#!/bin/zsh
-set -x
+#!/usr/bin/env bash
+set -ex
 
-SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )"
-RT_DIR="$( dirname "${SCRIPT_DIR}" )"
-mkdir "$RT_DIR/public-test"
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+mkdir -p public-test
 
-# 生成中文预览
-python3 "$RT_DIR/test/test-files.py" --recipe 1
-make
-cp "$RT_DIR/sustechthesis-example.pdf" "$RT_DIR/public-test/sustechthesis-example-cn.pdf"
-python3 "$RT_DIR/test/test-files.py" --recipe 1 --undo
+# 在子 shell 中注册恢复操作，编译失败时也还原示例文件。
+preview() (
+  recipe=$1
+  target=$2
+  name=$3
+  lang=$4
+  source=sustechthesis-example
+  if [[ $target == report ]]; then
+    source+=-report
+  fi
 
-# 生成英文预览
-python3 "$RT_DIR/test/test-files.py" --recipe 2
-make
-cp "$RT_DIR/sustechthesis-example.pdf" "$RT_DIR/public-test/sustechthesis-example-en.pdf"
-python3 "$RT_DIR/test/test-files.py" --recipe 2 --undo
+  trap 'python3 test/test-files.py --recipe "$recipe" --undo' EXIT
+  python3 test/test-files.py --recipe "$recipe" --lang "$lang"
+  make "$target"
+  cp "$source.pdf" "public-test/$source-$name.pdf"
+)
 
-# 生成biber预览
-# BibTeX 生成的 .bbl 会导致 biblatex 报错
-rm -f "$RT_DIR/sustechthesis-example.bbl"
-python3 "$RT_DIR/test/test-files.py" --recipe 3
-make
-cp "$RT_DIR/sustechthesis-example.pdf" "$RT_DIR/public-test/sustechthesis-example-biber.pdf"
-python3 "$RT_DIR/test/test-files.py" --recipe 3 --undo
+# 切换 BibTeX 和 Biber 时，旧的 latexmk 依赖记录可能重新生成不兼容的 .bbl。
+reset_bibliography() {
+  rm -f sustechthesis-example.{aux,bbl,bcf,fdb_latexmk,run.xml}
+}
 
-# 生成报告预览（中英文）
+reset_bibliography
+preview 1 thesis cn cn
+preview 2 thesis en en
+reset_bibliography
+preview 3 thesis biber cn
+
 for report in 4:progress 5:proposal 6:practice; do
-  recipe="${report%%:*}"
-  name="${report#*:}"
   for lang in cn en; do
-    python3 "$RT_DIR/test/test-files.py" --recipe "$recipe" --lang "$lang"
-    make report
-    cp "$RT_DIR/sustechthesis-example-report.pdf" "$RT_DIR/public-test/sustechthesis-example-report-$name-$lang.pdf"
-    python3 "$RT_DIR/test/test-files.py" --recipe "$recipe" --undo
+    preview "${report%%:*}" report "${report#*:}-$lang" "$lang"
   done
 done

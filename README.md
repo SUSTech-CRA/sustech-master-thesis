@@ -86,8 +86,62 @@
 * `make clean`      删除示例文件的中间文件（不含 pdf）
 * `make cleanall`   删除示例文件的中间文件和 pdf
 * `make wordcount`  论文字数统计
-* `make doc`        生成文档
+* `make doc`        生成文档，也可用 `l3build doc` 在 `build/doc/` 中编译并将生成的 `sustechthesis.pdf` 复制到仓库根目录
 * `make cls`        仅生成 cls 模板类文件
+* `make test` 依次运行日志回归测试和 PDF 编译测试
+* `make test-regression` 仅运行日志回归测试，等价于 `l3build check`
+* `make test-portable` 运行跨版本的配置、编号、报告字段和版面尺寸检查
+* `make test-pdf` 仅编译中英文论文、Biber 论文和三类中英文报告，结果保存在 `public-test/`
+
+### 维护回归测试
+
+在仓库根目录运行 `l3build check`。测试从 `sustechthesis.dtx` 提取模板类，
+用 XeLaTeX 和仓库内的字体编译各用例，并与同名的 `.tlg` 基准比较。
+完整检查还需要 BibTeX、Biber 和 biblatex-gb7714-2015。
+PDF 测试需要 Bash、Make、Python 3 和 latexmk，运行时会临时修改示例文件。
+
+| 用例 | 检查内容 |
+| --- | --- |
+| `thesis`、`english`、`reports`、`layout` | 默认选项、语言、报告字段、跨章编号、字号、行距、页边距、页码 |
+| `01-title-page/` | 硕博论文、中英文、学术和专业学位封面，三类报告封面 |
+| `02` 至 `05` | 评阅人及答辩委员会、中英文原创性声明与授权说明、中英文摘要和关键词 |
+| `06` 至 `09` | 目录、图表清单、符号表、章节、脚注、公式与图表交叉引用 |
+| `10-bibtex/`、`10-biblatex/` | BibTeX 顺序编码制与著者出版年制、Biber 顺序编码制的引用与文献表 |
+| `11` 至 `14` | 附录、致谢、个人简历、双面打印时的页眉页脚 |
+
+排版用例用 `\showoutput` 记录 TeX 输出的页面盒子、字体和间距。宏包升级可能
+改变这些记录。GitHub Actions 在固定的 `texlive/texlive:TL2025-historic`
+容器中运行完整回归，多版本矩阵和发布流程运行 `make test-portable` 和
+`make test-pdf`。本地运行 `make test` 可同时检查完整排版基准和 PDF。
+
+本地失败时查看 `build/test/` 或 `build/test-testfiles/config-*/` 下的差异文件。
+完整回归任务失败时，在 GitHub Actions 对应运行页面的 **Artifacts** 区域下载
+`l3build-failures-TL2025`（保留 14 天）。其中包含运行日志、解包日志，以及有差异的用例的
+`.diff`、编译日志和文献处理日志（如有）。若编译在生成差异前中断，先查看 `regression.log`。
+
+沿用 [ThuThesis](https://github.com/tuna/thuthesis) 的约定，用 `.tex` 作为输入。
+单独检查时，多轮编译和子目录用例需指定配置。例如：
+
+```sh
+l3build check layout
+l3build check -c testfiles/config-title-page 01-title-page-master-academic-chinese
+l3build check -c testfiles/config-crossref 07-figures-tables
+l3build check -c testfiles/config-bibtex 10-bibtex-author-year
+l3build check -c testfiles/config-biblatex 10-biblatex-numeric
+```
+
+新增用例时，可参照 `testfiles/layout.tex` 用 `\TYPE` 输出具体数值，或参照
+`testfiles/14-page-style.tex` 记录整页排版。确认变更符合预期后，将上面对应命令的
+`check` 换成 `save` 更新单个基准。审阅差异，重新运行 `l3build check`，并将输入和基准一起提交。
+
+也可以使用 Bash 脚本自动选择配置。无参数或传入 `all` 会重写所有基准，
+建议优先指定单个用例或分组。可选分组有 `main`、`title-page`、`crossref`、`bibtex` 和 `biblatex`。
+
+```sh
+bash testfiles/save.sh 09-main
+bash testfiles/save.sh title-page
+bash testfiles/save.sh all
+```
 
 ### 使用 Docker 编译
 
