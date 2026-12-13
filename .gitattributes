@@ -2,3 +2,6 @@
 testfiles/**/*.tlg whitespace=-blank-at-eol
 testfiles/save.sh text eol=lf
 test/test.sh text eol=lf
+
+# Preserve the original Liii STEM document across platforms.
+*.tmu -text whitespace=-blank-at-eol

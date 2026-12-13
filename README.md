@@ -34,7 +34,17 @@
 
 ### 本科毕业论文
 
-[本科模板](undergraduate/) 引自 `sustechthesis` v1.4.0，使用独立的文档类，无需修改根目录的 `sustech-setup.tex`。开发版预构建的本科和研究生示例封面均显示提交哈希的前 7 位，例如 `vABC1234.DEV.BUILD`。
+[本科模板](undergraduate/) 引自 [sustechthesis v1.4.0](https://github.com/iydon/sustechthesis/tree/v1.4.0)。可按编辑工具选择以下模板。
+
+#### Liii STEM 模板
+
+安装 [Liii STEM](https://www.liiistem.cn/install.html) 后，打开 [`SUSTech-thesis-undergraduate-v20260308.tmu`](undergraduate/SUSTech-thesis-undergraduate-v20260308.tmu) 即可编辑论文，并在软件内直接导出 PDF。
+
+详细操作请参考 [Liii STEM 官方文档](https://liiistem.cn/docs/welcome.html)。如遇问题，可加入[南科大墨干/Liii STEM 社区（QQ群 775378763）](https://qm.qq.com/q/uY6BssNdkW) 反馈。
+
+#### LaTeX 模板
+
+本科模板使用独立的文档类，无需修改根目录的 `sustech-setup.tex`。开发版预构建的本科和研究生示例封面均显示提交哈希的前 7 位，例如 `vABC1234.DEV.BUILD`。
 
 1. 在仓库根目录运行 `make cls` 或 `xetex sustechthesis.ins`，生成 `undergraduate/sustechthesis-undergraduate.cls`。
 2. 进入 `undergraduate/` 目录，运行 `latexmk main.tex` 编译中文示例，或运行 `latexmk main_english.tex` 编译英文示例。
