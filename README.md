@@ -121,25 +121,31 @@
 4. `latexmk -c` 清理编译生成的辅助文件；
 
 ### 使用 Makefile 编译
-* `make undergraduate` 编译本科中英文论文，其他本科命令见[本科毕业论文](#本科毕业论文)
-* `make` 或 `make graduate` 默认编译硕博论文
-* `make thesis` 是 `make graduate` 的别名
-* `make report`     生成报告
-* `make all` 编译当前包内的全部论文示例。源码和全部包包含硕博论文及本科中英文论文，独立包只编译本包的论文。
-* `make all-dev` 等同于 `make doc all`，编译模板说明书和全部论文示例。报告需另用 `make report` 编译。
-* `make doc thesis` 等同于 `make doc graduate`，只编译模板说明书和硕博论文。
-* `make clean`      清理硕博和本科示例的中间文件，保留 PDF
-* `make cleanall`   同时删除生成的示例 PDF、文档类和发布产物
-* `make wordcount`  论文字数统计
-* `make doc`        生成文档，也可用 `l3build doc` 在 `build/doc/` 中编译并将生成的 `sustechthesis.pdf` 复制到仓库根目录
-* `make cls`        在根目录生成研究生文档类，在 `undergraduate/` 目录生成本科文档类
-* `make test` 依次运行日志回归测试和 PDF 编译测试
-* `make test-regression` 仅运行日志回归测试，等价于 `l3build check`
-* `make test-portable` 运行跨版本的配置、编号、报告字段和版面尺寸检查
-* `make graduate-previews` 编译硕博中英文论文、Biber 示例和三类中英文报告，结果保存在 `public-test/`
-* `make undergraduate-previews` 编译本科中英文论文，结果保存在 `public-test/`
 
-日常 CI 在每个 TeX Live 版本下编译本科中英文示例，PDF 随硕博示例一起上传到 GitHub Actions。只有硕博模板参与下方的 `.tlg` 回归测试。
+在仓库根目录运行以下命令。默认编译硕博论文。本科独立包的命令见[本科毕业论文](#本科毕业论文)。
+
+| 用途 | 常用命令 | 其他写法 |
+| --- | --- | --- |
+| 硕博论文（默认） | `make` | `make graduate`、`make thesis` |
+| 本科中英文论文 | `make undergraduate` | |
+| 全部论文示例 | `make all` | |
+| 硕博报告 | `make report` | |
+| 模板说明书 | `make doc` | `l3build doc` |
+| 说明书和硕博论文 | `make doc graduate` | `make doc thesis` |
+| 说明书和全部论文示例 | `make all-dev` | `make doc all` |
+| 生成本科和硕博文档类 | `make cls` | `xetex sustechthesis.ins` |
+| 统计硕博论文字数 | `make wordcount` | |
+| 硕博预览（中英文论文、Biber 示例和三类中英文报告） | `make graduate-previews` | `make test-pdf` |
+| 本科预览（中英文论文） | `make undergraduate-previews` | |
+| 硕博回归测试和 PDF 编译测试 | `make test` | |
+| 仅运行硕博日志回归测试 | `make test-regression` | `l3build check` |
+| 跨版本检查配置、编号、报告字段和版面尺寸 | `make test-portable` | |
+| 清理中间文件，保留 PDF | `make clean` | |
+| 同时删除生成的 PDF、文档类和发布产物 | `make cleanall` | |
+
+`make all` 和 `make all-dev` 编译当前包内的全部论文，报告需单独运行 `make report`。两组预览 PDF 均保存在 `public-test/`。
+
+`make cls` 将硕博文档类生成在根目录，本科文档类生成在 `undergraduate/`。`l3build doc` 在 `build/doc/` 中编译说明书，再将 `sustechthesis.pdf` 复制到根目录。
 
 ### 维护回归测试
 
