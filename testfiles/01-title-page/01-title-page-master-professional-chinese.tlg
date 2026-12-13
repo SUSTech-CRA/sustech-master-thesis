@@ -110,7 +110,7 @@ Completed box being shipped out [1]
 ...\special{color push gray 0}
 ...\write-{}
 ...\glue(\topskip) 0.0
-...\hbox(19.66722+2.25842)x426.79135, glue set 139.62006fil
+...\hbox(19.66722+2.25842)x426.79135, glue set 139.62007fil
 ....\glue(\leftskip) 0.0 plus 1.0fil
 ....\hbox(0.0+0.0)x0.0
 .....\glue 0.0
@@ -137,6 +137,7 @@ Completed box being shipped out [1]
 ....\kern 0.00017
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\penalty 10000
+....\glue -0.00002
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0
 ....\glue(\rightskip) 0.0 plus 1.0fil
@@ -167,8 +168,6 @@ Completed box being shipped out [1]
 ....\TU/SimHei.ttf(0)/m/n/22.08249 论
 ....\glue 0.0 plus 1.7239
 ....\TU/SimHei.ttf(0)/m/n/22.08249 文
-....\kern -0.00018
-....\kern 0.00018
 ....\glue 5.52063 plus 2.76031 minus 1.84021
 ....\TU/times(0)/m/n/22.08249 L
 ....\kern -0.0002
@@ -276,12 +275,11 @@ Completed box being shipped out [1]
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\lineskip) 1.0
-...\hbox(34.52106+24.19821)x426.79135, glue set 16.57271fil
+...\hbox(32.80022+25.91905)x426.79135, glue set 16.57271fil
 ....\glue(\leftskip) 0.0 plus 1.0fil
 ....\hbox(0.0+0.0)x0.0
-....\hbox(34.52106+24.19821)x393.64595
-.....\mathon
-.....\vbox(34.52106+24.19821)x393.64595
+....\hbox(32.80022+25.91905)x393.64595
+.....\vbox(32.80022+25.91905)x393.64595
 ......\hbox(20.55165+8.80798)x393.64595
 .......\glue(\tabskip) 0.0
 .......\hbox(20.55165+8.80798)x205.85672
@@ -300,6 +298,8 @@ Completed box being shipped out [1]
 ...........\TU/SimSun.ttc(1)/m/n/18.06749 生
 ...........\kern -0.00017
 ...........\kern 0.00017
+..........\kern -0.00017
+..........\kern 0.00017
 ..........\penalty 10000
 ..........\rule(0.0+8.80798)x0.0
 ..........\penalty 10000
@@ -313,6 +313,7 @@ Completed box being shipped out [1]
 ........\kern -0.99649
 ........\kern 0.99649
 ........\glue 13.19774 minus 10.9393
+........\penalty 0
 .......\glue(\tabskip) 0.0
 .......\hbox(20.55165+8.80798)x187.78923
 ........\glue 0.0 plus 1.0fil
@@ -354,6 +355,8 @@ Completed box being shipped out [1]
 ...........\TU/SimSun.ttc(1)/m/n/18.06749 师
 ...........\kern -0.00017
 ...........\kern 0.00017
+..........\kern -0.00017
+..........\kern 0.00017
 ..........\penalty 10000
 ..........\rule(0.0+8.80798)x0.0
 ..........\penalty 10000
@@ -367,6 +370,7 @@ Completed box being shipped out [1]
 ........\kern -0.99649
 ........\kern 0.99649
 ........\glue 13.19774 minus 10.9393
+........\penalty 0
 .......\glue(\tabskip) 0.0
 .......\hbox(20.55165+8.80798)x187.78923
 ........\glue 0.0 plus 1.0fil
@@ -399,7 +403,6 @@ Completed box being shipped out [1]
 ..........\glue(\parfillskip) 0.0 plus 1.0fil
 ..........\glue(\rightskip) 0.0
 .......\glue(\tabskip) 0.0
-.....\mathoff
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0
 ....\glue(\rightskip) 0.0 plus 1.0fil
@@ -503,7 +506,7 @@ Completed box being shipped out [2]
 ....\special{color pop}
 ..\glue 8.5359
 ..\glue(\lineskip) 0.0
-..\vbox(617.4248+0.0)x0.0, glue set 605.36017fil
+..\vbox(617.4248+0.0)x0.0, glue set 605.36014fil
 ...\write-{}
 ...\glue(\topskip) 12.0
 ...\hbox(0.0+0.0)x0.0
@@ -666,7 +669,7 @@ Completed box being shipped out [3]
 ..\vbox(674.33032+0.0)x426.79135, glue set 156.59239fill
 ...\write-{}
 ...\glue(\topskip) 0.0
-...\hbox(23.01407+16.13217)x426.79135, glue set 195.59554fill
+...\hbox(23.0137+16.13254)x426.79135, glue set 195.59554fill
 ....\glue(\leftskip) 0.0 plus 1.0fil
 ....\hbox(0.0+0.0)x0.0
 .....\glue 0.0
@@ -677,9 +680,8 @@ Completed box being shipped out [3]
 ......\special{color pop}
 .....\glue 6.0
 ....\penalty 0
-....\hbox(23.01407+16.13217)x140.85829
-.....\mathon
-.....\vbox(23.01407+16.13217)x140.85829
+....\hbox(23.0137+16.13254)x140.85829
+.....\vbox(23.0137+16.13254)x140.85829
 ......\hbox(13.70113+5.872)x140.85829
 .......\glue(\tabskip) 0.0
 .......\hbox(13.70113+5.872)x96.36
@@ -709,6 +711,7 @@ Completed box being shipped out [3]
 ........\kern -0.99649
 ........\kern 0.99649
 ........\glue 8.7985 minus 7.29286
+........\penalty 0
 .......\glue(\tabskip) 0.0
 .......\hbox(13.70113+5.872)x44.49829
 ........\glue 0.00002
@@ -747,6 +750,7 @@ Completed box being shipped out [3]
 ........\kern -0.99649
 ........\kern 0.99649
 ........\glue 8.7985 minus 7.29286
+........\penalty 0
 .......\glue(\tabskip) 0.0
 .......\hbox(13.70113+5.872)x44.49829, glue set 22.4197fil
 ........\glue 0.00002
@@ -755,11 +759,9 @@ Completed box being shipped out [3]
 ........\kern 0.0002
 ........\glue 0.0 plus 1.0fil
 .......\glue(\tabskip) 0.0
-.....\mathoff
 ....\glue 0.0 plus 1.0fill
-....\hbox(23.01407+16.13217)x90.33752
-.....\mathon
-.....\vbox(23.01407+16.13217)x90.33752
+....\hbox(23.0137+16.13254)x90.33752
+.....\vbox(23.0137+16.13254)x90.33752
 ......\hbox(13.70113+5.872)x90.33752
 .......\glue(\tabskip) 0.0
 .......\hbox(13.70113+5.872)x60.225
@@ -783,6 +785,7 @@ Completed box being shipped out [3]
 ........\kern -0.99649
 ........\kern 0.99649
 ........\glue 8.7985 minus 7.29286
+........\penalty 0
 .......\glue(\tabskip) 0.0
 .......\hbox(13.70113+5.872)x30.11252
 ........\glue 0.00002
@@ -811,6 +814,7 @@ Completed box being shipped out [3]
 ........\kern -0.99649
 ........\kern 0.99649
 ........\glue 8.7985 minus 7.29286
+........\penalty 0
 .......\glue(\tabskip) 0.0
 .......\hbox(13.70113+5.872)x30.11252, glue set 6.0225fil
 ........\glue 0.00002
@@ -821,7 +825,6 @@ Completed box being shipped out [3]
 ........\kern 0.00017
 ........\glue 0.0 plus 1.0fil
 .......\glue(\tabskip) 0.0
-.....\mathoff
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0
 ....\glue(\rightskip) 0.0 plus 1.0fil
@@ -886,8 +889,6 @@ Completed box being shipped out [3]
 ....\TU/SimHei.ttf(0)/m/n/22.08249 论
 ....\glue 0.0 plus 1.7239
 ....\TU/SimHei.ttf(0)/m/n/22.08249 文
-....\kern -0.00018
-....\kern 0.00018
 ....\glue 5.52063 plus 2.76031 minus 1.84021
 ....\TU/times(0)/m/n/22.08249 L
 ....\kern -0.0002
@@ -942,12 +943,11 @@ Completed box being shipped out [3]
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\lineskip) 1.0
-...\hbox(86.22162+78.19272)x426.79135, glue set 17.07458fil
+...\hbox(85.64775+78.76659)x426.79135, glue set 17.07458fil
 ....\glue(\leftskip) 0.0 plus 1.0fil
 ....\hbox(0.0+0.0)x0.0
-....\hbox(86.22162+78.19272)x389.63095
-.....\mathon
-.....\vbox(86.22162+78.19272)x389.63095
+....\hbox(85.64775+78.76659)x389.63095
+.....\vbox(85.64775+78.76659)x389.63095
 ......\hbox(19.1816+8.2208)x389.63095
 .......\glue(\tabskip) 0.0
 .......\hbox(19.1816+8.2208)x201.84172
@@ -970,6 +970,8 @@ Completed box being shipped out [3]
 ...........\TU/SimHei.ttf(0)/m/n/14.05249 人
 ...........\kern -0.00017
 ...........\kern 0.00017
+..........\kern -0.00017
+..........\kern 0.00017
 ..........\penalty 10000
 ..........\rule(0.0+8.2208)x0.0
 ..........\penalty 10000
@@ -983,6 +985,7 @@ Completed box being shipped out [3]
 ........\kern -0.99649
 ........\kern 0.99649
 ........\glue 10.26491 minus 8.50835
+........\penalty 0
 .......\glue(\tabskip) 0.0
 .......\hbox(19.1816+8.2208)x187.78923
 ........\glue 0.0 plus 1.0fil
@@ -1024,6 +1027,8 @@ Completed box being shipped out [3]
 ...........\TU/SimHei.ttf(0)/m/n/14.05249 师
 ...........\kern -0.00017
 ...........\kern 0.00017
+..........\kern -0.00017
+..........\kern 0.00017
 ..........\penalty 10000
 ..........\rule(0.0+8.2208)x0.0
 ..........\penalty 10000
@@ -1037,6 +1042,7 @@ Completed box being shipped out [3]
 ........\kern -0.99649
 ........\kern 0.99649
 ........\glue 10.26491 minus 8.50835
+........\penalty 0
 .......\glue(\tabskip) 0.0
 .......\hbox(19.1816+8.2208)x187.78923
 ........\glue 0.0 plus 1.0fil
@@ -1090,6 +1096,8 @@ Completed box being shipped out [3]
 ...........\TU/SimHei.ttf(0)/m/n/14.05249 别
 ...........\kern -0.00017
 ...........\kern 0.00017
+..........\kern -0.00017
+..........\kern 0.00017
 ..........\penalty 10000
 ..........\rule(0.0+8.2208)x0.0
 ..........\penalty 10000
@@ -1103,6 +1111,7 @@ Completed box being shipped out [3]
 ........\kern -0.99649
 ........\kern 0.99649
 ........\glue 10.26491 minus 8.50835
+........\penalty 0
 .......\glue(\tabskip) 0.0
 .......\hbox(19.1816+8.2208)x187.78923
 ........\glue 0.0 plus 1.0fil
@@ -1154,6 +1163,8 @@ Completed box being shipped out [3]
 ...........\TU/SimHei.ttf(0)/m/n/14.05249 期
 ...........\kern -0.00017
 ...........\kern 0.00017
+..........\kern -0.00017
+..........\kern 0.00017
 ..........\penalty 10000
 ..........\rule(0.0+8.2208)x0.0
 ..........\penalty 10000
@@ -1167,6 +1178,7 @@ Completed box being shipped out [3]
 ........\kern -0.99649
 ........\kern 0.99649
 ........\glue 10.26491 minus 8.50835
+........\penalty 0
 .......\glue(\tabskip) 0.0
 .......\hbox(19.1816+8.2208)x187.78923
 ........\glue 0.0 plus 1.0fil
@@ -1210,6 +1222,8 @@ Completed box being shipped out [3]
 ...........\TU/SimHei.ttf(0)/m/n/14.05249 位
 ...........\kern -0.00017
 ...........\kern 0.00017
+..........\kern -0.00017
+..........\kern 0.00017
 ..........\penalty 10000
 ..........\rule(0.0+8.2208)x0.0
 ..........\penalty 10000
@@ -1223,6 +1237,7 @@ Completed box being shipped out [3]
 ........\kern -0.99649
 ........\kern 0.99649
 ........\glue 10.26491 minus 8.50835
+........\penalty 0
 .......\glue(\tabskip) 0.0
 .......\hbox(19.1816+8.2208)x187.78923
 ........\glue 0.0 plus 1.0fil
@@ -1280,6 +1295,8 @@ Completed box being shipped out [3]
 ...........\TU/SimHei.ttf(0)/m/n/14.05249 位
 ...........\kern -0.00017
 ...........\kern 0.00017
+..........\kern -0.00017
+..........\kern 0.00017
 ..........\penalty 10000
 ..........\rule(0.0+8.2208)x0.0
 ..........\penalty 10000
@@ -1293,6 +1310,7 @@ Completed box being shipped out [3]
 ........\kern -0.99649
 ........\kern 0.99649
 ........\glue 10.26491 minus 8.50835
+........\penalty 0
 .......\glue(\tabskip) 0.0
 .......\hbox(19.1816+8.2208)x187.78923
 ........\glue 0.0 plus 1.0fil
@@ -1319,9 +1337,9 @@ Completed box being shipped out [3]
 ..........\glue(\parfillskip) 0.0 plus 1.0fil
 ..........\glue(\rightskip) 0.0
 .......\glue(\tabskip) 0.0
-.....\mathoff
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\penalty 10000
+....\glue -0.00002
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0
 ....\glue(\rightskip) 0.0 plus 1.0fil
@@ -1616,7 +1634,7 @@ Completed box being shipped out [5]
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 13.08649
-...\hbox(11.15103+3.46606)x426.79135, glue set 141.1492fil
+...\hbox(11.15103+3.46606)x426.79135, glue set 141.14922fil
 ....\glue(\leftskip) 0.0 plus 1.0fil
 ....\hbox(0.0+0.0)x0.0
 ....\TU/times(0)/m/n/16.06 Master
@@ -1664,16 +1682,15 @@ Completed box being shipped out [5]
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\lineskip) 1.0
-...\hbox(18.00243+77.88321)x426.79135
+...\hbox(17.14182+78.74382)x426.79135
 ....\glue(\leftskip) 0.0 plus 1.0fil
 ....\hbox(0.0+0.0)x0.0
-....\vbox(18.00243+77.88321)x426.79135, glue set 68.48318fil
-.....\hbox(18.00243+9.40002)x426.79135, glue set 87.09802fil
+....\vbox(17.14182+78.74382)x426.79135, glue set 68.48318fil
+.....\hbox(17.14182+10.26064)x426.79135, glue set 87.09802fil
 ......\glue(\leftskip) 0.0 plus 1.0fil
 ......\hbox(0.0+0.0)x0.0
-......\hbox(18.00243+9.40002)x252.59532
-.......\mathon
-.......\vbox(18.00243+9.40002)x252.59532
+......\hbox(17.14182+10.26064)x252.59532
+.......\vbox(17.14182+10.26064)x252.59532
 ........\hbox(19.18164+8.22081)x252.59532
 .........\glue(\tabskip) 0.0
 .........\hbox(19.18164+8.22081)x91.44049
@@ -1702,7 +1719,6 @@ Completed box being shipped out [5]
 ..........\glue 0.0 plus 1.0fil
 ..........\glue 6.0
 .........\glue(\tabskip) 0.0
-.......\mathoff
 ......\penalty 10000
 ......\glue(\parfillskip) 0.0
 ......\glue(\rightskip) 0.0 plus 1.0fil

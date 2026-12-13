@@ -510,6 +510,7 @@ Completed box being shipped out [1]
 ......\kern -0.99649
 ......\kern 0.99649
 ......\glue 8.23389 minus 5.97545
+......\penalty 0
 ......\glue 0.0 plus 1.0fil
 ......\special{color pop}
 .....\glue 0.0

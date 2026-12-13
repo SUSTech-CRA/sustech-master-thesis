@@ -431,13 +431,12 @@ Completed box being shipped out [1]
 ...\glue 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 5.3262
-...\hbox(13.47844+6.59654)x426.79135, glue set 170.68985fil
+...\glue(\baselineskip) 5.32657
+...\hbox(13.47807+6.59691)x426.79135, glue set 161.89136fil
 ....\hbox(0.0+0.0)x0.0
-....\hbox(13.47844+6.59654)x256.1015
-.....\mathon
-.....\vbox(13.47844+6.59654)x256.1015
-......\hbox(14.05243+6.02255)x256.1015
+....\hbox(13.47807+6.59691)x264.9
+.....\vbox(13.47807+6.59691)x264.9
+......\hbox(14.05243+6.02255)x264.9
 .......\glue(\tabskip) 0.0
 .......\hbox(14.05243+6.02255)x216.76498
 ........\rule(14.05243+6.02255)x0.0
@@ -461,11 +460,14 @@ Completed box being shipped out [1]
 .........\kern -0.99649
 .........\kern 0.99649
 .........\glue 8.7985 minus 7.29286
+.........\penalty 0
 .........\glue 0.0 plus 1.0fil minus 1.0fil
+........\kern -0.00017
+........\kern 0.00017
 ........\glue 0.0 plus 1.0fil
 ........\glue 6.0
 .......\glue(\tabskip) 0.0
-.......\hbox(14.05243+6.02255)x39.33652
+.......\hbox(14.05243+6.02255)x48.13501
 ........\glue 6.0
 ........\glue 0.00002
 ........\TU/SimSun.ttc(0)/m/n/12.045 日
@@ -478,10 +480,11 @@ Completed box being shipped out [1]
 ........\kern -0.00053
 ........\kern -0.99649
 ........\kern 0.99649
+........\glue 8.7985 minus 7.29286
+........\penalty 0
 ........\glue 0.0 plus 1.0fil
 ........\glue 6.0
 .......\glue(\tabskip) 0.0
-.....\mathoff
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
@@ -491,7 +494,7 @@ Completed box being shipped out [1]
 ...\glue 24.09
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 1.84123
+...\glue(\baselineskip) 1.84087
 ...\hbox(11.63722+1.53697)x426.79135, glue set 108.002fil
 ....\glue(\leftskip) 0.0 plus 1.0fil
 ....\hbox(0.0+0.0)x0.0
@@ -765,7 +768,7 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) 0.0
 ...\penalty 300
 ...\glue(\baselineskip) 8.92398
-...\hbox(9.88066+1.22331)x426.79135, glue set 386.37476fil
+...\hbox(9.88066+1.22331)x426.79135, glue set 386.37474fil
 ....\TU/SimSun.ttc(0)/m/n/12.045 被
 ....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 查
@@ -992,6 +995,7 @@ Completed box being shipped out [1]
 ......\kern -0.99623
 ......\kern 0.99623
 ......\glue 6.82236 minus 5.08148
+......\penalty 0
 ......\glue 0.0 plus 1.0fil
 ......\special{color pop}
 .....\glue 0.0
@@ -1070,7 +1074,7 @@ Completed box being shipped out [1]
 ...\glue(\parskip) 0.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 8.36723
-...\hbox(10.43741+2.59953)x426.79135, glue set 0.17238
+...\hbox(10.43741+2.59953)x426.79135, glue set 0.35895
 ....\hbox(9.22195+0.42345)x54.2025
 .....\glue 24.09
 .....\glue 0.0
@@ -1092,6 +1096,7 @@ Completed box being shipped out [1]
 ......\kern -0.99623
 ......\kern 0.99623
 ......\glue 6.82236 minus 5.08148
+......\penalty 0
 ......\glue 0.0 plus 1.0fil
 ......\special{color pop}
 .....\glue 0.0
@@ -1109,7 +1114,6 @@ Completed box being shipped out [1]
 ....\TU/SimSun.ttc(0)/m/n/12.045 交
 ....\kern -0.00018
 ....\kern 0.00018
-....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\hbox(12.84497+0.0)x12.84497, shifted 2.40756
 .....\glue 6.42249
 .....\hbox(0.0+0.0)x0.0, shifted -6.42249
@@ -1117,21 +1121,21 @@ Completed box being shipped out [1]
 ......\special{pdf:code q }
 ......\special{pdf:code 0 G }
 ......\special{pdf:code 0 g }
-......\special{pdf:code 0.3985 w }
+......\special{pdf:code 0.39851 w }
 ......\hbox(0.0+0.0)x0.0
 .......\special{pdf:code q }
 .......\glue 0.0
 .......\hbox(0.0+0.0)x0.0
 ........\hbox(0.0+0.0)x0.0
 .........\special{pdf:code q }
-.........\special{pdf:code 0.79701 w }
+.........\special{pdf:code 0.79703 w }
 .........\glue 0.0
 .........\glue 0.0
 .........\glue 0.0
 .........\glue 0.0
 .........\special{pdf:code q }
-.........\special{pdf:code 0.79701 w }
-.........\special{pdf:code -6.00006 -6.00006 12.00014 12.00014 re }
+.........\special{pdf:code 0.79703 w }
+.........\special{pdf:code -6.0 -6.0 11.99998 11.99998 re }
 .........\special{pdf:code S }
 .........\glue 0.0
 .........\special{pdf:code Q }
@@ -1182,21 +1186,21 @@ Completed box being shipped out [1]
 ......\special{pdf:code q }
 ......\special{pdf:code 0 G }
 ......\special{pdf:code 0 g }
-......\special{pdf:code 0.3985 w }
+......\special{pdf:code 0.39851 w }
 ......\hbox(0.0+0.0)x0.0
 .......\special{pdf:code q }
 .......\glue 0.0
 .......\hbox(0.0+0.0)x0.0
 ........\hbox(0.0+0.0)x0.0
 .........\special{pdf:code q }
-.........\special{pdf:code 0.79701 w }
+.........\special{pdf:code 0.79703 w }
 .........\glue 0.0
 .........\glue 0.0
 .........\glue 0.0
 .........\glue 0.0
 .........\special{pdf:code q }
-.........\special{pdf:code 0.79701 w }
-.........\special{pdf:code -6.00006 -6.00006 12.00014 12.00014 re }
+.........\special{pdf:code 0.79703 w }
+.........\special{pdf:code -6.0 -6.0 11.99998 11.99998 re }
 .........\special{pdf:code S }
 .........\glue 0.0
 .........\special{pdf:code Q }
@@ -1376,12 +1380,11 @@ Completed box being shipped out [1]
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\lineskip) 1.0
-...\hbox(43.59091+36.70901)x426.79135, glue set 170.68985fil
+...\hbox(43.59055+36.70938)x426.79135, glue set 161.89136fil
 ....\hbox(0.0+0.0)x0.0
-....\hbox(43.59091+36.70901)x256.1015
-.....\mathon
-.....\vbox(43.59091+36.70901)x256.1015
-......\hbox(28.10486+12.0451)x256.1015
+....\hbox(43.59055+36.70938)x264.9
+.....\vbox(43.59055+36.70938)x264.9
+......\hbox(28.10486+12.0451)x264.9
 .......\glue(\tabskip) 0.0
 .......\hbox(28.10486+12.0451)x216.76498
 ........\rule(28.10486+12.0451)x0.0
@@ -1405,11 +1408,14 @@ Completed box being shipped out [1]
 .........\kern -0.99649
 .........\kern 0.99649
 .........\glue 8.7985 minus 7.29286
+.........\penalty 0
 .........\glue 0.0 plus 1.0fil minus 1.0fil
+........\kern -0.00017
+........\kern 0.00017
 ........\glue 0.0 plus 1.0fil
 ........\glue 6.0
 .......\glue(\tabskip) 0.0
-.......\hbox(28.10486+12.0451)x39.33652
+.......\hbox(28.10486+12.0451)x48.13501
 ........\glue 6.0
 ........\glue 0.00002
 ........\TU/SimSun.ttc(0)/m/n/12.045 日
@@ -1422,11 +1428,13 @@ Completed box being shipped out [1]
 ........\kern -0.00053
 ........\kern -0.99649
 ........\kern 0.99649
+........\glue 8.7985 minus 7.29286
+........\penalty 0
 ........\glue 0.0 plus 1.0fil
 ........\glue 6.0
 .......\glue(\tabskip) 0.0
 ......\glue(\lineskip) 0.0
-......\hbox(28.10486+12.0451)x256.1015
+......\hbox(28.10486+12.0451)x264.9
 .......\glue(\tabskip) 0.0
 .......\hbox(28.10486+12.0451)x216.76498
 ........\rule(28.10486+12.0451)x0.0
@@ -1454,11 +1462,14 @@ Completed box being shipped out [1]
 .........\kern -0.99649
 .........\kern 0.99649
 .........\glue 8.7985 minus 7.29286
+.........\penalty 0
 .........\glue 0.0 plus 1.0fil minus 1.0fil
+........\kern -0.00017
+........\kern 0.00017
 ........\glue 0.0 plus 1.0fil
 ........\glue 6.0
 .......\glue(\tabskip) 0.0
-.......\hbox(28.10486+12.0451)x39.33652
+.......\hbox(28.10486+12.0451)x48.13501
 ........\glue 6.0
 ........\glue 0.00002
 ........\TU/SimSun.ttc(0)/m/n/12.045 日
@@ -1471,10 +1482,11 @@ Completed box being shipped out [1]
 ........\kern -0.00053
 ........\kern -0.99649
 ........\kern 0.99649
+........\glue 8.7985 minus 7.29286
+........\penalty 0
 ........\glue 0.0 plus 1.0fil
 ........\glue 6.0
 .......\glue(\tabskip) 0.0
-.....\mathoff
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0

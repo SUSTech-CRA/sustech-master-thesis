@@ -174,7 +174,7 @@ Completed box being shipped out [1]
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 8.66519
-...\hbox(9.92772+1.36446)x426.79135, glue set - 0.27617
+...\hbox(9.92772+1.36446)x426.79135, glue set - 0.28325
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 本
 ....\glue 0.0 plus 0.52307
@@ -211,14 +211,14 @@ Completed box being shipped out [1]
 ....\TU/SimSun.ttc(0)/m/n/12.045 “①
 ....\penalty 10000
 ....\TU/SimSun.ttc(0)/m/n/12.045 ，
-....\rule(0.0+0.0)x-8.70439
-....\glue 8.70439 minus 8.46915
+....\penalty 10000
+....\glue 0.0 minus 8.46915
 ....\TU/SimSun.ttc(0)/m/n/12.045 …
 ....\penalty 10000
 ....\glue 0.0
 ....\TU/SimSun.ttc(0)/m/n/12.045 …
-....\rule(0.0+0.0)x-1.22333
-....\glue 1.22333 minus 1.22333
+....\penalty 10000
+....\glue 0.0 minus 1.22333
 ....\TU/SimSun.ttc(0)/m/n/12.045 ，
 ....\rule(0.0+0.0)x-8.70439
 ....\glue 8.70439 minus 7.24582
@@ -245,7 +245,7 @@ Completed box being shipped out [1]
 ....\penalty 10000
 ....\TU/SimSun.ttc(0)/m/n/12.045 ”
 ....\penalty 10000
-....\glue -6.0225 plus 6.0225
+....\glue -5.69313 plus 5.69313
 ....\TU/SimSun.ttc(0)/m/n/12.045 ，
 ....\rule(0.0+0.0)x-8.70439
 ....\glue 8.70439 minus 7.24582
@@ -259,13 +259,13 @@ Completed box being shipped out [1]
 ....\TU/SimSun.ttc(0)/m/n/12.045 “上
 ....\glue(\rightskip) 0.0
 ...\penalty 10150
-...\glue(\baselineskip) 7.05183
-...\hbox(11.6587+1.17625)x426.79135, glue set 387.38602fil
+...\glue(\baselineskip) 7.0523
+...\hbox(11.65823+1.17625)x426.79135, glue set 387.1978fil
 ....\TU/SimSun.ttc(0)/m/n/12.045 标
 ....\penalty 10000
 ....\TU/SimSun.ttc(0)/m/n/12.045 ”
 ....\penalty 10000
-....\glue -6.0225 plus 6.0225
+....\glue -5.83429 plus 5.83429
 ....\TU/SimSun.ttc(0)/m/n/12.045 。
 ....\rule(0.0+0.0)x-7.76338
 ....\kern 0.00047
@@ -276,13 +276,16 @@ Completed box being shipped out [1]
 ....\write1{\pp@pagectr{footnote}{2}{\theabspage }{\thepage }}
 ....\penalty 10000
 ....\penalty 10000
-....\hbox(11.6587+0.0)x9.29285
-.....\mathon
-.....\hbox(7.24722+0.99605)x9.29285, shifted -4.41148
+....\hbox(11.65823+0.0)x9.29285
+.....\hbox(7.24722+0.99605)x8.79285, shifted -4.41101
+......\special{color push gray 0}
 ......\TU/SimSun.ttc(0)/m/n/8.79285 ①
 ......\kern -0.00017
 ......\kern 0.00017
-.....\mathoff
+......\special{color pop}
+.....\penalty 10000
+.....\glue 0.5
+.....\kern 0.0
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
@@ -429,7 +432,7 @@ Completed box being shipped out [1]
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 7.61832
-...\hbox(9.88066+2.57602)x426.79135, glue set 296.04901fil
+...\hbox(9.88066+2.57602)x426.79135, glue set 296.04903fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 式
 ....\kern -0.00017
@@ -438,12 +441,14 @@ Completed box being shipped out [1]
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\hbox(8.36328+2.57602)x24.07823
 .....\TU/times(0)/m/n/12.045 (1-1
+.....\hbox(0.0+0.0)x0.0
 .....\kern -0.0002
 .....\kern 0.0002
-.....\hbox(0.0+0.0)x0.0
 .....\TU/times(0)/m/n/12.045 )
 .....\kern -0.0002
 .....\kern 0.0002
+....\kern -0.0002
+....\kern 0.0002
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\TU/SimSun.ttc(0)/m/n/12.045 是
 ....\glue 0.0 plus 0.52307
@@ -629,12 +634,11 @@ Completed box being shipped out [1]
 .....\special{color pop}
 .....\glue(\parskip) 0.0
 .....\glue(\parskip) 0.0
-.....\hbox(30.99467+24.68625)x426.79135, glue set 127.28862fil
+.....\hbox(31.28105+24.39987)x426.79135, glue set 127.28862fil
 ......\glue(\leftskip) 0.0 plus 1.0fil
 ......\hbox(0.0+0.0)x0.0
-......\hbox(30.99467+24.68625)x172.21411
-.......\mathon
-.......\vbox(30.99467+24.68625)x172.21411
+......\hbox(31.28105+24.39987)x172.21411
+.......\vbox(31.28105+24.39987)x172.21411
 ........\glue 0.0
 ........\rule(1.50562+0.0)x172.21411
 ........\glue 3.37436
@@ -730,7 +734,6 @@ Completed box being shipped out [1]
 ........\glue 2.07652
 ........\rule(1.50562+0.0)x172.21411
 ........\glue 0.0
-.......\mathoff
 ......\penalty 10000
 ......\glue(\parfillskip) 0.0
 ......\glue(\rightskip) 0.0 plus 1.0fil

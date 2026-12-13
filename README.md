@@ -113,6 +113,8 @@ PDF 测试需要 Bash、Make、Python 3 和 latexmk，运行时会临时修改�
 改变这些记录。GitHub Actions 在最新的 `texlive/texlive:latest`
 容器中运行完整回归，多版本矩阵和发布流程运行 `make test-portable` 和
 `make test-pdf`。本地运行 `make test` 可同时检查完整排版基准和 PDF。
+当前排版基准来自 TeX Live 2026。MiKTeX 或其他版本的宏包可能产生不同的排版日志。
+更新排版基准前请使用与 CI 一致的镜像复核，其他环境可先运行 `make test-portable`。
 
 本地失败时查看 `build/test/` 或 `build/test-testfiles/config-*/` 下的差异文件。
 完整回归任务失败时，在 GitHub Actions 对应运行页面的 **Artifacts** 区域下载

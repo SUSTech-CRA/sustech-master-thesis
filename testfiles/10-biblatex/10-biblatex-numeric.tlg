@@ -51,7 +51,7 @@ Completed box being shipped out [1]
 .........\glue 0.0 plus 1.0fil minus 1.0fil
 ........\glue 0.0 plus 1.0fill
 ........\vbox(9.59079+4.1104)x426.79135
-.........\hbox(9.59079+4.1104)x426.79135, glue set 170.14978fil
+.........\hbox(9.59079+4.1104)x426.79135, glue set 170.1498fil
 ..........\glue(\leftskip) 0.0 plus 1.0fil
 ..........\hbox(0.0+0.0)x0.0
 ..........\TU/SimSun.ttc(0)/m/n/10.53937 第
@@ -86,7 +86,7 @@ Completed box being shipped out [1]
 ....\special{color pop}
 ..\glue 8.5359
 ..\glue(\lineskip) 0.0
-..\vbox(674.33032+0.0)x426.79135, glue set 540.50769fil
+..\vbox(674.33032+0.0)x426.79135, glue set 540.50816fil
 ...\write-{}
 ...\special{color push gray 0}
 ...\write-{}
@@ -122,7 +122,7 @@ Completed box being shipped out [1]
 ...\glue 36.135 plus -1.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\hbox(10.36641+1.22331)x426.79135, glue set 304.78195fil
+...\hbox(10.36594+1.22331)x426.79135, glue set 307.7932fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 引
 ....\glue 0.0 plus 0.52307
@@ -131,33 +131,37 @@ Completed box being shipped out [1]
 ....\TU/SimSun.ttc(0)/m/n/12.045 张
 ....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 昆
-....\kern -0.00017
-....\kern 0.00017
-....\glue 3.01125 plus 1.50562 minus 1.00374
+....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 等
 ....\kern -0.00017
 ....\kern 0.00017
 ....\penalty 10000
 ....\glue 0.0
-....\mathon
-....\hbox(5.95493+1.7431)x7.82451, shifted -4.41148
+....\hbox(5.95493+1.7431)x7.32451, shifted -4.41101
+.....\special{color push gray 0}
 .....\hbox(5.95493+1.7431)x2.92809
 ......\TU/times(0)/m/n/8.79285 [
 .....\TU/times(0)/m/n/8.79285 1
 .....\kern -0.0002
 .....\kern 0.0002
-....\mathoff
+.....\special{color pop}
+....\penalty 10000
+....\glue 0.5
+....\kern 0.0
 ....\kern 0.0
 ....\penalty 10000
 ....\glue 0.0
-....\mathon
-....\hbox(5.95493+1.74739)x2.76866, shifted -4.41148
+....\hbox(5.95493+1.74739)x2.26866, shifted -4.41101
+.....\special{color push gray 0}
 .....\glue -0.65942
 .....\hbox(5.95493+1.74739)x2.92809
 ......\TU/times(0)/m/n/8.79285 ]
 ......\kern -0.0002
 ......\kern 0.0002
-....\mathoff
+.....\special{color pop}
+....\penalty 10000
+....\glue 0.5
+....\kern 0.0
 ....\kern 0.0
 ....\TU/SimSun.ttc(0)/m/n/12.045 测
 ....\glue 0.0 plus 0.52307
@@ -169,8 +173,8 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 8.48528
-...\hbox(10.36641+1.1292)x426.79135, glue set 336.44427fil
+...\glue(\baselineskip) 8.48575
+...\hbox(10.36594+1.1292)x426.79135, glue set 336.44426fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 引
 ....\glue 0.0 plus 0.52307
@@ -179,8 +183,8 @@ Completed box being shipped out [1]
 ....\kern 0.00017
 ....\penalty 10000
 ....\glue 0.0
-....\mathon
-....\hbox(5.95493+1.74739)x18.0771, shifted -4.41148
+....\hbox(5.95493+1.74739)x17.5771, shifted -4.41101
+.....\special{color push gray 0}
 .....\hbox(5.95493+1.7431)x2.92809
 ......\TU/times(0)/m/n/8.79285 [
 .....\TU/times(0)/m/n/8.79285 2
@@ -196,7 +200,10 @@ Completed box being shipped out [1]
 ......\TU/times(0)/m/n/8.79285 ]
 ......\kern -0.0002
 ......\kern 0.0002
-....\mathoff
+.....\special{color pop}
+....\penalty 10000
+....\glue 0.5
+....\kern 0.0
 ....\kern 0.0
 ....\TU/SimSun.ttc(0)/m/n/12.045 测
 ....\glue 0.0 plus 0.52307
@@ -208,8 +215,8 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 8.57939
-...\hbox(10.36641+1.1292)x426.79135, glue set 336.44427fil
+...\glue(\baselineskip) 8.57986
+...\hbox(10.36594+1.1292)x426.79135, glue set 336.44426fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 引
 ....\glue 0.0 plus 0.52307
@@ -218,8 +225,8 @@ Completed box being shipped out [1]
 ....\kern 0.00017
 ....\penalty 10000
 ....\glue 0.0
-....\mathon
-....\hbox(5.95493+1.74739)x18.0771, shifted -4.41148
+....\hbox(5.95493+1.74739)x17.5771, shifted -4.41101
+.....\special{color push gray 0}
 .....\hbox(5.95493+1.7431)x2.92809
 ......\TU/times(0)/m/n/8.79285 [
 .....\TU/times(0)/m/n/8.79285 4
@@ -235,7 +242,10 @@ Completed box being shipped out [1]
 ......\TU/times(0)/m/n/8.79285 ]
 ......\kern -0.0002
 ......\kern 0.0002
-....\mathoff
+.....\special{color pop}
+....\penalty 10000
+....\glue 0.5
+....\kern 0.0
 ....\kern 0.0
 ....\TU/SimSun.ttc(0)/m/n/12.045 测
 ....\glue 0.0 plus 0.52307

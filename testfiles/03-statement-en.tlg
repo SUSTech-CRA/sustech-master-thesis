@@ -250,12 +250,11 @@ Completed box being shipped out [1]
 ...\glue 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 3.99702
-...\hbox(13.47844+6.59654)x426.79135, glue set 111.71759fil
+...\glue(\baselineskip) 3.99739
+...\hbox(13.47807+6.59691)x426.79135, glue set 111.71759fil
 ....\hbox(0.0+0.0)x0.0
-....\hbox(13.47844+6.59654)x315.07376
-.....\mathon
-.....\vbox(13.47844+6.59654)x315.07376
+....\hbox(13.47807+6.59691)x315.07376
+.....\vbox(13.47807+6.59691)x315.07376
 ......\hbox(14.05243+6.02255)x315.07376
 .......\glue(\tabskip) 0.0
 .......\hbox(14.05243+6.02255)x276.98997
@@ -269,6 +268,8 @@ Completed box being shipped out [1]
 .........\kern -0.0002
 .........\kern 0.0002
 .........\glue 0.0 plus 1.0fil minus 1.0fil
+........\kern -0.0002
+........\kern 0.0002
 ........\glue 0.0 plus 1.0fil
 ........\glue 6.0
 .......\glue(\tabskip) 0.0
@@ -279,7 +280,6 @@ Completed box being shipped out [1]
 ........\glue 0.0 plus 1.0fil
 ........\glue 6.0
 .......\glue(\tabskip) 0.0
-.....\mathoff
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
@@ -287,7 +287,7 @@ Completed box being shipped out [1]
 ...\glue 24.09
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 3.24786
+...\glue(\baselineskip) 3.2475
 ...\hbox(10.23059+0.16466)x426.79135, glue set 86.52528fil
 ....\glue(\leftskip) 0.0 plus 1.0fil
 ....\hbox(0.0+0.0)x0.0
@@ -641,6 +641,7 @@ Completed box being shipped out [1]
 ......\kern -0.99623
 ......\kern 0.99623
 ......\glue 6.82236 minus 5.08148
+......\penalty 0
 ......\glue 0.0 plus 1.0fil
 ......\special{color pop}
 .....\glue 0.0
@@ -723,6 +724,7 @@ Completed box being shipped out [1]
 ......\kern -0.99623
 ......\kern 0.99623
 ......\glue 6.82236 minus 5.08148
+......\penalty 0
 ......\glue 0.0 plus 1.0fil
 ......\special{color pop}
 .....\glue 0.0
@@ -740,21 +742,21 @@ Completed box being shipped out [1]
 ......\special{pdf:code q }
 ......\special{pdf:code 0 G }
 ......\special{pdf:code 0 g }
-......\special{pdf:code 0.3985 w }
+......\special{pdf:code 0.39851 w }
 ......\hbox(0.0+0.0)x0.0
 .......\special{pdf:code q }
 .......\glue 0.0
 .......\hbox(0.0+0.0)x0.0
 ........\hbox(0.0+0.0)x0.0
 .........\special{pdf:code q }
-.........\special{pdf:code 0.79701 w }
+.........\special{pdf:code 0.79703 w }
 .........\glue 0.0
 .........\glue 0.0
 .........\glue 0.0
 .........\glue 0.0
 .........\special{pdf:code q }
-.........\special{pdf:code 0.79701 w }
-.........\special{pdf:code -6.00006 -6.00006 12.00014 12.00014 re }
+.........\special{pdf:code 0.79703 w }
+.........\special{pdf:code -6.0 -6.0 11.99998 11.99998 re }
 .........\special{pdf:code S }
 .........\glue 0.0
 .........\special{pdf:code Q }
@@ -804,21 +806,21 @@ Completed box being shipped out [1]
 ......\special{pdf:code q }
 ......\special{pdf:code 0 G }
 ......\special{pdf:code 0 g }
-......\special{pdf:code 0.3985 w }
+......\special{pdf:code 0.39851 w }
 ......\hbox(0.0+0.0)x0.0
 .......\special{pdf:code q }
 .......\glue 0.0
 .......\hbox(0.0+0.0)x0.0
 ........\hbox(0.0+0.0)x0.0
 .........\special{pdf:code q }
-.........\special{pdf:code 0.79701 w }
+.........\special{pdf:code 0.79703 w }
 .........\glue 0.0
 .........\glue 0.0
 .........\glue 0.0
 .........\glue 0.0
 .........\special{pdf:code q }
-.........\special{pdf:code 0.79701 w }
-.........\special{pdf:code -6.00006 -6.00006 12.00014 12.00014 re }
+.........\special{pdf:code 0.79703 w }
+.........\special{pdf:code -6.0 -6.0 11.99998 11.99998 re }
 .........\special{pdf:code S }
 .........\glue 0.0
 .........\special{pdf:code Q }
@@ -941,11 +943,10 @@ Completed box being shipped out [1]
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\lineskip) 1.0
-...\hbox(43.59091+36.70901)x426.79135, glue set 111.71759fil
+...\hbox(43.59055+36.70938)x426.79135, glue set 111.71759fil
 ....\hbox(0.0+0.0)x0.0
-....\hbox(43.59091+36.70901)x315.07376
-.....\mathon
-.....\vbox(43.59091+36.70901)x315.07376
+....\hbox(43.59055+36.70938)x315.07376
+.....\vbox(43.59055+36.70938)x315.07376
 ......\hbox(28.10486+12.0451)x315.07376
 .......\glue(\tabskip) 0.0
 .......\hbox(28.10486+12.0451)x276.98997
@@ -963,6 +964,8 @@ Completed box being shipped out [1]
 .........\kern -0.0002
 .........\kern 0.0002
 .........\glue 0.0 plus 1.0fil minus 1.0fil
+........\kern -0.0002
+........\kern 0.0002
 ........\glue 0.0 plus 1.0fil
 ........\glue 6.0
 .......\glue(\tabskip) 0.0
@@ -991,6 +994,8 @@ Completed box being shipped out [1]
 .........\kern -0.0002
 .........\kern 0.0002
 .........\glue 0.0 plus 1.0fil minus 1.0fil
+........\kern -0.0002
+........\kern 0.0002
 ........\glue 0.0 plus 1.0fil
 ........\glue 6.0
 .......\glue(\tabskip) 0.0
@@ -1001,7 +1006,6 @@ Completed box being shipped out [1]
 ........\glue 0.0 plus 1.0fil
 ........\glue 6.0
 .......\glue(\tabskip) 0.0
-.....\mathoff
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0

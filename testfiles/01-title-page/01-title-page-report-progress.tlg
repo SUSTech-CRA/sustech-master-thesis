@@ -40,9 +40,10 @@ Underfull \hbox (badness 10000) detected at line 33
 .\kern -0.99623
 .\kern 0.99623
 .\glue 9.09648 minus 6.77531
+.\penalty 0
 Underfull \hbox (badness 10000) detected at line 33
 \TU/SimSun.ttc(1)/b/n/16.06 学 科
-\hbox(13.17422+1.69382)x96.35999, glue set 60.96019
+\hbox(13.17422+1.69382)x96.35999, glue set 60.96017
 .\TU/SimSun.ttc(1)/b/n/16.06 学
 .\glue 0.0 plus 1.0538
 .\TU/SimSun.ttc(1)/b/n/16.06 科
@@ -50,7 +51,7 @@ Underfull \hbox (badness 10000) detected at line 33
 .\kern 0.00017
 Underfull \hbox (badness 10000) detected at line 33
 \TU/SimSun.ttc(1)/b/n/16.06 导 师
-\hbox(13.04875+1.63107)x96.35999, glue set 60.96019
+\hbox(13.04875+1.63107)x96.35999, glue set 60.96017
 .\TU/SimSun.ttc(1)/b/n/16.06 导
 .\glue 0.0 plus 1.0538
 .\TU/SimSun.ttc(1)/b/n/16.06 师
@@ -68,7 +69,7 @@ Underfull \hbox (badness 10000) detected at line 33
 .\kern 0.00017
 Underfull \hbox (badness 10000) detected at line 33
 \TU/SimSun.ttc(1)/b/n/16.06 学 号
-\hbox(13.04875+1.50562)x96.35999, glue set 60.96019
+\hbox(13.04875+1.50562)x96.35999, glue set 60.96017
 .\TU/SimSun.ttc(1)/b/n/16.06 学
 .\glue 0.0 plus 1.0538
 .\TU/SimSun.ttc(1)/b/n/16.06 号
@@ -102,7 +103,7 @@ Completed box being shipped out [1]
 ....\special{color pop}
 ..\glue 8.5359
 ..\glue(\lineskip) 0.0
-..\vbox(674.33032+0.0)x426.79135, glue set 235.54045fill
+..\vbox(674.33032+0.0)x426.79135, glue set 226.48788fill
 ...\write-{}
 ...\special{color push gray 0}
 ...\glue(\topskip) 12.0
@@ -112,6 +113,7 @@ Completed box being shipped out [1]
 ...\glue 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
+...\glue(\baselineskip) 9.05257
 ...\hbox(19.85542+2.82303)x426.79135, glue set 126.12569fil
 ....\glue(\leftskip) 0.0 plus 1.0fil
 ....\hbox(0.0+0.0)x0.0
@@ -207,8 +209,6 @@ Completed box being shipped out [1]
 ......\TU/SimSun.ttc(1)/b/n/18.06749 论
 ......\glue 0.0 plus 1.00375
 ......\TU/SimSun.ttc(1)/b/n/18.06749 文
-......\kern -0.00018
-......\kern 0.00018
 ......\glue 4.51688 plus 2.25844 minus 1.50562
 ......\TU/times(0)/b/n/18.06749 L
 ......\kern -0.0002
@@ -268,12 +268,11 @@ Completed box being shipped out [1]
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\lineskip) 1.0
-...\hbox(105.76584+96.58997)x426.79135, glue set 58.84067fil
+...\hbox(104.61848+97.73732)x426.79135, glue set 58.84067fil
 ....\glue(\leftskip) 0.0 plus 1.0fil
 ....\hbox(0.0+0.0)x0.0
-....\hbox(105.76584+96.58997)x309.11002
-.....\mathon
-.....\vbox(105.76584+96.58997)x309.11002
+....\hbox(104.61848+97.73732)x309.11002
+.....\vbox(104.61848+97.73732)x309.11002
 ......\hbox(23.6081+10.11787)x309.11002
 .......\glue(\tabskip) 0.0
 .......\hbox(23.6081+10.11787)x114.40501
@@ -283,7 +282,6 @@ Completed box being shipped out [1]
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\hbox(23.6081+10.11787)x96.36
-.........\mathon
 .........\vbox(23.6081+10.11787)x96.36
 ..........\hbox(23.6081+10.11787)x96.36
 ...........\glue(\tabskip) 0.0
@@ -304,9 +302,11 @@ Completed box being shipped out [1]
 .............\kern -0.99623
 .............\kern 0.99623
 .............\glue 9.09648 minus 6.77531
+.............\penalty 0
+............\kern -0.00017
+............\kern 0.00017
 ............\glue 0.0 plus 1.0fil
 ...........\glue(\tabskip) 0.0
-.........\mathoff
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 0.0 plus 1.0fil
 .......\glue(\tabskip) 0.0
@@ -316,7 +316,6 @@ Completed box being shipped out [1]
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\hbox(23.6081+10.11787)x160.59999
-.........\mathon
 .........\vbox(23.6081+10.11787)x160.59999
 ..........\hbox(23.6081+10.11787)x160.59999
 ...........\glue(\tabskip) 0.0
@@ -326,11 +325,13 @@ Completed box being shipped out [1]
 ............\rule(*+*)x0.0
 ............\penalty 10000
 ............\glue -1.60597
-............\leaders 163.81192
+............\cleaders 163.81192
 .............\hbox(0.0+4.21194)x3.21194
 ..............\hbox(1.0+0.0)x3.21194, shifted 4.21194
 ...............\special{pdf:bc [0]}
+...............\special{pdf:content /Span<</ActualText()>>BDC}
 ...............\rule(1.0+0.0)x3.21194
+...............\special{pdf:content EMC}
 ...............\special{pdf:ec}
 ............\glue -1.60597
 ............\kern -160.59998
@@ -359,9 +360,10 @@ Completed box being shipped out [1]
 ..............\kern -0.00017
 ..............\kern 0.00017
 ..............\glue 0.0 plus 1.0fil minus 1.0fil
+............\kern -0.00017
+............\kern 0.00017
 ............\glue 0.0 plus 1.0fil
 ...........\glue(\tabskip) 0.0
-.........\mathoff
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
@@ -378,22 +380,22 @@ Completed box being shipped out [1]
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\hbox(23.6081+10.11787)x96.36
-.........\mathon
 .........\vbox(23.6081+10.11787)x96.36
 ..........\hbox(23.6081+10.11787)x96.36
 ...........\glue(\tabskip) 0.0
 ...........\hbox(23.6081+10.11787)x96.36
 ............\rule(23.6081+10.11787)x0.0
 ............\glue 0.00002
-............\hbox(13.17422+1.69382)x96.35999, glue set 60.96019
+............\hbox(13.17422+1.69382)x96.35999, glue set 60.96017
 .............\TU/SimSun.ttc(1)/b/n/16.06 学
 .............\glue 0.0 plus 1.0538
 .............\TU/SimSun.ttc(1)/b/n/16.06 科
 .............\kern -0.00017
 .............\kern 0.00017
+............\kern -0.00017
+............\kern 0.00017
 ............\glue 0.0 plus 1.0fil
 ...........\glue(\tabskip) 0.0
-.........\mathoff
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 0.0 plus 1.0fil
 .......\glue(\tabskip) 0.0
@@ -403,7 +405,6 @@ Completed box being shipped out [1]
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\hbox(23.6081+10.11787)x160.59999
-.........\mathon
 .........\vbox(23.6081+10.11787)x160.59999
 ..........\hbox(23.6081+10.11787)x160.59999
 ...........\glue(\tabskip) 0.0
@@ -413,11 +414,13 @@ Completed box being shipped out [1]
 ............\rule(*+*)x0.0
 ............\penalty 10000
 ............\glue -1.60597
-............\leaders 163.81192
+............\cleaders 163.81192
 .............\hbox(0.0+4.21194)x3.21194
 ..............\hbox(1.0+0.0)x3.21194, shifted 4.21194
 ...............\special{pdf:bc [0]}
+...............\special{pdf:content /Span<</ActualText()>>BDC}
 ...............\rule(1.0+0.0)x3.21194
+...............\special{pdf:content EMC}
 ...............\special{pdf:ec}
 ............\glue -1.60597
 ............\kern -160.59998
@@ -444,9 +447,10 @@ Completed box being shipped out [1]
 ..............\kern -0.00017
 ..............\kern 0.00017
 ..............\glue 0.0 plus 1.0fil minus 1.0fil
+............\kern -0.00017
+............\kern 0.00017
 ............\glue 0.0 plus 1.0fil
 ...........\glue(\tabskip) 0.0
-.........\mathoff
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
@@ -463,22 +467,22 @@ Completed box being shipped out [1]
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\hbox(23.6081+10.11787)x96.36
-.........\mathon
 .........\vbox(23.6081+10.11787)x96.36
 ..........\hbox(23.6081+10.11787)x96.36
 ...........\glue(\tabskip) 0.0
 ...........\hbox(23.6081+10.11787)x96.36
 ............\rule(23.6081+10.11787)x0.0
 ............\glue 0.00002
-............\hbox(13.04875+1.63107)x96.35999, glue set 60.96019
+............\hbox(13.04875+1.63107)x96.35999, glue set 60.96017
 .............\TU/SimSun.ttc(1)/b/n/16.06 导
 .............\glue 0.0 plus 1.0538
 .............\TU/SimSun.ttc(1)/b/n/16.06 师
 .............\kern -0.00017
 .............\kern 0.00017
+............\kern -0.00017
+............\kern 0.00017
 ............\glue 0.0 plus 1.0fil
 ...........\glue(\tabskip) 0.0
-.........\mathoff
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 0.0 plus 1.0fil
 .......\glue(\tabskip) 0.0
@@ -488,7 +492,6 @@ Completed box being shipped out [1]
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\hbox(23.6081+10.11787)x160.59999
-.........\mathon
 .........\vbox(23.6081+10.11787)x160.59999
 ..........\hbox(23.6081+10.11787)x160.59999
 ...........\glue(\tabskip) 0.0
@@ -498,11 +501,13 @@ Completed box being shipped out [1]
 ............\rule(*+*)x0.0
 ............\penalty 10000
 ............\glue -1.60597
-............\leaders 163.81192
+............\cleaders 163.81192
 .............\hbox(0.0+4.21194)x3.21194
 ..............\hbox(1.0+0.0)x3.21194, shifted 4.21194
 ...............\special{pdf:bc [0]}
+...............\special{pdf:content /Span<</ActualText()>>BDC}
 ...............\rule(1.0+0.0)x3.21194
+...............\special{pdf:content EMC}
 ...............\special{pdf:ec}
 ............\glue -1.60597
 ............\kern -160.59998
@@ -531,9 +536,10 @@ Completed box being shipped out [1]
 ..............\kern -0.00017
 ..............\kern 0.00017
 ..............\glue 0.0 plus 1.0fil minus 1.0fil
+............\kern -0.00017
+............\kern 0.00017
 ............\glue 0.0 plus 1.0fil
 ...........\glue(\tabskip) 0.0
-.........\mathoff
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
@@ -550,7 +556,6 @@ Completed box being shipped out [1]
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\hbox(23.6081+10.11787)x96.36
-.........\mathon
 .........\vbox(23.6081+10.11787)x96.36
 ..........\hbox(23.6081+10.11787)x96.36
 ...........\glue(\tabskip) 0.0
@@ -565,9 +570,10 @@ Completed box being shipped out [1]
 .............\TU/SimSun.ttc(1)/b/n/16.06 生
 .............\kern -0.00017
 .............\kern 0.00017
+............\kern -0.00017
+............\kern 0.00017
 ............\glue 0.0 plus 1.0fil
 ...........\glue(\tabskip) 0.0
-.........\mathoff
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 0.0 plus 1.0fil
 .......\glue(\tabskip) 0.0
@@ -577,7 +583,6 @@ Completed box being shipped out [1]
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\hbox(23.6081+10.11787)x160.59999
-.........\mathon
 .........\vbox(23.6081+10.11787)x160.59999
 ..........\hbox(23.6081+10.11787)x160.59999
 ...........\glue(\tabskip) 0.0
@@ -587,11 +592,13 @@ Completed box being shipped out [1]
 ............\rule(*+*)x0.0
 ............\penalty 10000
 ............\glue -1.60597
-............\leaders 163.81192
+............\cleaders 163.81192
 .............\hbox(0.0+4.21194)x3.21194
 ..............\hbox(1.0+0.0)x3.21194, shifted 4.21194
 ...............\special{pdf:bc [0]}
+...............\special{pdf:content /Span<</ActualText()>>BDC}
 ...............\rule(1.0+0.0)x3.21194
+...............\special{pdf:content EMC}
 ...............\special{pdf:ec}
 ............\glue -1.60597
 ............\kern -160.59998
@@ -608,9 +615,10 @@ Completed box being shipped out [1]
 ..............\kern -0.00017
 ..............\kern 0.00017
 ..............\glue 0.0 plus 1.0fil minus 1.0fil
+............\kern -0.00017
+............\kern 0.00017
 ............\glue 0.0 plus 1.0fil
 ...........\glue(\tabskip) 0.0
-.........\mathoff
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
@@ -627,22 +635,22 @@ Completed box being shipped out [1]
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\hbox(23.6081+10.11787)x96.36
-.........\mathon
 .........\vbox(23.6081+10.11787)x96.36
 ..........\hbox(23.6081+10.11787)x96.36
 ...........\glue(\tabskip) 0.0
 ...........\hbox(23.6081+10.11787)x96.36
 ............\rule(23.6081+10.11787)x0.0
 ............\glue 0.00002
-............\hbox(13.04875+1.50562)x96.35999, glue set 60.96019
+............\hbox(13.04875+1.50562)x96.35999, glue set 60.96017
 .............\TU/SimSun.ttc(1)/b/n/16.06 学
 .............\glue 0.0 plus 1.0538
 .............\TU/SimSun.ttc(1)/b/n/16.06 号
 .............\kern -0.00017
 .............\kern 0.00017
+............\kern -0.00017
+............\kern 0.00017
 ............\glue 0.0 plus 1.0fil
 ...........\glue(\tabskip) 0.0
-.........\mathoff
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 0.0 plus 1.0fil
 .......\glue(\tabskip) 0.0
@@ -652,7 +660,6 @@ Completed box being shipped out [1]
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\hbox(23.6081+10.11787)x160.59999
-.........\mathon
 .........\vbox(23.6081+10.11787)x160.59999
 ..........\hbox(23.6081+10.11787)x160.59999
 ...........\glue(\tabskip) 0.0
@@ -662,11 +669,13 @@ Completed box being shipped out [1]
 ............\rule(*+*)x0.0
 ............\penalty 10000
 ............\glue -1.60597
-............\leaders 163.81192
+............\cleaders 163.81192
 .............\hbox(0.0+4.21194)x3.21194
 ..............\hbox(1.0+0.0)x3.21194, shifted 4.21194
 ...............\special{pdf:bc [0]}
+...............\special{pdf:content /Span<</ActualText()>>BDC}
 ...............\rule(1.0+0.0)x3.21194
+...............\special{pdf:content EMC}
 ...............\special{pdf:ec}
 ............\glue -1.60597
 ............\kern -160.59998
@@ -679,9 +688,10 @@ Completed box being shipped out [1]
 ..............\kern -0.0002
 ..............\kern 0.0002
 ..............\glue 0.0 plus 1.0fil minus 1.0fil
+............\kern -0.0002
+............\kern 0.0002
 ............\glue 0.0 plus 1.0fil
 ...........\glue(\tabskip) 0.0
-.........\mathoff
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
@@ -698,7 +708,6 @@ Completed box being shipped out [1]
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\hbox(23.6081+10.11787)x96.36
-.........\mathon
 .........\vbox(23.6081+10.11787)x96.36
 ..........\hbox(23.6081+10.11787)x96.36
 ...........\glue(\tabskip) 0.0
@@ -719,9 +728,10 @@ Completed box being shipped out [1]
 .............\TU/SimSun.ttc(1)/b/n/16.06 期
 .............\kern -0.00017
 .............\kern 0.00017
+............\kern -0.00017
+............\kern 0.00017
 ............\glue 0.0 plus 1.0fil
 ...........\glue(\tabskip) 0.0
-.........\mathoff
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 0.0 plus 1.0fil
 .......\glue(\tabskip) 0.0
@@ -731,7 +741,6 @@ Completed box being shipped out [1]
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\hbox(23.6081+10.11787)x160.59999
-.........\mathon
 .........\vbox(23.6081+10.11787)x160.59999
 ..........\hbox(23.6081+10.11787)x160.59999
 ...........\glue(\tabskip) 0.0
@@ -741,11 +750,13 @@ Completed box being shipped out [1]
 ............\rule(*+*)x0.0
 ............\penalty 10000
 ............\glue -1.60597
-............\leaders 163.81192
+............\cleaders 163.81192
 .............\hbox(0.0+4.21194)x3.21194
 ..............\hbox(1.0+0.0)x3.21194, shifted 4.21194
 ...............\special{pdf:bc [0]}
+...............\special{pdf:content /Span<</ActualText()>>BDC}
 ...............\rule(1.0+0.0)x3.21194
+...............\special{pdf:content EMC}
 ...............\special{pdf:ec}
 ............\glue -1.60597
 ............\kern -160.59998
@@ -768,9 +779,10 @@ Completed box being shipped out [1]
 ..............\kern -0.00017
 ..............\kern 0.00017
 ..............\glue 0.0 plus 1.0fil minus 1.0fil
+............\kern -0.00017
+............\kern 0.00017
 ............\glue 0.0 plus 1.0fil
 ...........\glue(\tabskip) 0.0
-.........\mathoff
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
 ........\glue 4.015 plus 2.00749 minus 1.33833
@@ -778,7 +790,6 @@ Completed box being shipped out [1]
 ........\glue 0.0 plus 1.0fil
 ........\glue 6.0
 .......\glue(\tabskip) 0.0
-.....\mathoff
 ....\penalty 10000
 ....\glue(\parfillskip) 0.0
 ....\glue(\rightskip) 0.0 plus 1.0fil

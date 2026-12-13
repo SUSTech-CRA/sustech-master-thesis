@@ -71,7 +71,7 @@ Completed box being shipped out [1]
 ....\special{color pop}
 ..\glue 8.5359
 ..\glue(\lineskip) 0.0
-..\vbox(674.33032+0.0)x426.79135, glue set 581.2489fil
+..\vbox(674.33032+0.0)x426.79135, glue set 581.24887fil
 ...\write-{}
 ...\special{color push gray 0}
 ...\write-{}
@@ -105,7 +105,7 @@ Completed box being shipped out [1]
 ...\penalty 10000
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\hbox(9.83362+1.22331)x426.79135, glue set 314.10474fil
+...\hbox(9.83362+1.22331)x426.79135, glue set 314.10475fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 前
 ....\glue 0.0 plus 0.52307
@@ -259,7 +259,7 @@ Completed box being shipped out [2]
 ..\glue(\lineskip) 0.0
 ..\vbox(674.33032+0.0)x426.79135, glue set 662.25958fil
 ...\glue(\topskip) 2.16638
-...\hbox(9.83362+1.22331)x426.79135, glue set 314.10474fil
+...\hbox(9.83362+1.22331)x426.79135, glue set 314.10475fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 前
 ....\glue 0.0 plus 0.52307
@@ -422,7 +422,7 @@ Completed box being shipped out [1]
 ....\special{color pop}
 ..\glue 8.5359
 ..\glue(\lineskip) 0.0
-..\vbox(674.33032+0.0)x426.79135, glue set 581.18616fil
+..\vbox(674.33032+0.0)x426.79135, glue set 581.18614fil
 ...\write-{}
 ...\write-{}
 ...\write1{\pp@pagectr{footnote}{1}{\theabspage }{\thepage }}
@@ -464,7 +464,7 @@ Completed box being shipped out [1]
 ...\glue 36.135 plus -1.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\hbox(9.83362+1.22331)x426.79135, glue set 338.19476fil
+...\hbox(9.83362+1.22331)x426.79135, glue set 338.19475fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 正
 ....\glue 0.0 plus 0.52307
@@ -624,7 +624,7 @@ Completed box being shipped out [2]
 ..\glue(\lineskip) 0.0
 ..\vbox(674.33032+0.0)x426.79135, glue set 662.25958fil
 ...\glue(\topskip) 2.16638
-...\hbox(9.83362+1.22331)x426.79135, glue set 338.19476fil
+...\hbox(9.83362+1.22331)x426.79135, glue set 338.19475fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 正
 ....\glue 0.0 plus 0.52307

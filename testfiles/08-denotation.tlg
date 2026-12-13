@@ -91,7 +91,7 @@ Completed box being shipped out [1]
 ....\special{color pop}
 ..\glue 8.5359
 ..\glue(\lineskip) 0.0
-..\vbox(674.33032+0.0)x426.79135, glue set 520.66711fil
+..\vbox(674.33032+0.0)x426.79135, glue set 520.6671fil
 ...\write-{}
 ...\special{color push gray 0}
 ...\write-{}

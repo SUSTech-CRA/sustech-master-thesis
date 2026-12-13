@@ -98,7 +98,7 @@ Completed box being shipped out [1]
 ....\special{color pop}
 ..\glue 8.5359
 ..\glue(\lineskip) 0.0
-..\vbox(674.33032+0.0)x426.79135, glue set 360.29068fil
+..\vbox(674.33032+0.0)x426.79135, glue set 360.29066fil
 ...\write-{}
 ...\special{color push gray 0}
 ...\write-{}
@@ -145,7 +145,7 @@ Completed box being shipped out [1]
 ...\glue 36.135 plus -1.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\hbox(9.92772+2.57602)x426.79135, glue set 277.24048fil
+...\hbox(9.92772+2.57602)x426.79135, glue set 280.25172fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 引
 ....\glue 0.0 plus 0.52307
@@ -154,12 +154,8 @@ Completed box being shipped out [1]
 ....\TU/SimSun.ttc(0)/m/n/12.045 张
 ....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 昆
-....\kern -0.00017
-....\kern 0.00017
-....\glue 3.01125 plus 1.50562 minus 1.00374
+....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 等
-....\kern -0.00017
-....\kern 0.00017
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\TU/times(0)/m/n/12.045 (1994
 ....\kern -0.0002
@@ -176,8 +172,8 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 7.14545
-...\hbox(10.35353+2.57602)x426.79135, glue set 267.94763fil
+...\glue(\baselineskip) 7.14592
+...\hbox(10.35306+2.57602)x426.79135, glue set 270.95888fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 引
 ....\glue 0.0 plus 0.52307
@@ -190,8 +186,6 @@ Completed box being shipped out [1]
 ....\kern 0.00017
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\TU/SimSun.ttc(0)/m/n/12.045 等
-....\kern -0.00017
-....\kern 0.00017
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\TU/times(0)/m/n/12.045 (1994
 ....\kern -0.0002
@@ -199,13 +193,15 @@ Completed box being shipped out [1]
 ....\TU/times(0)/m/n/12.045 )
 ....\kern -0.0002
 ....\kern 0.0002
-....\mathon
-....\hbox(5.94205+0.0)x9.29285, shifted -4.41148
+....\hbox(5.94205+0.0)x8.79285, shifted -4.41101
+.....\special{color push gray 0}
 .....\TU/times(0)/m/n/8.79285 42
 .....\kern -0.0002
 .....\kern 0.0002
-....\mathoff
-....\glue 3.01125 plus 1.50562 minus 1.00374
+.....\special{color pop}
+....\penalty 10000
+....\glue 0.5
+....\kern 0.0
 ....\TU/SimSun.ttc(0)/m/n/12.045 测
 ....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 试
@@ -252,8 +248,8 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 7.14545
-...\hbox(10.35353+2.57602)x426.79135, glue set 261.92514fil
+...\glue(\baselineskip) 7.14592
+...\hbox(10.35306+2.57602)x426.79135, glue set 267.94763fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 引
 ....\glue 0.0 plus 0.52307
@@ -263,9 +259,7 @@ Completed box being shipped out [1]
 ....\TU/SimSun.ttc(0)/m/n/12.045 张
 ....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 昆
-....\kern -0.00017
-....\kern 0.00017
-....\glue 3.01125 plus 1.50562 minus 1.00374
+....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 等
 ....\kern -0.00017
 ....\kern 0.00017
@@ -279,13 +273,15 @@ Completed box being shipped out [1]
 ....\TU/times(0)/m/n/12.045 )
 ....\kern -0.0002
 ....\kern 0.0002
-....\mathon
-....\hbox(5.94205+0.0)x9.29285, shifted -4.41148
+....\hbox(5.94205+0.0)x8.79285, shifted -4.41101
+.....\special{color push gray 0}
 .....\TU/times(0)/m/n/8.79285 42
 .....\kern -0.0002
 .....\kern 0.0002
-....\mathoff
-....\glue 3.01125 plus 1.50562 minus 1.00374
+.....\special{color pop}
+....\penalty 10000
+....\glue 0.5
+....\kern 0.0
 ....\TU/SimSun.ttc(0)/m/n/12.045 测
 ....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 试
@@ -297,7 +293,7 @@ Completed box being shipped out [1]
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 7.71242
-...\hbox(9.78656+2.57602)x426.79135, glue set 259.17297fil
+...\hbox(9.78656+2.57602)x426.79135, glue set 262.18423fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 引
 ....\glue 0.0 plus 0.52307
@@ -305,9 +301,7 @@ Completed box being shipped out [1]
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\TU/times(0)/m/n/12.045 (
 ....\TU/SimSun.ttc(0)/m/n/12.045 见
-....\kern -0.00017
-....\kern 0.00017
-....\glue 3.01125 plus 1.50562 minus 1.00374
+....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 竺
 ....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 可
@@ -334,8 +328,8 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 7.14545
-...\hbox(10.35353+2.57602)x426.79135, glue set 249.88014fil
+...\glue(\baselineskip) 7.14592
+...\hbox(10.35306+2.57602)x426.79135, glue set 255.90263fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 引
 ....\glue 0.0 plus 0.52307
@@ -343,9 +337,7 @@ Completed box being shipped out [1]
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\TU/times(0)/m/n/12.045 (
 ....\TU/SimSun.ttc(0)/m/n/12.045 见
-....\kern -0.00017
-....\kern 0.00017
-....\glue 3.01125 plus 1.50562 minus 1.00374
+....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 竺
 ....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 可
@@ -363,13 +355,15 @@ Completed box being shipped out [1]
 ....\TU/times(0)/m/n/12.045 )
 ....\kern -0.0002
 ....\kern 0.0002
-....\mathon
-....\hbox(5.94205+0.0)x9.29285, shifted -4.41148
+....\hbox(5.94205+0.0)x8.79285, shifted -4.41101
+.....\special{color push gray 0}
 .....\TU/times(0)/m/n/8.79285 42
 .....\kern -0.0002
 .....\kern 0.0002
-....\mathoff
-....\glue 3.01125 plus 1.50562 minus 1.00374
+.....\special{color pop}
+....\penalty 10000
+....\glue 0.5
+....\kern 0.0
 ....\TU/SimSun.ttc(0)/m/n/12.045 测
 ....\glue 0.0 plus 0.52307
 ....\TU/SimSun.ttc(0)/m/n/12.045 试
@@ -381,7 +375,7 @@ Completed box being shipped out [1]
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 9.1357
-...\hbox(8.36328+2.57602)x426.79135, glue set 269.88293fil
+...\hbox(8.36328+2.57602)x426.79135, glue set 269.88292fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/times(0)/m/n/12.045 Citation
 ....\glue 3.01125 plus 1.50562 minus 1.00374
@@ -431,8 +425,8 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\glue(\baselineskip) 7.14545
-...\hbox(10.35353+2.57602)x426.79135, glue set 219.4677fil
+...\glue(\baselineskip) 7.14592
+...\hbox(10.35306+2.57602)x426.79135, glue set 219.4677fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/times(0)/m/n/12.045 Citation
 ....\glue 3.01125 plus 1.50562 minus 1.00374
@@ -460,12 +454,15 @@ Completed box being shipped out [1]
 ....\TU/times(0)/m/n/12.045 )
 ....\kern -0.0002
 ....\kern 0.0002
-....\mathon
-....\hbox(5.94205+0.0)x9.29285, shifted -4.41148
+....\hbox(5.94205+0.0)x8.79285, shifted -4.41101
+.....\special{color push gray 0}
 .....\TU/times(0)/m/n/8.79285 42
 .....\kern -0.0002
 .....\kern 0.0002
-....\mathoff
+.....\special{color pop}
+....\penalty 10000
+....\glue 0.5
+....\kern 0.0
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\TU/times(0)/m/n/12.045 test
 ....\kern -0.0002
@@ -609,7 +606,7 @@ Completed box being shipped out [1]
 ....\glue(\rightskip) 0.0
 ...\penalty 300
 ...\glue(\baselineskip) 7.75946
-...\hbox(9.73952+1.1292)x426.79135, glue set 414.74634fil
+...\hbox(9.73952+1.1292)x426.79135, glue set 414.74635fil
 ....\TU/SimSun.ttc(0)/m/n/12.045 试
 ....\kern -0.00017
 ....\kern 0.00017
@@ -942,7 +939,7 @@ C.}
 ....\glue(\rightskip) 0.0
 ...\penalty 15150
 ...\glue(\baselineskip) 5.31995
-...\hbox(8.64557+2.25401)x405.71262, glue set 322.87122fil, shifted 21.07874
+...\hbox(8.64557+2.25401)x405.71262, glue set 322.8712fil, shifted 21.07874
 ....\TU/SimSun.ttc(0)/m/n/10.53937 科
 ....\glue 0.0 plus 0.41463
 ....\TU/SimSun.ttc(0)/m/n/10.53937 学

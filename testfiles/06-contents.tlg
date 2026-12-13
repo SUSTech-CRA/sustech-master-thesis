@@ -581,7 +581,7 @@ Completed box being shipped out [1]
 ....\special{color pop}
 ..\glue 8.5359
 ..\glue(\lineskip) 0.0
-..\vbox(674.33032+0.0)x426.79135, glue set 456.99326fil
+..\vbox(674.33032+0.0)x426.79135, glue set 456.99324fil
 ...\write-{}
 ...\write1{\pp@pagectr{footnote}{1}{\theabspage }{\thepage }}
 ...\write1{\@writefile{toc}{\protect \contentsline {chapter}{\protect \numberline \ETC.}
@@ -861,7 +861,7 @@ Completed box being shipped out [2]
 ....\special{color pop}
 ..\glue 8.5359
 ..\glue(\lineskip) 0.0
-..\vbox(674.33032+0.0)x426.79135, glue set 553.34296fil
+..\vbox(674.33032+0.0)x426.79135, glue set 553.34293fil
 ...\write-{}
 ...\write1{\pp@pagectr{footnote}{2}{\theabspage }{\thepage }}
 ...\write1{\@writefile{toc}{\protect \contentsline {chapter}{\protect \numberline \ETC.}
@@ -1065,7 +1065,7 @@ Completed box being shipped out [3]
 ....\special{color pop}
 ..\glue 8.5359
 ..\glue(\lineskip) 0.0
-..\vbox(674.33032+0.0)x426.79135, glue set 581.64087fil
+..\vbox(674.33032+0.0)x426.79135, glue set 581.64091fil
 ...\write-{}
 ...\write1{\ttl@writefile{toc}{\protect \setcounter {tocdepth}{0}}}
 ...\write-{}
@@ -1101,7 +1101,7 @@ Completed box being shipped out [3]
 ...\penalty 10000
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
-...\hbox(9.88066+1.22331)x426.79135, glue set 342.47638fil
+...\hbox(9.88066+1.22331)x426.79135, glue set 342.47636fil
 ....\hbox(0.0+0.0)x24.09
 ....\TU/SimSun.ttc(0)/m/n/12.045 结
 ....\glue 0.0 plus 0.52307

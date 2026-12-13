@@ -309,7 +309,7 @@ Completed box being shipped out [2]
 ....\special{color pop}
 ..\glue 8.5359
 ..\glue(\lineskip) 0.0
-..\vbox(674.33032+0.0)x426.79135, glue set 577.19617fil
+..\vbox(674.33032+0.0)x426.79135, glue set 577.19614fil
 ...\write-{}
 ...\write1{\@writefile{toc}{\protect \contentsline {chapter}{附表清单}{\thepage \ET
 C.}
@@ -547,7 +547,7 @@ Completed box being shipped out [3]
 ....\special{color pop}
 ..\glue 8.5359
 ..\glue(\lineskip) 0.0
-..\vbox(674.33032+0.0)x426.79135, glue set 591.1441fil
+..\vbox(674.33032+0.0)x426.79135, glue set 591.14415fil
 ...\write-{}
 ...\write1{\@writefile{toc}{\protect \contentsline {chapter}{插图和附表清单\ETC.}
 ...\write-{}
@@ -786,7 +786,7 @@ Completed box being shipped out [1]
 ....\special{color pop}
 ..\glue 8.5359
 ..\glue(\lineskip) 0.0
-..\vbox(674.33032+0.0)x426.79135, glue set 408.31876fil
+..\vbox(674.33032+0.0)x426.79135, glue set 408.31874fil
 ...\write-{}
 ...\write1{\pp@pagectr{footnote}{1}{\theabspage }{\thepage }}
 ...\write1{\@writefile{toc}{\protect \contentsline {chapter}{\protect \numberline \ETC.}
@@ -972,12 +972,11 @@ Completed box being shipped out [1]
 .....\write1{\newlabel{tab:example}{{1-1}{\thepage }{}{table.1.1}{}}}
 .....\glue(\parskip) 0.0
 .....\glue(\parskip) 0.0
-.....\hbox(30.99467+24.68625)x426.79135, glue set 127.28862fil
+.....\hbox(31.28105+24.39987)x426.79135, glue set 127.28862fil
 ......\glue(\leftskip) 0.0 plus 1.0fil
 ......\hbox(0.0+0.0)x0.0
-......\hbox(30.99467+24.68625)x172.21411
-.......\mathon
-.......\vbox(30.99467+24.68625)x172.21411
+......\hbox(31.28105+24.39987)x172.21411
+.......\vbox(31.28105+24.39987)x172.21411
 ........\glue 0.0
 ........\rule(1.50562+0.0)x172.21411
 ........\glue 3.37436
@@ -1073,7 +1072,6 @@ Completed box being shipped out [1]
 ........\glue 2.07652
 ........\rule(1.50562+0.0)x172.21411
 ........\glue 0.0
-.......\mathoff
 ......\penalty 10000
 ......\glue(\parfillskip) 0.0
 ......\glue(\rightskip) 0.0 plus 1.0fil
@@ -1094,9 +1092,9 @@ Completed box being shipped out [1]
 ....\penalty 10000
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\TU/times(0)/m/n/12.045 1-1
+....\hbox(0.0+0.0)x0.0
 ....\kern -0.0002
 ....\kern 0.0002
-....\hbox(0.0+0.0)x0.0
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\TU/SimSun.ttc(0)/m/n/12.045 和
 ....\glue 0.0 plus 0.52307
@@ -1106,9 +1104,9 @@ Completed box being shipped out [1]
 ....\penalty 10000
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\TU/times(0)/m/n/12.045 1-1
+....\hbox(0.0+0.0)x0.0
 ....\kern -0.0002
 ....\kern 0.0002
-....\hbox(0.0+0.0)x0.0
 ....\glue 3.01125 plus 1.50562 minus 1.00374
 ....\TU/SimSun.ttc(0)/m/n/12.045 所
 ....\glue 0.0 plus 0.52307
