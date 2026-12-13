@@ -115,10 +115,21 @@
 * `build cls (sustechthesis style file)`：生成 cls 文件，仅供开发者使用。**发布版** 或 **开发版-预构建** 已包含 cls 文件，无需自行生成
 
 ### 使用 Latexmk（Windows / Linux / macOS）
-1. `latexmk sustechthesis-example.tex` 生成学位论文示例文档 sustechthesis-example.pdf；
-2. `latexmk sustechthesis-example-report.tex` 生成报告示例文档 sustechthesis-example-report.pdf；
-3. `latexmk sustechthesis.dtx` 生成说明文档 sustechthesis.pdf；
-4. `latexmk -c` 清理编译生成的辅助文件；
+
+使用源码时，先在仓库根目录运行 `make cls` 或 `xetex sustechthesis.ins`。发布包已包含文档类。本科独立包的根目录就是下表中的 `undergraduate/`。
+
+| 用途 | 常用命令 | 运行目录 |
+| --- | --- | --- |
+| 硕博论文 | `latexmk sustechthesis-example.tex` | 根目录 |
+| 本科中文论文 | `latexmk main.tex` | `undergraduate/` |
+| 本科英文论文 | `latexmk main_english.tex` | `undergraduate/` |
+| 本科中英文论文 | `latexmk main.tex main_english.tex` | `undergraduate/` |
+| 硕博报告 | `latexmk sustechthesis-example-report.tex` | 根目录 |
+| 模板说明书 | `latexmk sustechthesis.dtx` | 根目录 |
+| 清理中间文件，保留 PDF | `latexmk -c` | 对应模板目录 |
+| 同时删除编译生成的 PDF | `latexmk -C` | 对应模板目录 |
+
+默认生成与入口文件同名的 PDF。清理单个文档时，在命令后指定入口文件，例如 `latexmk -c main.tex` 或 `latexmk -c sustechthesis-example.tex`。
 
 ### 使用 Makefile 编译
 
@@ -128,11 +139,11 @@
 | --- | --- | --- |
 | 硕博论文（默认） | `make` | `make graduate`、`make thesis` |
 | 本科中英文论文 | `make undergraduate` | |
-| 全部论文示例 | `make all` | |
+| 全部论文示例（含本科和硕博） | `make all` | |
 | 硕博报告 | `make report` | |
 | 模板说明书 | `make doc` | `l3build doc` |
 | 说明书和硕博论文 | `make doc graduate` | `make doc thesis` |
-| 说明书和全部论文示例 | `make all-dev` | `make doc all` |
+| 说明书和全部论文示例（含本科和硕博） | `make all-dev` | `make doc all` |
 | 生成本科和硕博文档类 | `make cls` | `xetex sustechthesis.ins` |
 | 统计硕博论文字数 | `make wordcount` | |
 | 硕博预览（中英文论文、Biber 示例和三类中英文报告） | `make graduate-previews` | `make test-pdf` |
@@ -143,7 +154,7 @@
 | 清理中间文件，保留 PDF | `make clean` | |
 | 同时删除生成的 PDF、文档类和发布产物 | `make cleanall` | |
 
-`make all` 和 `make all-dev` 编译当前包内的全部论文，报告需单独运行 `make report`。两组预览 PDF 均保存在 `public-test/`。
+独立包只编译本包内的论文。报告需单独运行 `make report`。两组预览 PDF 均保存在 `public-test/`。
 
 `make cls` 将硕博文档类生成在根目录，本科文档类生成在 `undergraduate/`。`l3build doc` 在 `build/doc/` 中编译说明书，再将 `sustechthesis.pdf` 复制到根目录。
 
