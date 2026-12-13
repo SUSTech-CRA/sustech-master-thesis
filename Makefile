@@ -42,6 +42,8 @@ $(CLSFILE): $(SOURCES)
 doc: $(PACKAGE).pdf
 
 ifneq ($(wildcard undergraduate/Makefile),)
+all: undergraduate
+
 .PHONY: undergraduate undergraduate-cn undergraduate-en clean-undergraduate cleanall-undergraduate
 undergraduate: undergraduate-cn undergraduate-en
 undergraduate-cn undergraduate-en: cls
