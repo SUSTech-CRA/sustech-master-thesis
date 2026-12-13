@@ -76,7 +76,7 @@ make dist VERSION=vX.Y.Z
 
 附件位于 `dist/vX.Y.Z/`。省略 `VERSION` 时使用 `dev-build` 文件名。开发版 CI 另在编译前运行 `test/update-dist.py --dev --sha` 写入提交标识。
 
-CI 在 TeX Live 容器内运行 `make dist-github`，再在宿主机运行 `python3 test/package-release.py <版本>`。日常 CI 和发布构建均使用 `make undergraduate-previews` 编译本科中英文示例。本科模板不参与 `.tlg` 回归测试。
+CI 在 TeX Live 容器内运行 `make dist-github`，再在宿主机运行 `python3 test/package-release.py <版本>`。日常 CI 和发布构建均使用 `make graduate-previews` 和 `make undergraduate-previews` 分别生成硕博和本科预览。本科模板不参与 `.tlg` 回归测试。
 
 ## 3. 提交并推送
 

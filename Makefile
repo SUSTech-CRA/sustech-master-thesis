@@ -22,12 +22,15 @@ else
 	RM = rm -f
 endif
 
-.PHONY: all all-dev clean cleanall clean-graduate thesis viewthesis report viewreport dist dist-github undergraduate-previews doc viewdoc cls test test-pdf test-regression test-portable wordcount FORCE_MAKE
+.PHONY: all all-dev clean cleanall clean-graduate graduate thesis viewthesis report viewreport dist dist-github graduate-previews undergraduate-previews doc viewdoc cls test test-pdf test-regression test-portable wordcount FORCE_MAKE
 
-thesis: $(THESIS).pdf
+.DEFAULT_GOAL := graduate
+
+graduate: $(THESIS).pdf
+thesis: graduate
 report: $(REPORT).pdf
 
-all: thesis
+all: graduate
 
 all-dev: doc all
 
@@ -52,6 +55,9 @@ cleanall: cleanall-undergraduate
 endif
 
 # CI and releases share these PDF builds. Only graduate templates use l3build.
+graduate-previews: cls
+	bash test/test.sh
+
 undergraduate-previews: cls
 	mkdir -p public-test undergraduate/build/release-cn undergraduate/build/release-en
 	cd undergraduate && $(LATEXMK) -outdir=build/release-cn main.tex
@@ -59,7 +65,7 @@ undergraduate-previews: cls
 	cp undergraduate/build/release-cn/main.pdf public-test/$(PACKAGE)-undergraduate-cn.pdf
 	cp undergraduate/build/release-en/main_english.pdf public-test/$(PACKAGE)-undergraduate-en.pdf
 
-dist-github: doc thesis test-portable test-pdf clean undergraduate-previews
+dist-github: doc thesis test-portable graduate-previews clean undergraduate-previews
 
 dist: dist-github
 	python3 test/package-release.py "$(VERSION)"
@@ -82,7 +88,7 @@ viewthesis: thesis
 viewreport: report
 	$(LATEXMK) -pv $(REPORT)
 
-test: test-regression test-pdf
+test: test-regression graduate-previews
 
 test-regression:
 	l3build check
@@ -91,8 +97,8 @@ test-regression:
 test-portable:
 	l3build check thesis english reports layout
 
-test-pdf: cls FORCE_MAKE
-	bash test/test.sh
+# Backward compatibility for existing scripts.
+test-pdf: graduate-previews
 
 clean: clean-graduate
 

@@ -122,9 +122,10 @@
 
 ### 使用 Makefile 编译
 * `make undergraduate` 编译本科中英文论文，其他本科命令见[本科毕业论文](#本科毕业论文)
-* `make thesis`     生成硕博论文
+* `make` 或 `make graduate` 默认编译硕博论文
+* `make thesis` 是 `make graduate` 的别名
 * `make report`     生成报告
-* `make all`        生成硕博论文，与 `make thesis` 等效
+* `make all` 与 `make graduate` 等效
 * `make clean`      清理硕博和本科示例的中间文件，保留 PDF
 * `make cleanall`   同时删除生成的示例 PDF、文档类和发布产物
 * `make wordcount`  论文字数统计
@@ -133,7 +134,7 @@
 * `make test` 依次运行日志回归测试和 PDF 编译测试
 * `make test-regression` 仅运行日志回归测试，等价于 `l3build check`
 * `make test-portable` 运行跨版本的配置、编号、报告字段和版面尺寸检查
-* `make test-pdf` 仅编译研究生中英文论文、Biber 论文和三类中英文报告，结果保存在 `public-test/`
+* `make graduate-previews` 编译硕博中英文论文、Biber 示例和三类中英文报告，结果保存在 `public-test/`
 * `make undergraduate-previews` 编译本科中英文论文，结果保存在 `public-test/`
 
 日常 CI 在每个 TeX Live 版本下编译本科中英文示例，PDF 随硕博示例一起上传到 GitHub Actions。只有硕博模板参与下方的 `.tlg` 回归测试。
@@ -154,9 +155,9 @@ PDF 测试需要 Bash、Make、Python 3 和 latexmk，运行时会临时修改�
 | `10-bibtex/`、`10-biblatex/` | BibTeX 顺序编码制与著者出版年制、Biber 顺序编码制的引用与文献表 |
 | `11` 至 `14` | 附录、致谢、个人简历、双面打印时的页眉页脚 |
 
-GitHub Actions 在 TeX Live 2022 至 2025 的年度镜像和 `latest` 上分别运行完整回归、
-文档编译和 9 份 PDF 编译。各版本独立执行。发布流程仍运行 `make test-portable`
-和 `make test-pdf`，本地用 `make test` 运行完整回归与 PDF 测试。
+GitHub Actions 在 TeX Live 2022 至 2025 的年度镜像和 `latest` 上分别运行硕博完整回归，
+并编译说明书、9 份硕博预览和 2 份本科预览。发布流程运行 `make test-portable`，
+并通过 `make graduate-previews` 和 `make undergraduate-previews` 生成两组预览。
 
 排版用例通过 `\showoutput` 记录页面结构、字体和间距。各版本共用测试输入和默认
 `.tlg`（当前来自 TeX Live 2026）。只有与默认输出不同的用例才在

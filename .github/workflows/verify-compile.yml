@@ -63,7 +63,7 @@ jobs:
         run: python test/update-dist.py --dev --sha ${GITHUB_SHA}
 
       - name: Build documentation and graduate examples
-        run: make doc test-pdf
+        run: make doc graduate-previews
 
       - name: Build Chinese and English undergraduate examples
         run: make undergraduate-previews
