@@ -11,14 +11,15 @@
 <summary>目录</summary>
 
 - [下载](#下载)
+- [模板结构](#模板结构)
+- [升级](#升级)
 - [使用](#使用)
   - [本科毕业论文](#本科毕业论文) · [Liii STEM](#liii-stem-模板) · [LaTeX](#latex-模板)
   - [硕博学位论文](#硕博学位论文) · [切换文档类型](#切换文档类型)
   - [在线编辑器](#使用-latex-在线编辑器) · [VS Code](#使用-vs-code-编译)
   - [Latexmk](#使用-latexmk-编译) · [Makefile](#使用-makefile-编译) · [Docker](#使用-docker-编译)
   - [相关资料](#相关资料)
-- [模板结构](#模板结构)
-- [升级](#升级) · [更新日志](#更新日志)
+- [更新日志](#更新日志)
 - [问题反馈](#问题反馈) · [致谢](#致谢)
 - [测试指南](TESTING.md) · [发布流程](RELEASE.md)
 
@@ -42,6 +43,41 @@
 * 硕博论文预览为 `sustechthesis-example-cn.pdf` 和 `sustechthesis-example-en.pdf`，另有 Biber 示例、开题报告、年度考核报告、专业学位研究生实践计划和模板说明书 `sustechthesis.pdf`。
 
 开发版预构建来自 `master` 分支，示例封面显示提交哈希的前 7 位，如 `vABC1234.DEV.BUILD`。源码可从 [GitHub](https://github.com/SUSTech-CRA/sustech-master-thesis) 或 [SUSTech-Git](https://mirrors.sustech.edu.cn/git/liziwl/sustech-master-thesis) 获取。
+
+## 模板结构
+
+### 文档内容
+* `undergraduate/` [本科模板及配置文件](#本科毕业论文)
+* `sustech-setup.tex` 示例文档基本配置（论文标题、作者等元数据）
+* `sustechthesis-example.tex` 学位论文示例文档
+* `sustechthesis-example-report.tex` 报告示例文档，包括开题报告，年度考核报告，专业学位研究生实践计划
+* `data/` 示例文档章节具体内容
+* `figures/` 示例文档图片目录
+* `ref/` 示例文档参考文献目录
+
+### 样式控制
+* `sustechthesis.cls` 硕博文档类
+* `undergraduate/sustechthesis-undergraduate.cls` 本科文档类
+* `fonts/` 本科和硕博模板共用的字体
+* `sustechthesis-*.bst` BIBTEX 参考文献表样式文件
+
+### 编译脚本
+* `Makefile` 构建脚本
+* `latexmkrc` latexmk 配置文件
+
+## 升级
+
+### 发布版
+
+下载对应的发布包，保留自己的论文正文和配置文件。升级时同步更新包根目录的 `fonts/`。旧版本科包中 `fonts/times/` 下的四个字体已移到 `fonts/`，请以新包的目录结构和文件名大小写为准。
+
+* 本科 LaTeX 模板更新 `main.tex` 所在目录中的 `sustechthesis-undergraduate.cls`。
+* 硕博模板更新根目录的 `sustechthesis.dtx`、`sustechthesis.ins` 和 `sustechthesis.cls`。
+* 使用全部模板包时，按上述目录分别更新。
+
+### 开发版
+
+克隆仓库或下载源码后，在根目录运行 `make cls` 或 `xetex sustechthesis.ins`，生成[两份文档类](#样式控制)。
 
 ## 使用
 
@@ -194,41 +230,6 @@ docker run -it --rm \
   - P2: Overleaf 写作实操指南，时长39:33
   - P3: LaTeX 入门及本地环境搭建指南，时长07:58
 - [模板使用培训材料（PDF）](https://github.com/SUSTech-CRA/latex-talk-master)
-
-## 模板结构
-
-### 文档内容
-* `undergraduate/` [本科模板及配置文件](#本科毕业论文)
-* `sustech-setup.tex` 示例文档基本配置（论文标题、作者等元数据）
-* `sustechthesis-example.tex` 学位论文示例文档
-* `sustechthesis-example-report.tex` 报告示例文档，包括开题报告，年度考核报告，专业学位研究生实践计划
-* `data/` 示例文档章节具体内容
-* `figures/` 示例文档图片目录
-* `ref/` 示例文档参考文献目录
-
-### 样式控制
-* `sustechthesis.cls` 硕博文档类
-* `undergraduate/sustechthesis-undergraduate.cls` 本科文档类
-* `fonts/` 本科和硕博模板共用的字体
-* `sustechthesis-*.bst` BIBTEX 参考文献表样式文件
-
-### 编译脚本
-* `Makefile` 构建脚本
-* `latexmkrc` latexmk 配置文件
-
-## 升级
-
-### 发布版
-
-下载对应的发布包，保留自己的论文正文和配置文件。升级时同步更新包根目录的 `fonts/`。旧版本科包中 `fonts/times/` 下的四个字体已移到 `fonts/`，请以新包的目录结构和文件名大小写为准。
-
-* 本科 LaTeX 模板更新 `main.tex` 所在目录中的 `sustechthesis-undergraduate.cls`。
-* 硕博模板更新根目录的 `sustechthesis.dtx`、`sustechthesis.ins` 和 `sustechthesis.cls`。
-* 使用全部模板包时，按上述目录分别更新。
-
-### 开发版
-
-克隆仓库或下载源码后，在根目录运行 `make cls` 或 `xetex sustechthesis.ins`，生成[两份文档类](#样式控制)。
 
 ## 更新日志
 
