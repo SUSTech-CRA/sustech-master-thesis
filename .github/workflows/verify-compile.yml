@@ -3,12 +3,28 @@ name: Verify and sync
 on: [push, pull_request]
 
 jobs:
-  regression:
-    name: Full l3build regression (TeX Live latest)
+  build_latex:
     runs-on: ubuntu-latest
-    container: texlive/texlive:latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # 保留当前年度及此前四个年度的 TeX Live；每年新增一版并移除最旧版本。
+        # `latest` 是当前年度 TeX Live 的滚动镜像，historic tag 对应固定年度版本：
+        # https://hub.docker.com/r/texlive/texlive/tags
+        texlive:
+          - latest # TeX Live 2026
+          - TL2025-historic
+          - TL2024-historic
+          - TL2023-historic
+          - TL2022-historic
+    container: texlive/texlive:${{ matrix.texlive }}
     steps:
-      - uses: actions/checkout@v6
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
 
       - name: Check all regression cases
         shell: bash
@@ -34,40 +50,18 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@v7
         with:
-          name: l3build-failures-latest
+          name: l3build-failures-${{ matrix.texlive }}
           retention-days: 14
           path: |
             regression.log
             regression-failures/
             build/unpacked/*.log
 
-  build_latex:
-    runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        # 保留当前年度及此前四个年度的 TeX Live；每年新增一版并移除最旧版本。
-        # `latest` 是当前年度 TeX Live 的滚动镜像，historic tag 对应固定年度版本：
-        # https://hub.docker.com/r/texlive/texlive/tags
-        texlive:
-          - latest # TeX Live 2026
-          - TL2025-historic
-          - TL2024-historic
-          - TL2023-historic
-          - TL2022-historic
-    container: texlive/texlive:${{ matrix.texlive }}
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v6
-
-      - uses: actions/setup-python@v6
-        with:
-          python-version: '3.12'
-
       - name: Meta-data normalization
         run: python test/update-dist.py --dev --sha ${GITHUB_SHA}
 
       - name: run texlive docker container
-        run: make doc test-portable test-pdf
+        run: make doc test-pdf
 
       - name: Publish PDF as actions assets
         uses: actions/upload-artifact@v7
