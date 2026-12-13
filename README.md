@@ -11,7 +11,7 @@
 <summary>目录</summary>
 
 - [下载](#下载)
-- [模板结构](#模板结构)
+- [模板结构](#模板结构) · [本科与硕博文件对照](#本科与硕博文件对照) · [共用源码与字体](#共用源码与字体)
 - [升级](#升级)
 - [使用](#使用)
   - [本科毕业论文](#本科毕业论文) · [Liii STEM](#liii-stem-模板) · [LaTeX](#latex-模板)
@@ -46,24 +46,37 @@
 
 ## 模板结构
 
-### 文档内容
-* `undergraduate/` [本科模板及配置文件](#本科毕业论文)
-* `sustech-setup.tex` 示例文档基本配置（论文标题、作者等元数据）
-* `sustechthesis-example.tex` 学位论文示例文档
-* `sustechthesis-example-report.tex` 报告示例文档，包括开题报告，年度考核报告，专业学位研究生实践计划
-* `data/` 示例文档章节具体内容
-* `figures/` 示例文档图片目录
-* `ref/` 示例文档参考文献目录
+### 本科与硕博文件对照
 
-### 样式控制
-* `sustechthesis.cls` 硕博文档类
-* `undergraduate/sustechthesis-undergraduate.cls` 本科文档类
-* `fonts/` 本科和硕博模板共用的字体
-* `sustechthesis-*.bst` BIBTEX 参考文献表样式文件
+下表路径相对于各自的模板目录。使用源码或全部包时，本科文件在 `undergraduate/`，硕博文件在根目录。使用独立包时，从解压后的根目录查找对应一列的文件。
 
-### 编译脚本
-* `Makefile` 构建脚本
-* `latexmkrc` latexmk 配置文件
+| 用途 | 本科 | 硕博 |
+| --- | --- | --- |
+| 论文入口与章节顺序 | 中文 `main.tex`、英文 `main_english.tex` | `sustechthesis-example.tex` |
+| 报告入口 | — | `sustechthesis-example-report.tex` |
+| 题目、作者、院系和导师 | `config/info.tex` | `sustech-setup.tex` |
+| 宏包与自定义命令 | `config/preamble.tex` | `sustech-setup.tex` |
+| 正文章节 | 中文 `sections/examples/`、英文 `sections/examples_english/` | `data/` |
+| 图片与校徽 | `figures/logo/` | `figures/` |
+| 参考文献 | `references.bib` | `ref/refs.bib`、`ref/appendix.bib` |
+| 文献样式 | 在 `config/preamble.tex` 中配置 | `sustechthesis-*.bst` 或在 `sustech-setup.tex` 中配置 |
+| LaTeX 文档类 | `sustechthesis-undergraduate.cls` | `sustechthesis.cls` |
+| Liii STEM 模板 | `SUSTech-thesis-undergraduate-v20260308.tmu` | — |
+| 编译脚本与配置 | `Makefile`、`latexmkrc` | `Makefile`、`latexmkrc` |
+
+两套模板的 `Makefile` 和 `latexmkrc` 各自独立。请按 [Makefile](#使用-makefile-编译) 或 [Latexmk](#使用-latexmk-编译) 表格中的目录运行命令。
+
+### 共用源码与字体
+
+以下路径相对于仓库或全部包的根目录。两个独立包均在根目录的 `fonts/` 中提供各自所需的字体。
+
+| 适用范围 | 文件 | 用途 |
+| --- | --- | --- |
+| 本科和硕博共用 | `sustechthesis.dtx`、`sustechthesis.ins` | 前者包含两套文档类的实现，后者将它们提取到各自的模板目录 |
+| 本科和硕博共用 | `fonts/SimSun.ttc`、`fonts/SimHei.ttf`、`fonts/times*.ttf` | 宋体、黑体和 Times New Roman |
+| 仅本科 | `fonts/SimSunB.ttf` | 宋体缺字时使用的扩展汉字字体 |
+| 仅硕博 | `fonts/SimKai.ttf`、`fonts/SimFang.ttf` | 楷体和仿宋 |
+| 仅硕博 | `fonts/arial*.ttf`、`fonts/cour*.ttf`、`fonts/CambriaMath.otf` | Arial、Courier New 和 Cambria Math |
 
 ## 升级
 
@@ -77,7 +90,7 @@
 
 ### 开发版
 
-克隆仓库或下载源码后，在根目录运行 `make cls` 或 `xetex sustechthesis.ins`，生成[两份文档类](#样式控制)。
+克隆仓库或下载源码后，在根目录运行 `make cls` 或 `xetex sustechthesis.ins`，生成[两份文档类](#本科与硕博文件对照)。
 
 ## 使用
 
@@ -95,17 +108,7 @@
 
 #### LaTeX 模板
 
-本科模板使用 XeLaTeX 和 Biber。请在本科模板目录中修改以下文件，无需修改硕博模板的 `sustech-setup.tex`。本科独立包使用解压后的根目录，源码和全部包使用 `undergraduate/`。
-
-| 文件 | 用途 |
-| --- | --- |
-| `main.tex`、`main_english.tex` | 选择中英文入口，调整章节顺序 |
-| `config/info.tex` | 填写论文题目、作者、院系和导师等信息 |
-| `config/preamble.tex` | 加载宏包，定义命令 |
-| `sections/examples/`、`sections/examples_english/` | 编辑中英文示例章节 |
-| `references.bib` | 维护参考文献 |
-
-源码和全部包中的本科、硕博模板共用根目录的 `fonts/`，请保留目录结构。在线编辑时建议上传本科独立包。
+本科模板使用 XeLaTeX 和 Biber。请按[文件对照表](#本科与硕博文件对照)中的本科一列填写论文信息、编辑章节。源码和全部包共用根目录的 `fonts/`，请保留目录结构。在线编辑时建议上传本科独立包。
 
 ### 硕博学位论文
 
