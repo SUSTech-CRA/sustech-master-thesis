@@ -37,7 +37,7 @@
 
 ### 本科毕业论文
 
-[本科模板](undergraduate/) 引自 [sustechthesis v1.4.0](https://github.com/iydon/sustechthesis/tree/v1.4.0)。可按编辑工具选择以下模板。
+[本科模板](undergraduate/) 引自 [sustechthesis v1.4.0](https://github.com/iydon/sustechthesis/tree/v1.4.0)。请参阅南科大教学工作部[毕业论文页面](https://tao.sustech.edu.cn/xueshengfuwu/biyelunwen/)中的《南方科技大学本科生毕业设计论文撰写规范》和中英文样例。排版要求以学校发布的撰写规范为准。
 
 #### Liii STEM 模板
 
@@ -49,12 +49,31 @@
 
 本科模板使用独立的文档类，无需修改根目录的 `sustech-setup.tex`。开发版预构建的本科和研究生示例封面均显示提交哈希的前 7 位，例如 `vABC1234.DEV.BUILD`。
 
-1. 使用源码时，在仓库根目录运行 `make cls` 或 `xetex sustechthesis.ins`。使用发布包时跳过此步。
-2. 在 `main.tex` 所在目录运行 `latexmk main.tex` 编译中文示例，或运行 `latexmk main_english.tex` 编译英文示例。
+在本科模板目录中修改以下文件。使用本科独立包时，该目录就是解压后的根目录。
+
+| 文件 | 用途 |
+| --- | --- |
+| `main.tex`、`main_english.tex` | 选择中英文入口，调整章节顺序 |
+| `config/info.tex` | 填写论文题目、作者、院系和导师等信息 |
+| `config/preamble.tex` | 加载宏包，定义命令 |
+| `sections/examples/`、`sections/examples_english/` | 编辑中英文示例章节 |
+| `references.bib` | 维护参考文献 |
+
+本科模板使用 XeLaTeX 和 Biber。发布包已包含文档类。使用源码时，`make` 会自动生成文档类。如果直接用 `latexmk` 编译源码，请先在仓库根目录运行 `make cls` 或 `xetex sustechthesis.ins`。
+
+| 操作 | 源码或全部包根目录 | 本科模板目录 |
+| --- | --- | --- |
+| 编译中英文论文 | `make undergraduate` | `make` 或 `make thesis` |
+| 只编译中文 | `make undergraduate-cn` | `make cn` 或 `latexmk main.tex` |
+| 只编译英文 | `make undergraduate-en` | `make en` 或 `latexmk main_english.tex` |
+| 清理辅助文件，保留 PDF | `make clean-undergraduate` | `make clean` |
+| 同时清理编译生成的 PDF | `make cleanall-undergraduate` | `make cleanall` |
+
+在本科模板目录运行 `make viewthesis` 可预览中英文论文。也可用 `latexmk -c main.tex` 单独清理中文论文的辅助文件。
 
 本科独立包的 `fonts/` 与 `main.tex` 在同一目录。源码和全部模板包中的本科、硕博模板共用根目录的 `fonts/`。如需单独上传本科项目到在线编辑器，请使用本科独立包。
 
-### 编译前的建议
+### 硕博模板编译前的建议
 
 1. 在撰写论文时，我们不推荐使用原有的 `sustechthesis-example.tex` 这一名称。建议将其复制一份，改为其他的名字（如 `thesis.tex` 或 `main.tex`）。需要注意，如果使用了来自 `data` 目录中的 `tex` 文件，则重命名主文件后，其顶端的 `!TeX root` 选项也需要相应修改。
 2. 需要注意，如果更改了主文件的名称，则需要修改 `Makefile` 顶端的 `THESIS` 变量定义；或修改 `latexmk` 命令后的参数。
@@ -102,11 +121,12 @@
 4. `latexmk -c` 清理编译生成的辅助文件；
 
 ### 使用 Makefile 编译
-* `make thesis`     生成论文
+* `make undergraduate` 编译本科中英文论文，其他本科命令见[本科毕业论文](#本科毕业论文)
+* `make thesis`     生成硕博论文
 * `make report`     生成报告
-* `make all`        生成论文，与 `make thesis` 等效
-* `make clean`      删除示例文件的中间文件（不含 pdf）
-* `make cleanall`   删除示例文件的中间文件和 pdf
+* `make all`        生成硕博论文，与 `make thesis` 等效
+* `make clean`      清理硕博和本科示例的中间文件，保留 PDF
+* `make cleanall`   同时删除生成的示例 PDF、文档类和发布产物
 * `make wordcount`  论文字数统计
 * `make doc`        生成文档，也可用 `l3build doc` 在 `build/doc/` 中编译并将生成的 `sustechthesis.pdf` 复制到仓库根目录
 * `make cls`        在根目录生成研究生文档类，在 `undergraduate/` 目录生成本科文档类
@@ -114,6 +134,9 @@
 * `make test-regression` 仅运行日志回归测试，等价于 `l3build check`
 * `make test-portable` 运行跨版本的配置、编号、报告字段和版面尺寸检查
 * `make test-pdf` 仅编译研究生中英文论文、Biber 论文和三类中英文报告，结果保存在 `public-test/`
+* `make undergraduate-previews` 编译本科中英文论文，结果保存在 `public-test/`
+
+日常 CI 在每个 TeX Live 版本下编译本科中英文示例，PDF 随硕博示例一起上传到 GitHub Actions。只有硕博模板参与下方的 `.tlg` 回归测试。
 
 ### 维护回归测试
 

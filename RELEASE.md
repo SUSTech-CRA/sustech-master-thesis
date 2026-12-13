@@ -65,7 +65,7 @@ git diff --stat
 使用 TeX Live 执行与 CI 对应的构建和测试：
 
 ```shell
-make doc test
+make doc test undergraduate-previews
 ```
 
 在完整的 Git 工作树中运行以下命令，生成与发布流程相同的附件。打包脚本读取 Git 跟踪的文件和指定的生成文件，需使用 Python 3.9 或更高版本。
@@ -76,7 +76,7 @@ make dist VERSION=vX.Y.Z
 
 附件位于 `dist/vX.Y.Z/`。省略 `VERSION` 时使用 `dev-build` 文件名。开发版 CI 另在编译前运行 `test/update-dist.py --dev --sha` 写入提交标识。
 
-CI 在 TeX Live 容器内运行 `make dist-github`，再在宿主机运行 `python3 test/package-release.py <版本>`。本科中英文预览仅在发布构建中生成，不加入回归测试。
+CI 在 TeX Live 容器内运行 `make dist-github`，再在宿主机运行 `python3 test/package-release.py <版本>`。日常 CI 和发布构建均使用 `make undergraduate-previews` 编译本科中英文示例。本科模板不参与 `.tlg` 回归测试。
 
 ## 3. 提交并推送
 

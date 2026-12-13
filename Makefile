@@ -22,7 +22,7 @@ else
 	RM = rm -f
 endif
 
-.PHONY: all all-dev clean cleanall thesis viewthesis report viewreport dist dist-github undergraduate-previews doc viewdoc cls test test-pdf test-regression test-portable wordcount FORCE_MAKE
+.PHONY: all all-dev clean cleanall clean-graduate thesis viewthesis report viewreport dist dist-github undergraduate-previews doc viewdoc cls test test-pdf test-regression test-portable wordcount FORCE_MAKE
 
 thesis: $(THESIS).pdf
 report: $(REPORT).pdf
@@ -38,9 +38,22 @@ $(CLSFILE): $(SOURCES)
 
 doc: $(PACKAGE).pdf
 
-# Build undergraduate previews only for distribution, outside the test suite.
+ifneq ($(wildcard undergraduate/Makefile),)
+.PHONY: undergraduate undergraduate-cn undergraduate-en clean-undergraduate cleanall-undergraduate
+undergraduate: undergraduate-cn undergraduate-en
+undergraduate-cn undergraduate-en: cls
+	$(MAKE) -C undergraduate $(@:undergraduate-%=%)
+
+clean-undergraduate cleanall-undergraduate:
+	$(MAKE) -C undergraduate $(@:%-undergraduate=%)
+
+clean: clean-undergraduate
+cleanall: cleanall-undergraduate
+endif
+
+# CI and releases share these PDF builds. Only graduate templates use l3build.
 undergraduate-previews: cls
-	mkdir -p public-test
+	mkdir -p public-test undergraduate/build/release-cn undergraduate/build/release-en
 	cd undergraduate && $(LATEXMK) -outdir=build/release-cn main.tex
 	cd undergraduate && $(LATEXMK) -outdir=build/release-en main_english.tex
 	cp undergraduate/build/release-cn/main.pdf public-test/$(PACKAGE)-undergraduate-cn.pdf
@@ -81,14 +94,16 @@ test-portable:
 test-pdf: cls FORCE_MAKE
 	bash test/test.sh
 
-clean:
+clean: clean-graduate
+
+clean-graduate:
 	l3build clean
 	$(LATEXMK) -c $(PACKAGE).dtx $(THESIS) $(REPORT)
 	-@$(RM) -rf *.aux *.bbl *.blg
 	-@$(RM) -rf _minted-*
 	-@$(RM) -rf *~ *_markdown_* *.markdown.*
 
-cleanall: clean
+cleanall: clean-graduate
 	-@$(RM) $(CLSFILE)
 	-@$(RM) -rf public-test dist
 	-@$(RM) $(PACKAGE).pdf $(THESIS).pdf $(REPORT).pdf
