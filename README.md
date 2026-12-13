@@ -125,7 +125,9 @@
 * `make` 或 `make graduate` 默认编译硕博论文
 * `make thesis` 是 `make graduate` 的别名
 * `make report`     生成报告
-* `make all` 编译当前包内的全部论文示例。源码和全部包会编译硕博论文及本科中英文论文，独立包只编译本包的论文。报告和说明书分别使用 `make report` 和 `make doc` 编译。
+* `make all` 编译当前包内的全部论文示例。源码和全部包包含硕博论文及本科中英文论文，独立包只编译本包的论文。
+* `make all-dev` 等同于 `make doc all`，编译模板说明书和全部论文示例。报告需另用 `make report` 编译。
+* `make doc thesis` 等同于 `make doc graduate`，只编译模板说明书和硕博论文。
 * `make clean`      清理硕博和本科示例的中间文件，保留 PDF
 * `make cleanall`   同时删除生成的示例 PDF、文档类和发布产物
 * `make wordcount`  论文字数统计
