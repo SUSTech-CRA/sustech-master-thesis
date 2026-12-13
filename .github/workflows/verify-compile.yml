@@ -6,6 +6,7 @@ jobs:
   build_latex:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         # 保留当前年度及此前四个年度的 TeX Live；每年新增一版并移除最旧版本。
         # `latest` 是当前年度 TeX Live 的滚动镜像，historic tag 对应固定年度版本：
@@ -25,11 +26,44 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Check all regression cases
+        env:
+          SUSTECH_TEXLIVE: ${{ matrix.texlive }}
+        shell: bash
+        run: make test-regression 2>&1 | tee regression.log
+
+      - name: Collect failed cases
+        if: failure()
+        shell: bash
+        run: |
+          mkdir -p regression-failures
+          shopt -s globstar nullglob
+          for diff in build/test*/**/*.diff; do
+            stem=${diff%.diff}
+            base=${stem%.xetex}
+            for file in "$diff" "$stem.log" "$base.log" "$base.blg"; do
+              if [[ -f "$file" ]]; then
+                cp --parents "$file" regression-failures/
+              fi
+            done
+          done
+
+      - name: Upload regression diagnostics
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: l3build-failures-${{ matrix.texlive }}
+          retention-days: 14
+          path: |
+            regression.log
+            regression-failures/
+            build/unpacked/*.log
+
       - name: Meta-data normalization
         run: python test/update-dist.py --dev --sha ${GITHUB_SHA}
 
       - name: run texlive docker container
-        run: make doc test
+        run: make doc test-pdf
 
       - name: Publish PDF as actions assets
         uses: actions/upload-artifact@v7
@@ -42,7 +76,7 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     name: Sync to other git service
-    if: github.repository_owner == 'SUSTech-CRA'
+    if: github.event_name == 'push' && github.repository_owner == 'SUSTech-CRA'
     timeout-minutes: 10
     concurrency: 
       group: sync-job

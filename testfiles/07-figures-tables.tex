@@ -1,0 +1,48 @@
+\input{regression-test.tex}
+\input{sustechthesis-log-test-config.tex}
+\documentclass[degree=doctor,language=chinese]{sustechthesis}
+
+\thusetup{
+  date         = {2020-12-20},
+  defense-date = {2020-12-20},
+}
+
+\begin{document}
+\START
+\showoutput
+
+\frontmatter
+
+\listoffigures
+\listoftables
+\listoffiguresandtables
+
+\mainmatter
+
+\chapter{图表示例}
+
+\begin{figure}[h]
+  \centering
+  \rule{1cm}{1cm}
+  \caption{图序与图题置于图的下方}
+  \label{fig:example}
+\end{figure}
+
+\begin{table}[h]
+  \centering
+  \caption{表序与表题置于表的上方}
+  \label{tab:example}
+  \begin{tabular}{cccc}
+    \toprule
+    表头 1 & 表头 2 & 表头 3 & 表头 4 \\
+    \midrule
+    第 1 行 & & & \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+如图~\ref{fig:example} 和表~\ref{tab:example} 所示。
+
+\clearpage
+\OMIT
+\end{document}

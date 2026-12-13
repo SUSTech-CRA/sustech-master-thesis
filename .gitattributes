@@ -1,0 +1,4 @@
+# Preserve significant spaces in generated l3build reference logs.
+testfiles/**/*.tlg whitespace=-blank-at-eol
+testfiles/save.sh text eol=lf
+test/test.sh text eol=lf

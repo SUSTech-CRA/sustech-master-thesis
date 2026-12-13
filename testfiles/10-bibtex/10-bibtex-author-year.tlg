@@ -1,0 +1,1475 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+第1章
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(2)/m/n' will be
+(Font)              scaled to size 12.04628pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(2)/m/n' will be
+(Font)              scaled to size 8.79378pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(2)/m/n' will be
+(Font)              scaled to size 7.22777pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(3)/m/n' will be
+(Font)              scaled to size 12.0437pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(3)/m/n' will be
+(Font)              scaled to size 8.7919pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(3)/m/n' will be
+(Font)              scaled to size 7.22623pt on input line ....
+(10-bibtex-author-year.bbl
+Completed box being shipped out [1]
+\vbox(710.18088+4.1104)x439.87962
+.\hbox(0.0+0.0)x0.0
+..\kern -72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil
+...\kern -72.26999
+...\hbox(0.0+0.0)x0.0
+....\hbox(0.0+0.0)x0.0, shifted 845.04684
+.....\kern 0.0
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\hbox(0.0+0.0)x0.0, glue set 72.26999fil, shifted 72.26999
+.....\kern -72.26999
+.....\special{pdf:obj @pgfcolorspaces <<>>}
+.....\special{pdf:put @resources << /ColorSpace @pgfcolorspaces >>}
+.....\special{pdf:put @pgfcolorspaces <<  /pgfprgb [/Pattern /DeviceRGB]  >>}
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue -72.26997
+.\vbox(782.45085+4.1104)x426.79135, shifted 13.08827
+..\vbox(76.82234+0.0)x426.79135, glue set 63.12115fil
+...\glue 0.0 plus 1.0fil
+...\hbox(13.70119+0.0)x426.79135
+....\special{color push gray 0}
+....\hbox(13.70119+0.0)x426.79135
+.....\hbox(13.70119+0.0)x426.79135
+......\vbox(13.70119+0.0)x426.79135
+.......\hbox(9.59079+4.1104)x426.79135
+........\hbox(0.0+0.0)x0.0, glue set - 426.79135fil
+.........\vbox(0.0+0.0)x426.79135
+..........\hbox(0.0+0.0)x426.79135, glue set 213.39568fil
+...........\hbox(0.0+0.0)x0.0
+...........\penalty 10000
+...........\glue(\parfillskip) 0.0 plus 1.0fil
+...........\glue(\rightskip) 0.0 plus 1.0fil
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fill
+........\vbox(9.59079+4.1104)x426.79135
+.........\hbox(9.59079+4.1104)x426.79135, glue set 158.944fil
+..........\glue(\leftskip) 0.0 plus 1.0fil
+..........\hbox(0.0+0.0)x0.0
+..........\TU/SimSun.ttc(0)/m/n/10.53937 第
+..........\glue 2.63484 plus 1.31741 minus 0.87828
+..........\TU/times(0)/m/n/10.53937 1
+..........\glue 2.63484 plus 1.31741 minus 0.87828
+..........\TU/SimSun.ttc(0)/m/n/10.53937 章
+..........\kern -0.00017
+..........\kern 0.00017
+..........\glue 10.53937
+..........\TU/SimSun.ttc(0)/m/n/10.53937 著
+..........\glue 0.0 plus 0.41463
+..........\TU/SimSun.ttc(0)/m/n/10.53937 者
+..........\TU/times(0)/m/n/10.53937 -
+..........\discretionary
+..........\TU/SimSun.ttc(0)/m/n/10.53937 出
+..........\glue 0.0 plus 0.41463
+..........\TU/SimSun.ttc(0)/m/n/10.53937 版
+..........\glue 0.0 plus 0.41463
+..........\TU/SimSun.ttc(0)/m/n/10.53937 年
+..........\glue 0.0 plus 0.41463
+..........\TU/SimSun.ttc(0)/m/n/10.53937 制
+..........\kern -0.00017
+..........\kern 0.00017
+..........\rule(9.59079+4.1104)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0
+..........\glue(\rightskip) 0.0 plus 1.0fil
+........\glue 0.0 plus 1.0fill
+........\hbox(0.0+0.0)x0.0, glue set - 426.79135fil
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+.........\vbox(0.0+0.0)x426.79135
+..........\hbox(0.0+0.0)x426.79135, glue set 426.79135fil
+...........\glue(\leftskip) 0.0 plus 1.0fil
+...........\hbox(0.0+0.0)x0.0
+...........\penalty 10000
+...........\glue(\parfillskip) 0.0
+...........\glue(\rightskip) 0.0
+.......\glue 0.0
+.......\rule(0.7528+0.0)x426.79135
+.......\glue -0.7528
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\special{color pop}
+..\glue 8.5359
+..\glue(\lineskip) 0.0
+..\vbox(674.33032+0.0)x426.79135, glue set 360.29066fil
+...\write-{}
+...\special{color push gray 0}
+...\write-{}
+...\write-{}
+...\write1{\pp@pagectr{footnote}{1}{\theabspage }{\thepage }}
+...\write1{\@writefile{toc}{\protect \contentsline {chapter}{\protect \numberline \ETC.}
+...\marks1{\__mark_value:nn {1}{第1章\hskip 1em\relax 著者-出版年制}}
+...\marks2{\__mark_value:nn {2}{}}
+...\glue(\topskip) 12.0
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 20.12 plus -1.0
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\hbox(13.29968+1.69382)x426.79135, glue set 129.52376fil
+....\glue(\leftskip) 0.0 plus 1.0fil
+....\TU/SimHei.ttf(0)/m/n/16.06 第
+....\glue 4.46198 plus 2.23099 minus 1.48732
+....\TU/arial(0)/m/n/16.06 1
+....\glue 4.46198 plus 2.23099 minus 1.48732
+....\TU/SimHei.ttf(0)/m/n/16.06 章
+....\kern -0.00017
+....\kern 0.00017
+....\glue 16.06
+....\TU/SimHei.ttf(0)/m/n/16.06 著
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 者
+....\TU/arial(0)/m/n/16.06 -
+....\discretionary
+....\TU/SimHei.ttf(0)/m/n/16.06 出
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 版
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 年
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 制
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 10000
+....\glue(\parfillskip) 0.0
+....\glue(\rightskip) 0.0 plus 1.0fil
+...\penalty 10000
+...\glue 36.135 plus -1.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\hbox(9.92772+2.57602)x426.79135, glue set 280.25172fil
+....\hbox(0.0+0.0)x24.09
+....\TU/SimSun.ttc(0)/m/n/12.045 引
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 用
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 张
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 昆
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 等
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 (1994
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 )
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/SimSun.ttc(0)/m/n/12.045 测
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 试
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 7.14592
+...\hbox(10.35306+2.57602)x426.79135, glue set 270.95888fil
+....\hbox(0.0+0.0)x24.09
+....\TU/SimSun.ttc(0)/m/n/12.045 引
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 用
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 张
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 昆
+....\kern -0.00017
+....\kern 0.00017
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/SimSun.ttc(0)/m/n/12.045 等
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 (1994
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 )
+....\kern -0.0002
+....\kern 0.0002
+....\hbox(5.94205+0.0)x8.79285, shifted -4.41101
+.....\special{color push gray 0}
+.....\TU/times(0)/m/n/8.79285 42
+.....\kern -0.0002
+.....\kern 0.0002
+.....\special{color pop}
+....\penalty 10000
+....\glue 0.5
+....\kern 0.0
+....\TU/SimSun.ttc(0)/m/n/12.045 测
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 试
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 7.57126
+...\hbox(9.92772+2.57602)x426.79135, glue set 271.21799fil
+....\hbox(0.0+0.0)x24.09
+....\TU/SimSun.ttc(0)/m/n/12.045 引
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 用
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 (
+....\TU/SimSun.ttc(0)/m/n/12.045 张
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 昆
+....\kern -0.00017
+....\kern 0.00017
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/SimSun.ttc(0)/m/n/12.045 等
+....\kern -0.00017
+....\kern 0.00017
+....\TU/times(0)/m/n/12.045 ,
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 1994
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 )
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/SimSun.ttc(0)/m/n/12.045 测
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 试
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 7.14592
+...\hbox(10.35306+2.57602)x426.79135, glue set 267.94763fil
+....\hbox(0.0+0.0)x24.09
+....\TU/SimSun.ttc(0)/m/n/12.045 引
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 用
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 (
+....\TU/SimSun.ttc(0)/m/n/12.045 张
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 昆
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 等
+....\kern -0.00017
+....\kern 0.00017
+....\TU/times(0)/m/n/12.045 ,
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 1994
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 )
+....\kern -0.0002
+....\kern 0.0002
+....\hbox(5.94205+0.0)x8.79285, shifted -4.41101
+.....\special{color push gray 0}
+.....\TU/times(0)/m/n/8.79285 42
+.....\kern -0.0002
+.....\kern 0.0002
+.....\special{color pop}
+....\penalty 10000
+....\glue 0.5
+....\kern 0.0
+....\TU/SimSun.ttc(0)/m/n/12.045 测
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 试
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 7.71242
+...\hbox(9.78656+2.57602)x426.79135, glue set 262.18423fil
+....\hbox(0.0+0.0)x24.09
+....\TU/SimSun.ttc(0)/m/n/12.045 引
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 用
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 (
+....\TU/SimSun.ttc(0)/m/n/12.045 见
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 竺
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 可
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 桢
+....\kern -0.00017
+....\kern 0.00017
+....\TU/times(0)/m/n/12.045 ,
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 1973
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 )
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/SimSun.ttc(0)/m/n/12.045 测
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 试
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 7.14592
+...\hbox(10.35306+2.57602)x426.79135, glue set 255.90263fil
+....\hbox(0.0+0.0)x24.09
+....\TU/SimSun.ttc(0)/m/n/12.045 引
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 用
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 (
+....\TU/SimSun.ttc(0)/m/n/12.045 见
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 竺
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 可
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 桢
+....\kern -0.00017
+....\kern 0.00017
+....\TU/times(0)/m/n/12.045 ,
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 1973
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 )
+....\kern -0.0002
+....\kern 0.0002
+....\hbox(5.94205+0.0)x8.79285, shifted -4.41101
+.....\special{color push gray 0}
+.....\TU/times(0)/m/n/8.79285 42
+.....\kern -0.0002
+.....\kern 0.0002
+.....\special{color pop}
+....\penalty 10000
+....\glue 0.5
+....\kern 0.0
+....\TU/SimSun.ttc(0)/m/n/12.045 测
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 试
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 9.1357
+...\hbox(8.36328+2.57602)x426.79135, glue set 269.88292fil
+....\hbox(0.0+0.0)x24.09
+....\TU/times(0)/m/n/12.045 Citation
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 Dupont
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 (1974
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 )
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 test
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 9.1357
+...\hbox(8.36328+2.57602)x426.79135, glue set 266.87167fil
+....\hbox(0.0+0.0)x24.09
+....\TU/times(0)/m/n/12.045 Citation
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 (Dupont
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 ,
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 1974
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 )
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 test
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 7.14592
+...\hbox(10.35306+2.57602)x426.79135, glue set 219.4677fil
+....\hbox(0.0+0.0)x24.09
+....\TU/times(0)/m/n/12.045 Citation
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 (see
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 Merkt
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 et
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 10000
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 al.
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 ,
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 1995
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 )
+....\kern -0.0002
+....\kern 0.0002
+....\hbox(5.94205+0.0)x8.79285, shifted -4.41101
+.....\special{color push gray 0}
+.....\TU/times(0)/m/n/8.79285 42
+.....\kern -0.0002
+.....\kern 0.0002
+.....\special{color pop}
+....\penalty 10000
+....\glue 0.5
+....\kern 0.0
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 test
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 7.71242
+...\hbox(9.78656+2.57602)x426.79135, glue set 201.62402fil
+....\hbox(0.0+0.0)x24.09
+....\TU/SimSun.ttc(0)/m/n/12.045 引
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 用
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 (
+....\TU/SimSun.ttc(0)/m/n/12.045 竺
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 可
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 桢
+....\kern -0.00017
+....\kern 0.00017
+....\TU/times(0)/m/n/12.045 ,
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 1973
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 ;
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 Dupont
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 ,
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 1974
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 )
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/SimSun.ttc(0)/m/n/12.045 测
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 试
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 7.57126
+...\hbox(9.92772+2.57602)x426.79135, glue set 0.42941
+....\hbox(0.0+0.0)x24.09
+....\TU/SimSun.ttc(0)/m/n/12.045 引
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 用
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 (
+....\TU/SimSun.ttc(0)/m/n/12.045 姜
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 锡
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 洲
+....\kern -0.00017
+....\kern 0.00017
+....\TU/times(0)/m/n/12.045 ,
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 1980
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 ;
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/SimSun.ttc(0)/m/n/12.045 郑
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 开
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 青
+....\kern -0.00017
+....\kern 0.00017
+....\TU/times(0)/m/n/12.045 ,
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 1987
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 ;
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/SimSun.ttc(0)/m/n/12.045 中
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 华
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 人
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 民
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 共
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 和
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 国
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 国
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 家
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 技
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 术
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 监
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 督
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 局
+....\kern -0.00017
+....\kern 0.00017
+....\TU/times(0)/m/n/12.045 ,
+....\kern -0.0002
+....\kern 0.0002
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 1994
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 )
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/SimSun.ttc(0)/m/n/12.045 测
+....\glue(\rightskip) 0.0
+...\penalty 300
+...\glue(\baselineskip) 7.75946
+...\hbox(9.73952+1.1292)x426.79135, glue set 414.74635fil
+....\TU/SimSun.ttc(0)/m/n/12.045 试
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue -1.1292
+...\glue 0.0 plus 1.0fil
+...\glue 0.0
+...\glue 0.0 plus 0.0001fil
+..\glue(\baselineskip) 7.14894
+..\hbox(15.61334+4.1104)x426.79135
+...\special{color push gray 0}
+...\hbox(15.61334+4.1104)x426.79135
+....\hbox(15.61334+4.1104)x426.79135
+.....\vbox(15.61334+4.1104)x426.79135
+......\rule(0.0+0.0)x426.79135
+......\glue 6.02255
+......\hbox(9.59079+4.1104)x426.79135
+.......\hbox(0.0+0.0)x0.0, glue set - 426.79135fil
+........\vbox(0.0+0.0)x426.79135
+.........\hbox(0.0+0.0)x426.79135, glue set 213.39568fil
+..........\hbox(0.0+0.0)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0 plus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+.......\glue 0.0 plus 1.0fill
+.......\vbox(9.59079+4.1104)x426.79135
+........\hbox(9.59079+4.1104)x426.79135, glue set 210.76083fil
+.........\glue(\leftskip) 0.0 plus 1.0fil
+.........\hbox(0.0+0.0)x0.0
+.........\TU/times(0)/m/n/10.53937 1
+.........\kern -0.0002
+.........\kern 0.0002
+.........\rule(9.59079+4.1104)x0.0
+.........\penalty 10000
+.........\glue(\parfillskip) 0.0
+.........\glue(\rightskip) 0.0 plus 1.0fil
+.......\glue 0.0 plus 1.0fill
+.......\hbox(0.0+0.0)x0.0, glue set - 426.79135fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\vbox(0.0+0.0)x426.79135
+.........\hbox(0.0+0.0)x426.79135, glue set 426.79135fil
+..........\glue(\leftskip) 0.0 plus 1.0fil
+..........\hbox(0.0+0.0)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0
+..........\glue(\rightskip) 0.0
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\special{color pop}
+.\kern -714.29128
+.\hbox(0.0+0.0)x0.0
+..\kern -72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil
+...\kern -72.26999
+...\hbox(0.0+0.0)x0.0
+....\hbox(0.0+0.0)x0.0, shifted 845.04684
+.....\kern 0.0
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\kern 714.29128
+.\kern 0.0
+)
+Completed box being shipped out [2]
+\vbox(710.18088+4.1104)x439.87962
+.\hbox(0.0+0.0)x0.0
+..\kern -72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil
+...\kern -72.26999
+...\hbox(0.0+0.0)x0.0
+....\hbox(0.0+0.0)x0.0, shifted 845.04684
+.....\kern 0.0
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\hbox(0.0+0.0)x0.0, glue set 72.26999fil, shifted 72.26999
+.....\kern -72.26999
+.....\special{pdf:put @resources << /ColorSpace @pgfcolorspaces >>}
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue -72.26997
+.\vbox(782.45085+4.1104)x426.79135, shifted 13.08827
+..\vbox(76.82234+0.0)x426.79135, glue set 63.12115fil
+...\glue 0.0 plus 1.0fil
+...\hbox(13.70119+0.0)x426.79135
+....\special{color push gray 0}
+....\hbox(13.70119+0.0)x426.79135
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+.....\hbox(13.70119+0.0)x426.79135
+......\vbox(13.70119+0.0)x426.79135
+.......\hbox(9.59079+4.1104)x426.79135
+........\hbox(0.0+0.0)x0.0, glue set - 426.79135fil
+.........\vbox(0.0+0.0)x426.79135
+..........\hbox(0.0+0.0)x426.79135, glue set 213.39568fil
+...........\hbox(0.0+0.0)x0.0
+...........\penalty 10000
+...........\glue(\parfillskip) 0.0 plus 1.0fil
+...........\glue(\rightskip) 0.0 plus 1.0fil
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fill
+........\vbox(9.59079+4.1104)x426.79135
+.........\hbox(9.59079+4.1104)x426.79135, glue set 192.31694fil
+..........\glue(\leftskip) 0.0 plus 1.0fil
+..........\hbox(0.0+0.0)x0.0
+..........\TU/SimSun.ttc(0)/m/n/10.53937 参
+..........\glue 0.0 plus 0.41463
+..........\TU/SimSun.ttc(0)/m/n/10.53937 考
+..........\glue 0.0 plus 0.41463
+..........\TU/SimSun.ttc(0)/m/n/10.53937 文
+..........\glue 0.0 plus 0.41463
+..........\TU/SimSun.ttc(0)/m/n/10.53937 献
+..........\kern -0.00017
+..........\kern 0.00017
+..........\rule(9.59079+4.1104)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0
+..........\glue(\rightskip) 0.0 plus 1.0fil
+........\glue 0.0 plus 1.0fill
+........\hbox(0.0+0.0)x0.0, glue set - 426.79135fil
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+.........\vbox(0.0+0.0)x426.79135
+..........\hbox(0.0+0.0)x426.79135, glue set 426.79135fil
+...........\glue(\leftskip) 0.0 plus 1.0fil
+...........\hbox(0.0+0.0)x0.0
+...........\penalty 10000
+...........\glue(\parfillskip) 0.0
+...........\glue(\rightskip) 0.0
+.......\glue 0.0
+.......\rule(0.7528+0.0)x426.79135
+.......\glue -0.7528
+....\special{color pop}
+..\glue 8.5359
+..\glue(\lineskip) 0.0
+..\vbox(674.33032+0.0)x426.79135, glue set 369.41904fil
+...\write-{}
+...\write1{\@writefile{toc}{\protect \contentsline {chapter}{参考文献}{\thepage \ET
+C.}
+...\write-{}
+...\glue(\topskip) 12.0
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 20.12 plus -1.0
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\hbox(13.17422+1.69382)x426.79135, glue set 181.27568fil
+....\glue(\leftskip) 0.0 plus 1.0fil
+....\TU/SimHei.ttf(0)/m/n/16.06 参
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 考
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 文
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 献
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 10000
+....\glue(\parfillskip) 0.0
+....\glue(\rightskip) 0.0 plus 1.0fil
+...\penalty 10000
+...\glue 36.135 plus -1.0
+...\marks1{\__mark_value:nn {3}{参考文献}}
+...\penalty 10000
+...\marks2{\__mark_value:nn {4}{参考文献}}
+...\penalty 10000
+...\marks3{\__mark_value:nn {5}{参考文献}}
+...\penalty 10000
+...\glue 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\hbox(8.68675+2.09448)x405.71262, glue set 92.48947fil, shifted 21.07874
+....\hbox(0.0+0.0)x-21.07874
+.....\glue -21.07874
+.....\glue -24.0
+.....\glue -6.0
+.....\hbox(0.0+0.0)x24.0, glue set 24.0fill
+......\special{color push gray 0}
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fill
+......\special{color pop}
+.....\glue 6.0
+....\penalty 0
+....\TU/SimSun.ttc(0)/m/n/10.53937 姜
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 锡
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 洲
+....\TU/times(0)/m/n/10.53937 ,
+....\glue 2.63484 plus 1.64676 minus 0.70262
+....\TU/times(0)/m/n/10.53937 1980.
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/SimSun.ttc(0)/m/n/10.53937 一
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 种
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 温
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 热
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 外
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 敷
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 药
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 制
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 备
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 方
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 案
+....\TU/times(0)/m/n/10.53937 :
+....\glue 3.51312 plus 2.63483 minus 0.43913
+....\TU/SimSun.ttc(0)/m/n/10.53937 中
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 国
+....\TU/times(0)/m/n/10.53937 ,
+....\glue 2.63484 plus 1.64676 minus 0.70262
+....\TU/times(0)/m/n/10.53937 88105607.3
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 0
+....\TU/times(0)/m/n/10.53937 [P].
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/times(0)/m/n/10.53937 ....-..-...
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 3.01125 plus 3.01125 minus 3.01125
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 5.27876
+...\hbox(8.68675+2.09448)x405.71262, glue set 0.21675, shifted 21.07874
+....\hbox(0.0+0.0)x-21.07874
+.....\glue -21.07874
+.....\glue -24.0
+.....\glue -6.0
+.....\hbox(0.0+0.0)x24.0, glue set 24.0fill
+......\special{color push gray 0}
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fill
+......\special{color pop}
+.....\glue 6.0
+....\penalty 0
+....\TU/SimSun.ttc(0)/m/n/10.53937 张
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 昆
+....\TU/times(0)/m/n/10.53937 ,
+....\glue 2.63484 plus 1.64676 minus 0.70262
+....\TU/SimSun.ttc(0)/m/n/10.53937 冯
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 立
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 群
+....\TU/times(0)/m/n/10.53937 ,
+....\glue 2.63484 plus 1.64676 minus 0.70262
+....\TU/SimSun.ttc(0)/m/n/10.53937 余
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 昌
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 钰
+....\TU/times(0)/m/n/10.53937 ,
+....\glue 2.63484 plus 1.64676 minus 0.70262
+....\TU/SimSun.ttc(0)/m/n/10.53937 等
+....\TU/times(0)/m/n/10.53937 ,
+....\glue 2.63484 plus 1.64676 minus 0.70262
+....\TU/times(0)/m/n/10.53937 1994.
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/SimSun.ttc(0)/m/n/10.53937 机
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 器
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 人
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 柔
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 性
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 手
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 腕
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 的
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 球
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 面
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 齿
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 轮
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 设
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 计
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 研
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 究
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 0
+....\TU/times(0)/m/n/10.53937 [J].
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/SimSun.ttc(0)/m/n/10.53937 清
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 华
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 大
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 学
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 学
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 报
+....\TU/times(0)/m/n/10.53937 :
+....\glue 3.51312 plus 2.63483 minus 0.43913
+....\TU/SimSun.ttc(0)/m/n/10.53937 自
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 然
+....\glue(\rightskip) 0.0
+...\penalty 15150
+...\glue(\baselineskip) 5.31995
+...\hbox(8.64557+2.25401)x405.71262, glue set 322.8712fil, shifted 21.07874
+....\TU/SimSun.ttc(0)/m/n/10.53937 科
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 学
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 版
+....\TU/times(0)/m/n/10.53937 ,
+....\glue 2.63484 plus 1.64676 minus 0.70262
+....\TU/times(0)/m/n/10.53937 34
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 0
+....\TU/times(0)/m/n/10.53937 (2):
+....\glue 3.51312 plus 2.63483 minus 0.43913
+....\TU/times(0)/m/n/10.53937 1-7.
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 3.01125 plus 3.01125 minus 3.01125
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 5.11923
+...\hbox(8.68675+2.09448)x405.71262, glue set 132.01208fil, shifted 21.07874
+....\hbox(0.0+0.0)x-21.07874
+.....\glue -21.07874
+.....\glue -24.0
+.....\glue -6.0
+.....\hbox(0.0+0.0)x24.0, glue set 24.0fill
+......\special{color push gray 0}
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fill
+......\special{color pop}
+.....\glue 6.0
+....\penalty 0
+....\TU/SimSun.ttc(0)/m/n/10.53937 郑
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 开
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 青
+....\TU/times(0)/m/n/10.53937 ,
+....\glue 2.63484 plus 1.64676 minus 0.70262
+....\TU/times(0)/m/n/10.53937 1987.
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/SimSun.ttc(0)/m/n/10.53937 通
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 讯
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 系
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 统
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 模
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 拟
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 及
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 软
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 件
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 0
+....\TU/times(0)/m/n/10.53937 [D].
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/SimSun.ttc(0)/m/n/10.53937 北
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 京
+....\TU/times(0)/m/n/10.53937 :
+....\glue 3.51312 plus 2.63483 minus 0.43913
+....\TU/SimSun.ttc(0)/m/n/10.53937 清
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 华
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 大
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 学
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 无
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 线
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 电
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 系
+....\TU/times(0)/m/n/10.53937 .
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 3.01125 plus 3.01125 minus 3.01125
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 5.27876
+...\hbox(8.68675+2.09448)x405.71262, glue set 0.2033, shifted 21.07874
+....\hbox(0.0+0.0)x-21.07874
+.....\glue -21.07874
+.....\glue -24.0
+.....\glue -6.0
+.....\hbox(0.0+0.0)x24.0, glue set 24.0fill
+......\special{color push gray 0}
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fill
+......\special{color pop}
+.....\glue 6.0
+....\penalty 0
+....\TU/SimSun.ttc(0)/m/n/10.53937 中
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 华
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 人
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 民
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 共
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 和
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 国
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 国
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 家
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 技
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 术
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 监
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 督
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 局
+....\TU/times(0)/m/n/10.53937 ,
+....\glue 2.63484 plus 1.64676 minus 0.70262
+....\TU/times(0)/m/n/10.53937 1994.
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/times(0)/m/n/10.53937 GB3100-3102.
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/SimSun.ttc(0)/m/n/10.53937 中
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 华
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 人
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 民
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 共
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 和
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 国
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 国
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 家
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 标
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 准
+....\TU/times(0)/m/n/10.53937 -
+....\discretionary
+....\TU/SimSun.ttc(0)/m/n/10.53937 量
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 与
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 单
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 位
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 0
+....\TU/times(0)/m/n/10.53937 [S].
+....\glue(\rightskip) 0.0
+...\penalty 15150
+...\glue(\baselineskip) 5.27876
+...\hbox(8.68675+1.07039)x405.71262, glue set 301.78217fil, shifted 21.07874
+....\TU/SimSun.ttc(0)/m/n/10.53937 北
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 京
+....\TU/times(0)/m/n/10.53937 :
+....\glue 3.51312 plus 2.63483 minus 0.43913
+....\TU/SimSun.ttc(0)/m/n/10.53937 中
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 国
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 标
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 准
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 出
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 版
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 社
+....\TU/times(0)/m/n/10.53937 .
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 3.01125 plus 3.01125 minus 3.01125
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 6.34404
+...\hbox(8.64557+2.09448)x405.71262, glue set 183.53732fil, shifted 21.07874
+....\hbox(0.0+0.0)x-21.07874
+.....\glue -21.07874
+.....\glue -24.0
+.....\glue -6.0
+.....\hbox(0.0+0.0)x24.0, glue set 24.0fill
+......\special{color push gray 0}
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fill
+......\special{color pop}
+.....\glue 6.0
+....\penalty 0
+....\TU/SimSun.ttc(0)/m/n/10.53937 竺
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 可
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 桢
+....\TU/times(0)/m/n/10.53937 ,
+....\glue 2.63484 plus 1.64676 minus 0.70262
+....\TU/times(0)/m/n/10.53937 1973.
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/SimSun.ttc(0)/m/n/10.53937 物
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 理
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 学
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 论
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 0
+....\TU/times(0)/m/n/10.53937 [M].
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/SimSun.ttc(0)/m/n/10.53937 北
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 京
+....\TU/times(0)/m/n/10.53937 :
+....\glue 3.51312 plus 2.63483 minus 0.43913
+....\TU/SimSun.ttc(0)/m/n/10.53937 科
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 学
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 出
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 版
+....\glue 0.0 plus 0.41463
+....\TU/SimSun.ttc(0)/m/n/10.53937 社
+....\TU/times(0)/m/n/10.53937 :
+....\glue 3.51312 plus 2.63483 minus 0.43913
+....\TU/times(0)/m/n/10.53937 56-60.
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 3.01125 plus 3.01125 minus 3.01125
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 6.64766
+...\hbox(7.31786+2.2746)x405.71262, glue set - 0.56563, shifted 21.07874
+....\hbox(0.0+0.0)x-21.07874
+.....\glue -21.07874
+.....\glue -24.0
+.....\glue -6.0
+.....\hbox(0.0+0.0)x24.0, glue set 24.0fill
+......\special{color push gray 0}
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fill
+......\special{color pop}
+.....\glue 6.0
+....\penalty 0
+....\TU/times(0)/m/n/10.53937 DUPONT
+....\glue 2.63484 plus 1.31609 minus 0.87915
+....\TU/times(0)/m/n/10.53937 B,
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 1974.
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/times(0)/m/n/10.53937 Bone
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 marrow
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 transplantation
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 in
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 severe
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 combined
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 immunodeficiency
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 with
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 an
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 unre-
+....\glue(\rightskip) 0.0
+...\penalty 5250
+...\glue(\baselineskip) 6.46754
+...\hbox(7.31786+2.2746)x405.71262, glue set - 0.02014, shifted 21.07874
+....\TU/times(0)/m/n/10.53937 lated
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 MLC
+....\glue 2.63484 plus 1.31609 minus 0.87915
+....\TU/times(0)/m/n/10.53937 compatible
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 donor
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 0
+....\TU/times(0)/m/n/10.53937 [C]//
+....\kern -0.00023
+....\kern 0.00023
+....\penalty 0
+....\TU/times(0)/m/n/10.53937 WHITE
+....\glue 2.63484 plus 1.31609 minus 0.87915
+....\TU/times(0)/m/n/10.53937 H
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 10000
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 J,
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 SMITH
+....\glue 2.63484 plus 1.31609 minus 0.87915
+....\TU/times(0)/m/n/10.53937 R.
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/times(0)/m/n/10.53937 Proceedings
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 of
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 the
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 third
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 annual
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 meet-
+....\glue(\rightskip) 0.0
+...\penalty 5100
+...\glue(\baselineskip) 6.46754
+...\hbox(7.31786+2.2746)x405.71262, glue set 0.5303, shifted 21.07874
+....\TU/times(0)/m/n/10.53937 ing
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 of
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 the
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 International
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 Society
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 for
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 Experimental
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 Hematology.
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/times(0)/m/n/10.53937 Houston:
+....\glue 3.51312 plus 2.63483 minus 0.43913
+....\TU/times(0)/m/n/10.53937 International
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 Society
+....\glue(\rightskip) 0.0
+...\penalty 15000
+...\glue(\baselineskip) 6.46754
+...\hbox(7.31786+2.2746)x405.71262, glue set 245.6168fil, shifted 21.07874
+....\TU/times(0)/m/n/10.53937 for
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 Experimental
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 Hematology:
+....\glue 3.51312 plus 2.63483 minus 0.43913
+....\TU/times(0)/m/n/10.53937 44-46.
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 3.01125 plus 3.01125 minus 3.01125
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 6.46754
+...\hbox(7.31786+2.2746)x405.71262, glue set 0.30937, shifted 21.07874
+....\hbox(0.0+0.0)x-21.07874
+.....\glue -21.07874
+.....\glue -24.0
+.....\glue -6.0
+.....\hbox(0.0+0.0)x24.0, glue set 24.0fill
+......\special{color push gray 0}
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fil
+......\glue 0.0 plus 1.0fill
+......\special{color pop}
+.....\glue 6.0
+....\penalty 0
+....\TU/times(0)/m/n/10.53937 MERKT
+....\glue 2.63484 plus 1.31609 minus 0.87915
+....\TU/times(0)/m/n/10.53937 F,
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 MACKENZIE
+....\glue 2.63484 plus 1.31609 minus 0.87915
+....\TU/times(0)/m/n/10.53937 S
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 10000
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 R,
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 SOFTLEY
+....\glue 2.63484 plus 1.31609 minus 0.87915
+....\TU/times(0)/m/n/10.53937 T
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 10000
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 P,
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 1995.
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/times(0)/m/n/10.53937 Rotational
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 Autoionization
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 Dynamics
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 in
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 High
+....\glue(\rightskip) 0.0
+...\penalty 15150
+...\glue(\baselineskip) 6.46754
+...\hbox(7.31786+2.2746)x405.71262, glue set 142.28531fil, shifted 21.07874
+....\TU/times(0)/m/n/10.53937 Rydberg
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 States
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 of
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 Nitrogen
+....\kern -0.0002
+....\kern 0.0002
+....\penalty 0
+....\TU/times(0)/m/n/10.53937 [J].
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\glue 1.15933 plus 3.478 minus 0.73782
+....\TU/times(0)/m/n/10.53937 J
+....\glue 2.63484 plus 1.31609 minus 0.87915
+....\TU/times(0)/m/n/10.53937 Chem
+....\glue 2.63484 plus 1.31741 minus 0.87828
+....\TU/times(0)/m/n/10.53937 Phys,
+....\glue 2.63484 plus 1.64676 minus 0.70262
+....\TU/times(0)/m/n/10.53937 103:
+....\glue 3.51312 plus 2.63483 minus 0.43913
+....\TU/times(0)/m/n/10.53937 4509-4518.
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0
+...\glue 0.0
+...\glue 0.0 plus 1.0fil
+...\glue 0.0
+...\glue 0.0 plus 0.0001fil
+..\glue(\baselineskip) 7.14894
+..\hbox(15.61334+4.1104)x426.79135
+...\special{color push gray 0}
+...\hbox(15.61334+4.1104)x426.79135
+....\glue 0.0 plus 1.0fil minus 1.0fil
+....\hbox(15.61334+4.1104)x426.79135
+.....\vbox(15.61334+4.1104)x426.79135
+......\rule(0.0+0.0)x426.79135
+......\glue 6.02255
+......\hbox(9.59079+4.1104)x426.79135
+.......\hbox(0.0+0.0)x0.0, glue set - 426.79135fil
+........\vbox(0.0+0.0)x426.79135
+.........\hbox(0.0+0.0)x426.79135, glue set 213.39568fil
+..........\hbox(0.0+0.0)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0 plus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+.......\glue 0.0 plus 1.0fill
+.......\vbox(9.59079+4.1104)x426.79135
+........\hbox(9.59079+4.1104)x426.79135, glue set 210.76083fil
+.........\glue(\leftskip) 0.0 plus 1.0fil
+.........\hbox(0.0+0.0)x0.0
+.........\TU/times(0)/m/n/10.53937 2
+.........\kern -0.0002
+.........\kern 0.0002
+.........\rule(9.59079+4.1104)x0.0
+.........\penalty 10000
+.........\glue(\parfillskip) 0.0
+.........\glue(\rightskip) 0.0 plus 1.0fil
+.......\glue 0.0 plus 1.0fill
+.......\hbox(0.0+0.0)x0.0, glue set - 426.79135fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\vbox(0.0+0.0)x426.79135
+.........\hbox(0.0+0.0)x426.79135, glue set 426.79135fil
+..........\glue(\leftskip) 0.0 plus 1.0fil
+..........\hbox(0.0+0.0)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0
+..........\glue(\rightskip) 0.0
+...\special{color pop}
+.\kern -714.29128
+.\hbox(0.0+0.0)x0.0
+..\kern -72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil
+...\kern -72.26999
+...\hbox(0.0+0.0)x0.0
+....\hbox(0.0+0.0)x0.0, shifted 845.04684
+.....\kern 0.0
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\kern 714.29128
+.\kern 0.0

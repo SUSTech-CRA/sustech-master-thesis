@@ -1,0 +1,35 @@
+\input{regression-test.tex}
+\input{sustechthesis-log-test-config.tex}
+\documentclass[degree=master,language=chinese]{sustechthesis}
+
+\makeatletter
+\newcommand\layoutmetrics{%
+  \TYPE{Page: \the\paperwidth\space x \the\paperheight}%
+  \TYPE{Text: \the\textwidth\space x \the\textheight}%
+  \TYPE{Left: \the\dimexpr1in+\hoffset+\oddsidemargin\relax}%
+  \TYPE{Right: \the\dimexpr\paperwidth-1in-\hoffset-\oddsidemargin-\textwidth\relax}%
+  \TYPE{Top: \the\dimexpr1in+\voffset+\topmargin+\headheight+\headsep\relax}%
+  \TYPE{Bottom: \the\dimexpr\paperheight-1in-\voffset-\topmargin-\headheight-\headsep-\textheight\relax}%
+  \TYPE{Header: \the\headheight, gap: \the\headsep, rule: \headrulewidth}%
+  \TYPE{Footer: \the\footskip, rule: \footrulewidth}%
+  \TYPE{Body: \f@size pt, baseline: \the\baselineskip, indent: \the\parindent}%
+  {\footnotesize\TYPE{Footnote: \f@size pt, baseline: \the\baselineskip}}%
+}
+\makeatother
+
+\begin{document}
+\frontmatter
+\START
+\layoutmetrics
+\TYPE{Front: \thepage}
+\stepcounter{page}
+\TYPE{Front next: \thepage}
+\OMIT
+\mainmatter
+\TIMO
+\TYPE{Main: \thepage}
+\stepcounter{page}
+\backmatter
+\TYPE{Back: \thepage}
+\END
+\end{document}

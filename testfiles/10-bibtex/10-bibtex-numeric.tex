@@ -1,0 +1,41 @@
+\input{regression-test.tex}
+\input{sustechthesis-log-test-config.tex}
+\documentclass[degree=doctor,language=chinese]{sustechthesis}
+
+\usepackage[sort&compress]{natbib}
+\bibliographystyle{sustechthesis-numeric}
+
+\thusetup{
+  date         = {2020-12-20},
+  defense-date = {2020-12-20},
+}
+
+\begin{document}
+\START
+\showoutput
+
+\mainmatter
+
+\chapter{顺序编码制}
+
+引用\citet{zhangkun1994}测试\par
+引用\citet[42]{zhangkun1994}测试\par
+引用\citep{zhangkun1994}测试\par
+引用\citep[42]{zhangkun1994}测试\par
+引用\citep[见][]{zhukezhen1973}测试\par
+引用\citep[见][42]{zhukezhen1973}测试\par
+
+Citation \citet{dupont1974bone} test\par
+Citation \citep{dupont1974bone} test\par
+Citation \citep[see][42]{merkt1995rotational} test\par
+
+引用\citep{zhukezhen1973,dupont1974bone}测试\par
+引用\citep{zhengkaiqing1987,jiangxizhou1980,jianduju1994}测试\par
+
+\nocite{*}
+
+\bibliography{refs}
+
+\clearpage
+\OMIT
+\end{document}

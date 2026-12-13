@@ -1,0 +1,43 @@
+\input{regression-test.tex}
+\input{sustechthesis-log-test-config.tex}
+\documentclass[degree=doctor,language=chinese]{sustechthesis}
+
+\thusetup{
+  date         = {2020-12-20},
+  defense-date = {2020-12-20},
+}
+
+\begin{document}
+\START
+\showoutput
+
+\begin{committee}[name={学位论文公开评阅人和答辩委员会名单}]
+
+  \vspace{18bp}
+
+  \forcenewcolumntype{C}[1]{@{}>{\centering\arraybackslash}p{#1}}
+
+  \section*{公开评阅人名单}
+
+  \begin{center}
+    \begin{tabular}{C{3cm}C{3cm}C{9cm}@{}}
+      刘XX & 教授   & 南方科技大学                    \\
+      陈XX & 副教授 & XXXX大学                    \\
+      杨XX & 研究员 & 中国XXXX科学院XXXXXXX研究所 \\
+    \end{tabular}
+  \end{center}
+
+  \section*{答辩委员会名单}
+
+  \begin{center}
+    \begin{tabular}{C{2.75cm}C{2.98cm}C{4.63cm}C{4.63cm}@{}}
+      主席 & 赵XX & 教授 & 南方科技大学 \\
+      委员 & 刘XX & 教授 & 南方科技大学 \\
+    \end{tabular}
+  \end{center}
+
+\end{committee}
+
+\clearpage
+\OMIT
+\end{document}
