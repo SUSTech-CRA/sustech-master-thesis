@@ -34,7 +34,7 @@
 
 ### 本科毕业论文
 
-[本科模板](undergraduate/) 引自 `sustechthesis` v1.4.0，使用独立的文档类，无需修改根目录的 `sustech-setup.tex`。
+[本科模板](undergraduate/) 引自 `sustechthesis` v1.4.0，使用独立的文档类，无需修改根目录的 `sustech-setup.tex`。开发版预构建的本科和研究生示例封面均显示提交哈希的前 7 位，例如 `vABC1234.DEV.BUILD`。
 
 1. 在仓库根目录运行 `make cls` 或 `xetex sustechthesis.ins`，生成 `undergraduate/sustechthesis-undergraduate.cls`。
 2. 进入 `undergraduate/` 目录，运行 `latexmk main.tex` 编译中文示例，或运行 `latexmk main_english.tex` 编译英文示例。

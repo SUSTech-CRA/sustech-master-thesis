@@ -31,7 +31,15 @@ Changelog 维护应保持最新版本在文件上面的原则，日期格式按�
 
 <!-- BODY 正文标记，请勿移除 -->
 
-## [Unreleased](https://github.com/SUSTech-CRA/sustech-master-thesis/compare/v1.3.25...HEAD)
+## [Unreleased](https://github.com/SUSTech-CRA/sustech-master-thesis/compare/v1.5.1...HEAD)
+
+## [v1.5.1](https://github.com/SUSTech-CRA/sustech-master-thesis/compare/v1.3.25...v1.5.1) - 2026-12-13
+
+### Added
+- 新增本科毕业论文文档类和中英文示例。`make cls` 可同时生成研究生和本科文档类，两者共用版本号（[#96](https://github.com/SUSTech-CRA/sustech-master-thesis/pull/96)）。
+
+### Changed
+- 在 README 中补充学位论文和各类报告之间的切换方法。
 
 ## [v1.3.25](https://github.com/SUSTech-CRA/sustech-master-thesis/compare/v1.3.24...v1.3.25) - 2026-11-14
 
