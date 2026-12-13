@@ -6550,8 +6550,12 @@ Thesis for the Degree of \degree@level@en@noun \ of \thu@degree@domain@en%
  \RequirePackage{multirow}
  \RequirePackage{threeparttable}
 
+ % The standalone archive keeps fonts locally; the combined tree shares them.
+ \IfFileExists{fonts/times.ttf}
+   {\def\sustech@fontpath{fonts/}}
+   {\def\sustech@fontpath{../fonts/}}
  \setmainfont[
-   Path=fonts/times/,
+   Path=\sustech@fontpath,
    Extension = .ttf,
    UprightFont = * ,
    BoldFont = *bd ,
@@ -6590,14 +6594,14 @@ Thesis for the Degree of \degree@level@en@noun \ of \thu@degree@domain@en%
    \newcommand{\七号}{\zihao {7}}
    \newcommand{\八号}{\zihao {8}}
    % 字体汉化设置
-   \xeCJKsetup{EmboldenFactor=3} % 伪粗体等级
+   \xeCJKsetup{EmboldenFactor=3,AutoFallBack=true} % 伪粗体等级
    % 宋体
-   \renewcommand{\songti}{\CJKfontspec[Path=fonts/,FallBack=simsunb.ttf,AutoFakeBold]{simsun.ttc}}
-   \setCJKmainfont[Path=fonts/,FallBack=simsunb.ttf,AutoFakeBold]{simsun.ttc} % 中文默认为宋体，小四在 \documentclass 处设置
+   \renewcommand{\songti}{\CJKfontspec[Path=\sustech@fontpath,FallBack={[Path=\sustech@fontpath]SimSunB.ttf},AutoFakeBold]{SimSun.ttc}}
+   \setCJKmainfont[Path=\sustech@fontpath,FallBack={[Path=\sustech@fontpath]SimSunB.ttf},AutoFakeBold]{SimSun.ttc} % 中文默认为宋体，小四在 \documentclass 处设置
    \newcommand{\宋体}{\songti}
    % 黑体
-   \renewcommand{\heiti}{\CJKfontspec[Path=fonts/]{simhei.ttf}}
-   \setCJKsansfont[Path=fonts/]{simhei.ttf}
+   \renewcommand{\heiti}{\CJKfontspec[Path=\sustech@fontpath]{SimHei.ttf}}
+   \setCJKsansfont[Path=\sustech@fontpath]{SimHei.ttf}
    \newcommand{\黑体}{\heiti}
    % 其他
    \newcommand{\仿宋}{\fangsong}

@@ -8,6 +8,12 @@ import subprocess
 from zipfile import ZIP_DEFLATED, ZipFile
 
 
+SHARED_FONTS = (
+    "SimSun.ttc", "SimHei.ttf", "times.ttf", "timesbd.ttf", "timesbi.ttf", "timesi.ttf",
+)
+UNDERGRADUATE_ONLY = ("SimSunB.ttf",)
+
+
 def archive(path, files):
     with ZipFile(path, "w", compression=ZIP_DEFLATED) as bundle:
         for name, source in sorted(files.items()):
@@ -25,6 +31,8 @@ def package(version):
     for name in tracked:
         if name.startswith("undergraduate/"):
             undergraduate[name.removeprefix("undergraduate/")] = Path(name)
+        elif name.startswith("fonts/") and Path(name).name in UNDERGRADUATE_ONLY:
+            continue
         elif name and not name.startswith((".git", ".editorconfig", "node_modules/")):
             graduate[name] = Path(name)
 
@@ -58,6 +66,14 @@ def package(version):
     output.mkdir(parents=True, exist_ok=True)
     combined = graduate.copy()
     combined.update({f"undergraduate/{k}": v for k, v in undergraduate.items()})
+    # The combined tree resolves ../fonts from undergraduate/. Only the
+    # standalone undergraduate archive needs its own copy of the shared fonts.
+    fonts = {
+        f"fonts/{name}": Path("fonts") / name
+        for name in (*SHARED_FONTS, *UNDERGRADUATE_ONLY)
+    }
+    combined.update(fonts)
+    undergraduate.update(fonts)
     for kind, files in (("undergraduate", undergraduate), ("graduate", graduate),
                         ("all", combined)):
         archive(output / f"sustech-thesis-{kind}-{version}.zip", files)

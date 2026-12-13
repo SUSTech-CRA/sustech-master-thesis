@@ -52,6 +52,8 @@
 1. 使用源码时，在仓库根目录运行 `make cls` 或 `xetex sustechthesis.ins`。使用发布包时跳过此步。
 2. 在 `main.tex` 所在目录运行 `latexmk main.tex` 编译中文示例，或运行 `latexmk main_english.tex` 编译英文示例。
 
+本科独立包的 `fonts/` 与 `main.tex` 在同一目录。源码和全部模板包中的本科、硕博模板共用根目录的 `fonts/`。如需单独上传本科项目到在线编辑器，请使用本科独立包。
+
 ### 编译前的建议
 
 1. 在撰写论文时，我们不推荐使用原有的 `sustechthesis-example.tex` 这一名称。建议将其复制一份，改为其他的名字（如 `thesis.tex` 或 `main.tex`）。需要注意，如果使用了来自 `data` 目录中的 `tex` 文件，则重命名主文件后，其顶端的 `!TeX root` 选项也需要相应修改。
@@ -234,7 +236,7 @@ docker run -it --rm \
 
 ### 发布版
 
-下载对应的发布包，保留自己的论文正文和配置文件。
+下载对应的发布包，保留自己的论文正文和配置文件。升级时同步更新包根目录的 `fonts/`。旧版本科包中 `fonts/times/` 下的四个字体已移到 `fonts/`，请以新包的目录结构和文件名大小写为准。
 
 * 本科 LaTeX 模板更新 `main.tex` 所在目录中的 `sustechthesis-undergraduate.cls`。
 * 硕博模板更新根目录的 `sustechthesis.dtx`、`sustechthesis.ins` 和 `sustechthesis.cls`。
