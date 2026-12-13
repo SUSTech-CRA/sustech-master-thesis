@@ -4,9 +4,9 @@ on: [push, pull_request]
 
 jobs:
   regression:
-    name: Full l3build regression (TeX Live 2025)
+    name: Full l3build regression (TeX Live latest)
     runs-on: ubuntu-latest
-    container: texlive/texlive:TL2025-historic
+    container: texlive/texlive:latest
     steps:
       - uses: actions/checkout@v6
 
@@ -34,7 +34,7 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@v7
         with:
-          name: l3build-failures-TL2025
+          name: l3build-failures-latest
           retention-days: 14
           path: |
             regression.log
