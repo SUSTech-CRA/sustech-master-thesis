@@ -27,6 +27,8 @@ jobs:
           python-version: '3.12'
 
       - name: Check all regression cases
+        env:
+          SUSTECH_TEXLIVE: ${{ matrix.texlive }}
         shell: bash
         run: make test-regression 2>&1 | tee regression.log
 

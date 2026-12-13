@@ -1,0 +1,1502 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(2)/m/n' will be
+(Font)              scaled to size 12.04628pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(2)/m/n' will be
+(Font)              scaled to size 8.79378pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(2)/m/n' will be
+(Font)              scaled to size 7.22777pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(3)/m/n' will be
+(Font)              scaled to size 12.0437pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(3)/m/n' will be
+(Font)              scaled to size 8.7919pt on input line ....
+LaTeX Font Info:    Font shape `TU/CambriaMath.otf(3)/m/n' will be
+(Font)              scaled to size 7.22623pt on input line ....
+Completed box being shipped out [1]
+\vbox(710.18088+0.0)x439.87962
+.\hbox(0.0+0.0)x0.0
+..\kern -72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil
+...\kern -72.26999
+...\hbox(0.0+0.0)x0.0
+....\hbox(0.0+0.0)x0.0, shifted 845.04684
+.....\kern 0.0
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\hbox(0.0+0.0)x0.0, glue set 72.26999fil, shifted 72.26999
+.....\kern -72.26999
+.....\special{pdf:obj @pgfcolorspaces <<>>}
+.....\special{pdf:put @resources << /ColorSpace @pgfcolorspaces >>}
+.....\special{pdf:put @pgfcolorspaces <<  /pgfprgb [/Pattern /DeviceRGB]  >>}
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue -72.26997
+.\vbox(782.45085+0.0)x426.79135, shifted 13.08827
+..\vbox(76.82234+0.0)x426.79135, glue set 76.82234fil
+...\glue 0.0 plus 1.0fil
+...\hbox(0.0+0.0)x426.79135
+....\special{color push gray 0}
+....\hbox(0.0+0.0)x426.79135
+....\special{color pop}
+..\glue 8.5359
+..\glue(\lineskip) 0.0
+..\vbox(674.33032+0.0)x426.79135, glue set 53.126fil
+...\write-{}
+...\special{color push gray 0}
+...\write-{}
+...\write-{}
+...\glue(\topskip) 12.0
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 20.12 plus -1.0
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\hbox(13.29968+1.75655)x426.79135, glue set 36.7357fil
+....\glue(\leftskip) 0.0 plus 1.0fil
+....\TU/SimHei.ttf(0)/m/n/16.06 南
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 方
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 科
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 技
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 大
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 学
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 学
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 位
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 论
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 文
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 原
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 创
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 性
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 声
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 明
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 和
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 使
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 用
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 授
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 权
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 说
+....\glue 0.0 plus 1.0538
+....\TU/SimHei.ttf(0)/m/n/16.06 明
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 10000
+....\glue(\parfillskip) 0.0
+....\glue(\rightskip) 0.0 plus 1.0fil
+...\penalty 10000
+...\glue 36.135 plus -1.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\hbox(11.63722+1.53697)x426.79135, glue set 108.002fil
+....\glue(\leftskip) 0.0 plus 1.0fil
+....\hbox(0.0+0.0)x0.0
+....\TU/SimHei.ttf(0)/m/n/14.05249 南
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 方
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 科
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 技
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 大
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 学
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 学
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 位
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 论
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 文
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 原
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 创
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 性
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 声
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 明
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 10000
+....\glue(\parfillskip) 0.0
+....\glue(\rightskip) 0.0 plus 1.0fil
+...\penalty 10000
+...\glue 6.02249
+...\glue 12.045
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 8.6103
+...\hbox(9.92772+1.27036)x426.79135, glue set 0.3217
+....\hbox(0.0+0.0)x24.09
+....\TU/SimSun.ttc(0)/m/n/12.045 本
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 人
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 郑
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 重
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 声
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 明
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 ：
+....\rule(0.0+0.0)x-8.7985
+....\glue 8.7985 minus 7.29286
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 所
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 提
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 交
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 学
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 位
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 论
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 是
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 本
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 人
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 在
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 导
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 师
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 指
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 导
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 下
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 独
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 立
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 进
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 行
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 研
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 究
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 工
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 作
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 所
+....\glue(\rightskip) 0.0
+...\penalty 10000
+...\glue(\baselineskip) 8.87692
+...\hbox(9.92772+1.22331)x426.79135, glue set 0.31165
+....\TU/SimSun.ttc(0)/m/n/12.045 取
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 得
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 成
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 果
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 。
+....\rule(0.0+0.0)x-7.76338
+....\glue 7.76338 minus 6.11661
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 除
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 了
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 特
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 别
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 加
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 以
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 标
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 注
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 和
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 致
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 谢
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 内
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 容
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 外
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 ，
+....\rule(0.0+0.0)x-8.70439
+....\glue 8.70439 minus 7.24582
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 论
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 中
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 不
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 包
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 含
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 他
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 人
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 已
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 发
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 表
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 或
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 撰
+....\glue(\rightskip) 0.0
+...\glue(\baselineskip) 8.92397
+...\hbox(9.92772+1.27036)x426.79135, glue set 0.31165
+....\TU/SimSun.ttc(0)/m/n/12.045 写
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 过
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 研
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 究
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 成
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 果
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 。
+....\rule(0.0+0.0)x-7.76338
+....\glue 7.76338 minus 6.11661
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 对
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 本
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 人
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 研
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 究
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 做
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 出
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 重
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 要
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 贡
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 献
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 个
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 人
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 和
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 集
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 体
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 ，
+....\rule(0.0+0.0)x-8.70439
+....\glue 8.70439 minus 7.24582
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 均
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 已
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 在
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 中
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 作
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 了
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 明
+....\glue(\rightskip) 0.0
+...\penalty 150
+...\glue(\baselineskip) 8.87692
+...\hbox(9.92772+1.27036)x426.79135, glue set 205.69977fil
+....\TU/SimSun.ttc(0)/m/n/12.045 确
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 说
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 明
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 。
+....\rule(0.0+0.0)x-7.76338
+....\glue 7.76338 minus 6.11661
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 本
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 声
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 明
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 法
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 律
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 结
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 果
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 由
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 本
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 人
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 承
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 担
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 。
+....\rule(0.0+0.0)x-7.76338
+....\kern 0.00047
+....\kern -0.00047
+....\kern -0.18753
+....\kern 0.18753
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 12.045
+...\glue 0.0
+...\glue 12.045
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 5.3262
+...\hbox(13.47844+6.59654)x426.79135, glue set 170.68985fil
+....\hbox(0.0+0.0)x0.0
+....\hbox(13.47844+6.59654)x256.1015
+.....\mathon
+.....\vbox(13.47844+6.59654)x256.1015
+......\hbox(14.05243+6.02255)x256.1015
+.......\glue(\tabskip) 0.0
+.......\hbox(14.05243+6.02255)x216.76498
+........\rule(14.05243+6.02255)x0.0
+........\glue 6.0
+........\glue 0.00002
+........\glue 12.045
+........\glue 12.045
+........\hbox(9.92772+1.17625)x180.67497, glue set 120.44998fil
+.........\TU/SimSun.ttc(0)/m/n/12.045 作
+.........\glue 0.0 plus 0.52307
+.........\TU/SimSun.ttc(0)/m/n/12.045 者
+.........\glue 0.0 plus 0.52307
+.........\TU/SimSun.ttc(0)/m/n/12.045 签
+.........\glue 0.0 plus 0.52307
+.........\TU/SimSun.ttc(0)/m/n/12.045 名
+.........\penalty 10000
+.........\TU/SimSun.ttc(0)/m/n/12.045 ：
+.........\rule(0.0+0.0)x-8.7985
+.........\kern 0.00053
+.........\kern -0.00053
+.........\kern -0.99649
+.........\kern 0.99649
+.........\glue 8.7985 minus 7.29286
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil
+........\glue 6.0
+.......\glue(\tabskip) 0.0
+.......\hbox(14.05243+6.02255)x39.33652
+........\glue 6.0
+........\glue 0.00002
+........\TU/SimSun.ttc(0)/m/n/12.045 日
+........\glue 0.0 plus 0.52307
+........\TU/SimSun.ttc(0)/m/n/12.045 期
+........\penalty 10000
+........\TU/SimSun.ttc(0)/m/n/12.045 ：
+........\rule(0.0+0.0)x-8.7985
+........\kern 0.00053
+........\kern -0.00053
+........\kern -0.99649
+........\kern 0.99649
+........\glue 0.0 plus 1.0fil
+........\glue 6.0
+.......\glue(\tabskip) 0.0
+.....\mathoff
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue 12.045
+...\glue 0.0
+...\penalty -300
+...\glue 24.09
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 1.84123
+...\hbox(11.63722+1.53697)x426.79135, glue set 108.002fil
+....\glue(\leftskip) 0.0 plus 1.0fil
+....\hbox(0.0+0.0)x0.0
+....\TU/SimHei.ttf(0)/m/n/14.05249 南
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 方
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 科
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 技
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 大
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 学
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 学
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 位
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 论
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 文
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 使
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 用
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 授
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 权
+....\glue 0.0 plus 0.68819
+....\TU/SimHei.ttf(0)/m/n/14.05249 书
+....\kern -0.00017
+....\kern 0.00017
+....\penalty 10000
+....\glue(\parfillskip) 0.0
+....\glue(\rightskip) 0.0 plus 1.0fil
+...\penalty 10000
+...\glue 6.02249
+...\glue 12.045
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 8.6103
+...\hbox(9.92772+1.27036)x426.79135, glue set 26.0599fil
+....\hbox(0.0+0.0)x24.09
+....\TU/SimSun.ttc(0)/m/n/12.045 本
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 人
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 完
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 全
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 了
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 解
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 南
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 方
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 科
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 技
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 大
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 学
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 有
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 关
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 收
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 集
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 、
+....\rule(0.0+0.0)x-7.76338
+....\glue 7.76338 minus 6.44595
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 保
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 留
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 、
+....\rule(0.0+0.0)x-7.76338
+....\glue 7.76338 minus 6.44595
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 使
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 用
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 学
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 位
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 论
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 规
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 定
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 ，
+....\rule(0.0+0.0)x-8.70439
+....\glue 8.70439 minus 7.24582
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 即
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 ：
+....\rule(0.0+0.0)x-8.7985
+....\kern 0.00053
+....\kern -0.00053
+....\kern -0.99649
+....\kern 0.99649
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0 plus 1.0
+...\glue 0.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 8.92398
+...\hbox(9.88066+1.27036)x426.79135, glue set 190.64352fil
+....\hbox(8.13979+0.16466)x39.14624
+.....\glue 30.11249
+.....\glue 0.0
+.....\glue -6.02249
+.....\hbox(8.13979+0.16466)x9.03375
+......\special{color push gray 0}
+......\penalty 10000
+......\TU/times(0)/m/n/12.045 1.
+......\kern -0.0002
+......\kern 0.0002
+......\glue 0.0 plus 1.0fil
+......\special{color pop}
+.....\glue 6.02249
+....\penalty 0
+....\TU/SimSun.ttc(0)/m/n/12.045 按
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 学
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 校
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 规
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 定
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 提
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 交
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 学
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 位
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 论
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 电
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 子
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 版
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 本
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 。
+....\rule(0.0+0.0)x-7.76338
+....\kern 0.00047
+....\kern -0.00047
+....\kern -0.18753
+....\kern 0.18753
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 8.87692
+...\hbox(9.92772+1.27036)x426.79135, glue set 0.14053
+....\hbox(8.13979+0.16466)x39.14624
+.....\glue 30.11249
+.....\glue 0.0
+.....\glue -6.02249
+.....\hbox(8.13979+0.16466)x9.03375
+......\special{color push gray 0}
+......\penalty 10000
+......\TU/times(0)/m/n/12.045 2.
+......\kern -0.0002
+......\kern 0.0002
+......\glue 0.0 plus 1.0fil
+......\special{color pop}
+.....\glue 6.02249
+....\penalty 0
+....\TU/SimSun.ttc(0)/m/n/12.045 学
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 校
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 有
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 权
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 保
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 留
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 并
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 向
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 国
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 家
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 有
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 关
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 部
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 门
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 或
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 机
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 构
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 送
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 交
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 学
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 位
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 论
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 电
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 子
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 版
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 ，
+....\rule(0.0+0.0)x-8.70439
+....\glue 8.70439 minus 7.24582
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 允
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 许
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 论
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\glue(\rightskip) 0.0
+...\penalty 300
+...\glue(\baselineskip) 8.92398
+...\hbox(9.88066+1.22331)x426.79135, glue set 386.37474fil
+....\TU/SimSun.ttc(0)/m/n/12.045 被
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 查
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 阅
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 。
+....\rule(0.0+0.0)x-7.76338
+....\kern 0.00047
+....\kern -0.00047
+....\kern -0.18753
+....\kern 0.18753
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 8.92397
+...\hbox(9.92772+1.27036)x426.79135, glue set 0.14053
+....\hbox(8.13979+0.16466)x39.14624
+.....\glue 30.11249
+.....\glue 0.0
+.....\glue -6.02249
+.....\hbox(8.13979+0.16466)x9.03375
+......\special{color push gray 0}
+......\penalty 10000
+......\TU/times(0)/m/n/12.045 3.
+......\kern -0.0002
+......\kern 0.0002
+......\glue 0.0 plus 1.0fil
+......\special{color pop}
+.....\glue 6.02249
+....\penalty 0
+....\TU/SimSun.ttc(0)/m/n/12.045 在
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 以
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 教
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 学
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 与
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 科
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 研
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 服
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 务
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 为
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 目
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 前
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 提
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 下
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 ，
+....\rule(0.0+0.0)x-8.70439
+....\glue 8.70439 minus 7.24582
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 学
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 校
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 可
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 以
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 将
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 学
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 位
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 论
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 全
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 部
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 或
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 部
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 分
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 内
+....\glue(\rightskip) 0.0
+...\penalty 150
+...\glue(\baselineskip) 8.87692
+...\hbox(9.92772+1.27036)x426.79135, glue set 0.31165
+....\TU/SimSun.ttc(0)/m/n/12.045 容
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 存
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 储
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 在
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 有
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 关
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 数
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 据
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 库
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 提
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 供
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 检
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 索
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 ，
+....\rule(0.0+0.0)x-8.70439
+....\glue 8.70439 minus 7.24582
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 并
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 可
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 采
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 用
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 数
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 字
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 化
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 、
+....\rule(0.0+0.0)x-7.76338
+....\glue 7.76338 minus 6.44595
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 云
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 存
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 储
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 或
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 其
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 他
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 存
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 储
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 手
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 段
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 保
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 存
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 本
+....\glue(\rightskip) 0.0
+...\penalty 150
+...\glue(\baselineskip) 8.97102
+...\hbox(9.83362+1.1292)x426.79135, glue set 374.32974fil
+....\TU/SimSun.ttc(0)/m/n/12.045 学
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 位
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 论
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 。
+....\rule(0.0+0.0)x-7.76338
+....\kern 0.00047
+....\kern -0.00047
+....\kern -0.18753
+....\kern 0.18753
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0
+...\glue 0.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 9.01808
+...\hbox(9.92772+1.27036)x426.79135, glue set 19.00229fil
+....\hbox(9.22195+0.42345)x54.2025
+.....\glue 24.09
+.....\glue 0.0
+.....\glue 0.0
+.....\hbox(9.22195+0.42345)x30.1125
+......\special{color push gray 0}
+......\penalty 10000
+......\glue 6.82236 minus 5.08148
+......\rule(0.0+0.0)x-6.82236
+......\TU/SimSun.ttc(0)/m/n/12.045 （
+......\penalty 10000
+......\glue 0.0
+......\TU/times(0)/m/n/12.045 1
+......\penalty 10000
+......\TU/SimSun.ttc(0)/m/n/12.045 ）
+......\rule(0.0+0.0)x-6.82236
+......\kern 0.00041
+......\kern -0.00041
+......\kern -0.99623
+......\kern 0.99623
+......\glue 6.82236 minus 5.08148
+......\glue 0.0 plus 1.0fil
+......\special{color pop}
+.....\glue 0.0
+....\penalty 0
+....\TU/SimSun.ttc(0)/m/n/12.045 在
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 本
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 论
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 提
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 交
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 当
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 年
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 ，
+....\rule(0.0+0.0)x-8.70439
+....\glue 8.70439 minus 7.24582
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 同
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 意
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 在
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 校
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 园
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 网
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 内
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 提
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 供
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 查
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 询
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 及
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 前
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 十
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 六
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 页
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 浏
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 览
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 服
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 务
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 。
+....\rule(0.0+0.0)x-7.76338
+....\kern 0.00047
+....\kern -0.00047
+....\kern -0.18753
+....\kern 0.18753
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 8.36723
+...\hbox(10.43741+2.59953)x426.79135, glue set 0.17238
+....\hbox(9.22195+0.42345)x54.2025
+.....\glue 24.09
+.....\glue 0.0
+.....\glue 0.0
+.....\hbox(9.22195+0.42345)x30.1125
+......\special{color push gray 0}
+......\penalty 10000
+......\glue 6.82236 minus 5.08148
+......\rule(0.0+0.0)x-6.82236
+......\TU/SimSun.ttc(0)/m/n/12.045 （
+......\penalty 10000
+......\glue 0.0
+......\TU/times(0)/m/n/12.045 2
+......\penalty 10000
+......\TU/SimSun.ttc(0)/m/n/12.045 ）
+......\rule(0.0+0.0)x-6.82236
+......\kern 0.00041
+......\kern -0.00041
+......\kern -0.99623
+......\kern 0.99623
+......\glue 6.82236 minus 5.08148
+......\glue 0.0 plus 1.0fil
+......\special{color pop}
+.....\glue 0.0
+....\penalty 0
+....\TU/SimSun.ttc(0)/m/n/12.045 在
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 本
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 论
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 提
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 交
+....\kern -0.00018
+....\kern 0.00018
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\hbox(12.84497+0.0)x12.84497, shifted 2.40756
+.....\glue 6.42249
+.....\hbox(0.0+0.0)x0.0, shifted -6.42249
+......\special{pdf:bcontent}
+......\special{pdf:code q }
+......\special{pdf:code 0 G }
+......\special{pdf:code 0 g }
+......\special{pdf:code 0.3985 w }
+......\hbox(0.0+0.0)x0.0
+.......\special{pdf:code q }
+.......\glue 0.0
+.......\hbox(0.0+0.0)x0.0
+........\hbox(0.0+0.0)x0.0
+.........\special{pdf:code q }
+.........\special{pdf:code 0.79701 w }
+.........\glue 0.0
+.........\glue 0.0
+.........\glue 0.0
+.........\glue 0.0
+.........\special{pdf:code q }
+.........\special{pdf:code 0.79701 w }
+.........\special{pdf:code -6.00006 -6.00006 12.00014 12.00014 re }
+.........\special{pdf:code S }
+.........\glue 0.0
+.........\special{pdf:code Q }
+.........\special{pdf:code q }
+.........\special{pdf:code q -1 0 0 -1 0 0 cm q}
+.........\special{pdf: econtent}
+.........\special{pdf: bcontent}
+.........\special{pdf:code -1 0 0 -1 0 0 cm}
+.........\special{pdf:code q}
+.........\special{pdf: econtent}
+.........\special{pdf:code 0 J [] 0 d}
+.........\special{pdf:bcolor [1]}
+.........\special{pdf:bcolor [0]}
+.........\special{pdf:btrans matrix 1.0 0.0 0.0 1.0 0.0 0.0}
+.........\hbox(0.0+0.0)x0.0
+..........\hbox(0.0+0.0)x0.0
+...........\special{pdf:code 0 G }
+...........\special{pdf:code 0 g }
+...........\hbox(0.0+0.0)x0.0
+...........\glue 0.0
+.........\special{pdf:etrans}
+.........\special{pdf:ecolor}
+.........\special{pdf:ecolor}
+.........\special{pdf: bcontent}
+.........\special{pdf:code Q Q Q}
+.........\special{pdf:code Q }
+.........\glue 0.0
+.........\glue 0.0
+.........\special{pdf:code Q }
+.......\glue 0.0
+.......\glue 0.0
+.......\special{pdf:code Q }
+.......\glue 0.0 plus 1.0fil minus 1.0fil
+......\special{pdf:code n }
+......\special{pdf:code Q }
+......\special{pdf:econtent}
+......\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/SimSun.ttc(0)/m/n/12.045 当
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 年
+....\TU/times(0)/m/n/12.045 /
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\hbox(12.84497+0.0)x12.84497, shifted 2.40756
+.....\glue 6.42249
+.....\hbox(0.0+0.0)x0.0, shifted -6.42249
+......\special{pdf:bcontent}
+......\special{pdf:code q }
+......\special{pdf:code 0 G }
+......\special{pdf:code 0 g }
+......\special{pdf:code 0.3985 w }
+......\hbox(0.0+0.0)x0.0
+.......\special{pdf:code q }
+.......\glue 0.0
+.......\hbox(0.0+0.0)x0.0
+........\hbox(0.0+0.0)x0.0
+.........\special{pdf:code q }
+.........\special{pdf:code 0.79701 w }
+.........\glue 0.0
+.........\glue 0.0
+.........\glue 0.0
+.........\glue 0.0
+.........\special{pdf:code q }
+.........\special{pdf:code 0.79701 w }
+.........\special{pdf:code -6.00006 -6.00006 12.00014 12.00014 re }
+.........\special{pdf:code S }
+.........\glue 0.0
+.........\special{pdf:code Q }
+.........\special{pdf:code q }
+.........\special{pdf:code q -1 0 0 -1 0 0 cm q}
+.........\special{pdf: econtent}
+.........\special{pdf: bcontent}
+.........\special{pdf:code -1 0 0 -1 0 0 cm}
+.........\special{pdf:code q}
+.........\special{pdf: econtent}
+.........\special{pdf:code 0 J [] 0 d}
+.........\special{pdf:bcolor [1]}
+.........\special{pdf:bcolor [0]}
+.........\special{pdf:btrans matrix 1.0 0.0 0.0 1.0 0.0 0.0}
+.........\hbox(0.0+0.0)x0.0
+..........\hbox(0.0+0.0)x0.0
+...........\special{pdf:code 0 G }
+...........\special{pdf:code 0 g }
+...........\hbox(0.0+0.0)x0.0
+...........\glue 0.0
+.........\special{pdf:etrans}
+.........\special{pdf:ecolor}
+.........\special{pdf:ecolor}
+.........\special{pdf: bcontent}
+.........\special{pdf:code Q Q Q}
+.........\special{pdf:code Q }
+.........\glue 0.0
+.........\glue 0.0
+.........\special{pdf:code Q }
+.......\glue 0.0
+.......\glue 0.0
+.......\special{pdf:code Q }
+.......\glue 0.0 plus 1.0fil minus 1.0fil
+......\special{pdf:code n }
+......\special{pdf:code Q }
+......\special{pdf:econtent}
+......\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/times(0)/m/n/12.045 _
+....\kern -0.0002
+....\kern 0.0002
+....\TU/times(0)/m/n/12.045 _
+....\glue 3.01125 plus 1.50562 minus 1.00374
+....\TU/SimSun.ttc(0)/m/n/12.045 年
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 以
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 后
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 ，
+....\rule(0.0+0.0)x-8.70439
+....\glue 8.70439 minus 7.24582
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 同
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 意
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 向
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 全
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 社
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 会
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 公
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 开
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 论
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 全
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 在
+....\glue(\rightskip) 0.0
+...\penalty 300
+...\glue(\baselineskip) 7.5948
+...\hbox(9.88066+1.17625)x426.79135, glue set 350.23975fil
+....\TU/SimSun.ttc(0)/m/n/12.045 线
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 浏
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 览
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 和
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 下
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 载
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 。
+....\rule(0.0+0.0)x-7.76338
+....\kern 0.00047
+....\kern -0.00047
+....\kern -0.18753
+....\kern 0.18753
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0
+...\penalty -51
+...\glue 0.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 8.97102
+...\hbox(9.92772+1.27036)x426.79135, glue set 178.59853fil
+....\hbox(8.13979+0.16466)x39.14624
+.....\glue 30.11249
+.....\glue 0.0
+.....\glue -6.02249
+.....\hbox(8.13979+0.16466)x9.03375
+......\special{color push gray 0}
+......\penalty 10000
+......\TU/times(0)/m/n/12.045 4.
+......\kern -0.0002
+......\kern 0.0002
+......\glue 0.0 plus 1.0fil
+......\special{color pop}
+.....\glue 6.02249
+....\penalty 0
+....\TU/SimSun.ttc(0)/m/n/12.045 保
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 密
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 的
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 学
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 位
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 论
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 文
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 在
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 解
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 密
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 后
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 适
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 用
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 本
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 授
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 权
+....\glue 0.0 plus 0.52307
+....\TU/SimSun.ttc(0)/m/n/12.045 书
+....\penalty 10000
+....\TU/SimSun.ttc(0)/m/n/12.045 。
+....\rule(0.0+0.0)x-7.76338
+....\kern 0.00047
+....\kern -0.00047
+....\kern -0.18753
+....\kern 0.18753
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\penalty -51
+...\glue 0.0
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 12.045
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\lineskip) 1.0
+...\hbox(43.59091+36.70901)x426.79135, glue set 170.68985fil
+....\hbox(0.0+0.0)x0.0
+....\hbox(43.59091+36.70901)x256.1015
+.....\mathon
+.....\vbox(43.59091+36.70901)x256.1015
+......\hbox(28.10486+12.0451)x256.1015
+.......\glue(\tabskip) 0.0
+.......\hbox(28.10486+12.0451)x216.76498
+........\rule(28.10486+12.0451)x0.0
+........\glue 6.0
+........\glue 0.00002
+........\glue 12.045
+........\glue 12.045
+........\hbox(9.92772+1.17625)x180.67497, glue set 120.44998fil
+.........\TU/SimSun.ttc(0)/m/n/12.045 作
+.........\glue 0.0 plus 0.52307
+.........\TU/SimSun.ttc(0)/m/n/12.045 者
+.........\glue 0.0 plus 0.52307
+.........\TU/SimSun.ttc(0)/m/n/12.045 签
+.........\glue 0.0 plus 0.52307
+.........\TU/SimSun.ttc(0)/m/n/12.045 名
+.........\penalty 10000
+.........\TU/SimSun.ttc(0)/m/n/12.045 ：
+.........\rule(0.0+0.0)x-8.7985
+.........\kern 0.00053
+.........\kern -0.00053
+.........\kern -0.99649
+.........\kern 0.99649
+.........\glue 8.7985 minus 7.29286
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil
+........\glue 6.0
+.......\glue(\tabskip) 0.0
+.......\hbox(28.10486+12.0451)x39.33652
+........\glue 6.0
+........\glue 0.00002
+........\TU/SimSun.ttc(0)/m/n/12.045 日
+........\glue 0.0 plus 0.52307
+........\TU/SimSun.ttc(0)/m/n/12.045 期
+........\penalty 10000
+........\TU/SimSun.ttc(0)/m/n/12.045 ：
+........\rule(0.0+0.0)x-8.7985
+........\kern 0.00053
+........\kern -0.00053
+........\kern -0.99649
+........\kern 0.99649
+........\glue 0.0 plus 1.0fil
+........\glue 6.0
+.......\glue(\tabskip) 0.0
+......\glue(\lineskip) 0.0
+......\hbox(28.10486+12.0451)x256.1015
+.......\glue(\tabskip) 0.0
+.......\hbox(28.10486+12.0451)x216.76498
+........\rule(28.10486+12.0451)x0.0
+........\glue 6.0
+........\glue 0.00002
+........\glue 12.045
+........\glue 12.045
+........\hbox(9.88066+1.22331)x180.67497, glue set 96.35999fil
+.........\TU/SimSun.ttc(0)/m/n/12.045 指
+.........\glue 0.0 plus 0.52307
+.........\TU/SimSun.ttc(0)/m/n/12.045 导
+.........\glue 0.0 plus 0.52307
+.........\TU/SimSun.ttc(0)/m/n/12.045 教
+.........\glue 0.0 plus 0.52307
+.........\TU/SimSun.ttc(0)/m/n/12.045 师
+.........\glue 0.0 plus 0.52307
+.........\TU/SimSun.ttc(0)/m/n/12.045 签
+.........\glue 0.0 plus 0.52307
+.........\TU/SimSun.ttc(0)/m/n/12.045 名
+.........\penalty 10000
+.........\TU/SimSun.ttc(0)/m/n/12.045 ：
+.........\rule(0.0+0.0)x-8.7985
+.........\kern 0.00053
+.........\kern -0.00053
+.........\kern -0.99649
+.........\kern 0.99649
+.........\glue 8.7985 minus 7.29286
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil
+........\glue 6.0
+.......\glue(\tabskip) 0.0
+.......\hbox(28.10486+12.0451)x39.33652
+........\glue 6.0
+........\glue 0.00002
+........\TU/SimSun.ttc(0)/m/n/12.045 日
+........\glue 0.0 plus 0.52307
+........\TU/SimSun.ttc(0)/m/n/12.045 期
+........\penalty 10000
+........\TU/SimSun.ttc(0)/m/n/12.045 ：
+........\rule(0.0+0.0)x-8.7985
+........\kern 0.00053
+........\kern -0.00053
+........\kern -0.99649
+........\kern 0.99649
+........\glue 0.0 plus 1.0fil
+........\glue 6.0
+.......\glue(\tabskip) 0.0
+.....\mathoff
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\glue -6.0
+...\glue 0.0 plus 1.0fil
+...\glue 0.0
+...\glue 0.0 plus 0.0001fil
+..\glue(\baselineskip) 22.76228
+..\hbox(0.0+0.0)x426.79135
+...\special{color push gray 0}
+...\hbox(0.0+0.0)x426.79135
+...\special{color pop}
+.\kern -710.18088
+.\hbox(0.0+0.0)x0.0
+..\kern -72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil
+...\kern -72.26999
+...\hbox(0.0+0.0)x0.0
+....\hbox(0.0+0.0)x0.0, shifted 845.04684
+.....\kern 0.0
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\kern 710.18088
+.\kern 0.0

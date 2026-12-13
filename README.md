@@ -109,17 +109,23 @@ PDF 测试需要 Bash、Make、Python 3 和 latexmk，运行时会临时修改�
 | `10-bibtex/`、`10-biblatex/` | BibTeX 顺序编码制与著者出版年制、Biber 顺序编码制的引用与文献表 |
 | `11` 至 `14` | 附录、致谢、个人简历、双面打印时的页眉页脚 |
 
-排版用例用 `\showoutput` 记录 TeX 输出的页面盒子、字体和间距。宏包升级可能
-改变这些记录。GitHub Actions 在最新的 `texlive/texlive:latest`
-容器中运行完整回归，多版本矩阵和发布流程运行 `make test-portable` 和
-`make test-pdf`。本地运行 `make test` 可同时检查完整排版基准和 PDF。
-当前排版基准来自 TeX Live 2026。MiKTeX 或其他版本的宏包可能产生不同的排版日志。
-更新排版基准前请使用与 CI 一致的镜像复核，其他环境可先运行 `make test-portable`。
+GitHub Actions 在 TeX Live 2022 至 2025 的年度镜像和 `latest` 上分别运行完整回归、
+文档编译和 9 份 PDF 编译。各版本独立执行。发布流程仍运行 `make test-portable`
+和 `make test-pdf`，本地用 `make test` 运行完整回归与 PDF 测试。
+
+排版用例通过 `\showoutput` 记录页面结构、字体和间距。各版本共用测试输入和默认
+`.tlg`（当前来自 TeX Live 2026）。只有与默认输出不同的用例才在
+`testfiles/baselines/TL年份/` 下保存同名基准。例如 TeX Live 2025 优先使用
+`testfiles/baselines/TL2025/09-main.tlg`，文件不存在时使用 `testfiles/09-main.tlg`。
+各组的用例名应保持全局唯一。CI 通过 `SUSTECH_TEXLIVE` 传入镜像标签，
+本地根据 TeX Live 版本选择基准。MiKTeX 用户可先运行 `make test-portable`。
 
 本地失败时查看 `build/test/` 或 `build/test-testfiles/config-*/` 下的差异文件。
-完整回归任务失败时，在 GitHub Actions 对应运行页面的 **Artifacts** 区域下载
-`l3build-failures-latest`（保留 14 天）。其中包含运行日志、解包日志，以及有差异的用例的
-`.diff`、编译日志和文献处理日志（如有）。若编译在生成差异前中断，先查看 `regression.log`。
+在 GitHub Actions 对应运行页面的 **Artifacts** 区域可下载各版本的诊断包，
+例如 `l3build-failures-TL2025-historic` 或 `l3build-failures-latest`（保留 14 天）。
+先检查 `regression.log`、`.diff` 和编译日志。确认版本差异符合预期后，
+将对应的 `用例名.xetex.log` 作为该年度的 `用例名.tlg`。如果与默认基准重新一致，
+删除该年度的覆盖文件。更新默认基准时使用与 `latest` 一致的环境。
 
 沿用 [ThuThesis](https://github.com/tuna/thuthesis) 的约定，用 `.tex` 作为输入。
 单独检查时，多轮编译和子目录用例需指定配置。例如：

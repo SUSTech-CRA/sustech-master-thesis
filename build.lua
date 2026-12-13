@@ -47,7 +47,26 @@ checkopts   = "-file-line-error -halt-on-error -interaction=nonstopmode"
 lvtext = ".tex"
 maxprintline = 79
 
--- 测试使用仓库自带的 fonts/，避免不同系统的字体差异影响日志比对
+-- Each historical image overrides only the cases that differ from latest.
+-- Use a private copy per config so a check never changes tracked references.
+local year = (os.getenv("SUSTECH_TEXLIVE") or ""):match("^TL(%d%d%d%d)%-historic$")
+  or (status.banner or ""):match("TeX Live (%d%d%d%d)")
+
 function checkinit_hook()
-  return cp("fonts", maindir, testdir)
+  if cp("fonts", maindir, testdir) ~= 0 then return 1 end
+  if not year then return 0 end
+  local overrides = "testfiles/baselines/TL" .. year
+  if not direxists(overrides) then return 0 end
+
+  local cases = testdir .. "/cases"
+  if mkdir(cases) ~= 0 or cp("*.tex", testfiledir, cases) ~= 0
+      or cp("*.tlg", testfiledir, cases) ~= 0 then return 1 end
+  for _, ref in ipairs(filelist(testfiledir, "*.tlg")) do
+    if fileexists(overrides .. "/" .. ref) then
+      if cp(ref, overrides, cases) ~= 0 then return 1 end
+    end
+  end
+  print("Using " .. overrides .. " with default references for other cases")
+  testfiledir = cases
+  return 0
 end
