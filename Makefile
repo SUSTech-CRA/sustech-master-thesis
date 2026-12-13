@@ -5,7 +5,7 @@ THESIS  = sustechthesis-example
 REPORT  = sustechthesis-example-report
 
 SOURCES = $(PACKAGE).ins $(PACKAGE).dtx
-CLSFILE = dtx-style.sty $(PACKAGE).cls
+CLSFILE = dtx-style.sty $(PACKAGE).cls undergraduate/$(PACKAGE)-undergraduate.cls
 
 LATEXMK = latexmk
 SHELL  := /bin/bash

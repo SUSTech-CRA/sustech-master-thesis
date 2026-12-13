@@ -32,6 +32,13 @@
 
 ## 使用
 
+### 本科毕业论文
+
+[本科模板](undergraduate/) 引自 `sustechthesis` v1.4.0，使用独立的文档类，无需修改根目录的 `sustech-setup.tex`。
+
+1. 在仓库根目录运行 `make cls` 或 `xetex sustechthesis.ins`，生成 `undergraduate/sustechthesis-undergraduate.cls`。
+2. 进入 `undergraduate/` 目录，运行 `latexmk main.tex` 编译中文示例，或运行 `latexmk main_english.tex` 编译英文示例。
+
 ### 编译前的建议
 
 1. 在撰写论文时，我们不推荐使用原有的 `sustechthesis-example.tex` 这一名称。建议将其复制一份，改为其他的名字（如 `thesis.tex` 或 `main.tex`）。需要注意，如果使用了来自 `data` 目录中的 `tex` 文件，则重命名主文件后，其顶端的 `!TeX root` 选项也需要相应修改。
@@ -87,7 +94,7 @@
 * `make cleanall`   删除示例文件的中间文件和 pdf
 * `make wordcount`  论文字数统计
 * `make doc`        生成文档
-* `make cls`        仅生成 cls 模板类文件
+* `make cls`        在根目录生成研究生文档类，在 `undergraduate/` 目录生成本科文档类
 
 ### 使用 Docker 编译
 

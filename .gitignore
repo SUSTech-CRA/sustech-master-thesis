@@ -12,6 +12,7 @@ thuthesis-ctan/
 ## generated files:
 dtx-style.sty
 *thesis.cls
+sustechthesis-undergraduate.cls
 *thesis.pdf
 /undergraduate/*.pdf
 *example*.pdf
