@@ -985,9 +985,23 @@
 %
 % \subsection{基本信息}
 %    \begin{macrocode}
+%<*undergraduate>
+ %% Copyright (C) 2018-2019 by Iydon Liang <liangiydon AT gmail.com>
+ %%
+ %% This file may be distributed and/or modified under the
+ %% conditions of the LaTeX Project Public License, either version 1.3c
+ %% of this license or (at your option) any later version.
+ %% The latest version of this license is in
+ %%    https://www.latex-project.org/lppl.txt
+ %% and version 1.3c or later is part of all distributions of LaTeX
+ %% version 2005/12/01 or later.
+ %%
+ \NeedsTeXFormat{LaTeX2e}[1999/12/01]
+ \ProvidesClass{sustechthesis-undergraduate}
+%</undergraduate>
 %<cls>\NeedsTeXFormat{LaTeX2e}[2017/04/15]
 %<cls>\ProvidesClass{sustechthesis}
-%<cls>[2026/11/14 1.3.25 Southern University of Science and Technology Thesis Template]
+%<cls|undergraduate>[2026/11/14 1.3.25 Southern University of Science and Technology Thesis Template]
 %    \end{macrocode}
 %
 % 报错
@@ -1040,7 +1054,9 @@
 \hyphenation{Thu-Thesis SUSTech-Thesis}
 \def\thuthesis{ThuThesis}
 \def\sustechthesis{SUSTechThesis}
-\def\version{1.3.25}
+%</cls>
+%<cls|undergraduate>\def\version{1.3.25}
+%<*cls>
 \RequirePackage{kvdefinekeys}
 \RequirePackage{kvsetkeys}
 \RequirePackage{kvoptions}
@@ -6495,26 +6511,12 @@ Thesis for the Degree of \degree@level@en@noun \ of \thu@degree@domain@en%
 % 本科文档类引自 \texttt{sustechthesis} v1.4.0。
 %    \begin{macrocode}
 %<*undergraduate>
- %% Copyright (C) 2018-2019 by Iydon Liang <liangiydon AT gmail.com>
- %%
- %% This file may be distributed and/or modified under the
- %% conditions of the LaTeX Project Public License, either version 1.3c
- %% of this license or (at your option) any later version.
- %% The latest version of this license is in
- %%    https://www.latex-project.org/lppl.txt
- %% and version 1.3c or later is part of all distributions of LaTeX
- %% version 2005/12/01 or later.
- %%
- \NeedsTeXFormat{LaTeX2e}[1999/12/01]
- \ProvidesClass{sustechthesis-undergraduate}
-   [2026/08/15 v1.4.0 SUSTech Thesis Template]
  \RequirePackage{ifxetex,ifluatex,ifthen}
    \ifthenelse{\boolean{xetex}\OR\boolean{luatex}}{}{
      \ClassError{sustechthesis-undergraduate}{You Should Use XeLaTeX or LuaLaTeX To Compile.}}
 
  \hyphenation{SUSTech-Thesis}
  \newcommand{\sustechthesis}{SUSTechThesis}
- \newcommand{\version}{1.4.0}
 
  \RequirePackage{kvoptions}
  \SetupKeyvalOptions{
