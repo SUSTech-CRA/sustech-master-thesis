@@ -31,7 +31,17 @@ Changelog 维护应保持最新版本在文件上面的原则，日期格式按�
 
 <!-- BODY 正文标记，请勿移除 -->
 
-## [Unreleased](https://github.com/SUSTech-CRA/sustech-master-thesis/compare/v1.3.25...HEAD)
+## [Unreleased](https://github.com/SUSTech-CRA/sustech-master-thesis/compare/v1.5.1...HEAD)
+
+## [v1.5.1](https://github.com/SUSTech-CRA/sustech-master-thesis/compare/v1.3.25...v1.5.1) - 2026-12-13
+
+### Added
+- 新增本科毕业论文 LaTeX 文档类、中英文示例和 Liii STEM 模板。`make cls` 可同时生成研究生和本科文档类，两者共用版本号（[#96](https://github.com/SUSTech-CRA/sustech-master-thesis/pull/96)）。
+
+### Changed
+- 本科和硕博模板共用宋体、黑体及 Times New Roman。全部模板包只保留一套共享字体，各独立包包含各自所需的字体。
+- 开发版和正式版分别提供本科、硕博和全部模板压缩包，并单独提供本科和硕博 PDF 预览。
+- 在 README 中补充学位论文和各类报告之间的切换方法。
 
 ## [v1.3.25](https://github.com/SUSTech-CRA/sustech-master-thesis/compare/v1.3.24...v1.3.25) - 2026-11-14
 

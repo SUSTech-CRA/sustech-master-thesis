@@ -1,4 +1,4 @@
-# 南方科技大学研究生学位论文模板 sustechthesis (SUSTech Thesis Template for Graduate Students)
+# 南方科技大学本科及研究生学位论文模板 sustechthesis (SUSTech Thesis Template)
 
 [![Actions Status](https://github.com/SUSTech-CRA/sustech-master-thesis/actions/workflows/verify-compile.yml/badge.svg)](https://github.com/SUSTech-CRA/sustech-master-thesis/actions/workflows/verify-compile.yml)
 [![GitHub downloads](https://img.shields.io/github/downloads/SUSTech-CRA/sustech-master-thesis/total)](https://github.com/SUSTech-CRA/sustech-master-thesis/releases)
@@ -7,40 +7,116 @@
 [![GitHub release](https://img.shields.io/github/v/release/SUSTech-CRA/sustech-master-thesis?&label=%E5%8F%91%E5%B8%83%E7%89%88)](https://github.com/SUSTech-CRA/sustech-master-thesis/releases/latest)
 [![GitHub pre-release](https://img.shields.io/github/v/release/SUSTech-CRA/sustech-master-thesis?include_prereleases&label=%E5%BC%80%E5%8F%91%E7%89%88-%E9%A2%84%E6%9E%84%E5%BB%BA)](https://github.com/SUSTech-CRA/sustech-master-thesis/releases/tag/dev-latest)
 
+<details>
+<summary>目录</summary>
+
+- [下载](#下载)
+- [模板结构](#模板结构) · [本科与硕博文件对照](#本科与硕博文件对照) · [共用源码与字体](#共用源码与字体)
+- [升级](#升级)
+- [使用](#使用)
+  - [本科毕业论文](#本科毕业论文) · [Liii STEM](#liii-stem-模板) · [LaTeX](#latex-模板)
+  - [硕博学位论文](#硕博学位论文) · [切换文档类型](#切换文档类型)
+  - [在线编辑器](#使用-latex-在线编辑器) · [VS Code](#使用-vs-code-编译)
+  - [Latexmk](#使用-latexmk-编译) · [Makefile](#使用-makefile-编译) · [Docker](#使用-docker-编译)
+  - [相关资料](#相关资料)
+- [更新日志](#更新日志)
+- [问题反馈](#问题反馈) · [致谢](#致谢)
+- [测试指南](TESTING.md) · [发布流程](RELEASE.md)
+
+</details>
+
 ## 下载
 
-推荐下载 **[发布版](https://github.com/SUSTech-CRA/sustech-master-thesis/releases/latest)** 或 **[开发版-预构建](https://github.com/SUSTech-CRA/sustech-master-thesis/releases/tag/dev-latest)** 的模板，里面包括模板使用说明以及示例文档：
+从 [正式版](https://github.com/SUSTech-CRA/sustech-master-thesis/releases/latest) 或 [开发版预构建](https://github.com/SUSTech-CRA/sustech-master-thesis/releases/tag/dev-latest) 的 **Assets** 中选择一个压缩包。文件名中的 `<版本>` 对应正式版标签（如 `v1.5.1`）或 `dev-build`。
 
-* 模板使用说明（**sustechthesis.pdf**）
-* 学位论文示例文档（**sustechthesis-example.tex**）
-* 报告示例文档（**sustechthesis-example-report.tex**），包括开题报告、年度考核报告、专业学位研究生实践计划
+| 适用对象 | 压缩包 | 解压后的入口 |
+| --- | --- | --- |
+| 本科 | `sustech-thesis-undergraduate-<版本>.zip` | 根目录的 `main.tex`、`main_english.tex` 或 `.tmu` 文件 |
+| 硕博 | `sustech-thesis-graduate-<版本>.zip` | `sustechthesis-example.tex` 和 `sustechthesis-example-report.tex` |
+| 全部 | `sustech-thesis-all-<版本>.zip` | 硕博模板在根目录，本科模板在 `undergraduate/` |
 
-> 注：模板使用说明尚不完善，仅供参考。主要功能在 `sustech-setup.tex` 配置文件中已有注释说明。
+三个包均已包含对应的文档类，可以直接编译。GitHub 自动生成的 Source code 压缩包不含文档类，使用源码时请先[生成类文件](#开发版)。
 
-**发布版** 包含预生成的 `cls` 模板类文件和文档。**发布版** 一般会比 **开发版-预构建** 晚更新，如急需使用最新版可以使用 **开发版-预构建**。
+如需先看排版效果，可直接下载同一页面的 PDF。中文和英文示例分别以 `-cn.pdf` 和 `-en.pdf` 结尾。
 
-开发版仅供开发者和需要使用最新功能的高级 TeX 用户使用，不提供任何保证。开发版不含 `cls` 模板类文件，如需生成请参考[升级-开发版](#开发版)。
+* 本科论文预览为 `sustechthesis-undergraduate-cn.pdf` 和 `sustechthesis-undergraduate-en.pdf`。
+* 硕博论文预览为 `sustechthesis-example-cn.pdf` 和 `sustechthesis-example-en.pdf`，另有 Biber 示例、开题报告、年度考核报告、专业学位研究生实践计划和模板说明书 `sustechthesis.pdf`。
 
-下载途径：
+开发版预构建来自 `master` 分支，示例封面显示提交哈希的前 7 位，如 `vABC1234.DEV.BUILD`。源码可从 [GitHub](https://github.com/SUSTech-CRA/sustech-master-thesis) 或 [SUSTech-Git](https://mirrors.sustech.edu.cn/git/liziwl/sustech-master-thesis) 获取。
 
-* 发布版：
-  * [GitHub Releases](https://github.com/SUSTech-CRA/sustech-master-thesis/releases/latest)：最新发布版的获取途径
-* 开发版：
-  * [预构建 Dev Build](https://github.com/SUSTech-CRA/sustech-master-thesis/releases/tag/dev-latest)：最新预构建的获取途径，根据开发版 master 分支构建
-  * [GitHub](https://github.com/SUSTech-CRA/sustech-master-thesis)：GitHub 上的源码仓库地址
-  * [SUSTech-Git](https://mirrors.sustech.edu.cn/git/liziwl/sustech-master-thesis)：南方科技大学自建 Git 服务上的源码仓库地址
+## 模板结构
+
+### 本科与硕博文件对照
+
+下表路径相对于各自的模板目录。使用源码或全部包时，本科文件在 `undergraduate/`，硕博文件在根目录。使用独立包时，从解压后的根目录查找对应一列的文件。
+
+| 用途 | 本科 | 硕博 |
+| --- | --- | --- |
+| 论文入口与章节顺序 | 中文 `main.tex`、英文 `main_english.tex` | `sustechthesis-example.tex` |
+| 报告入口 | — | `sustechthesis-example-report.tex` |
+| 题目、作者、院系和导师 | `config/info.tex` | `sustech-setup.tex` |
+| 宏包与自定义命令 | `config/preamble.tex` | `sustech-setup.tex` |
+| 正文章节 | 中文 `sections/examples/`、英文 `sections/examples_english/` | `data/` |
+| 图片与校徽 | `figures/logo/` | `figures/` |
+| 参考文献 | `references.bib` | `ref/refs.bib`、`ref/appendix.bib` |
+| 文献样式 | 在 `config/preamble.tex` 中配置 | `sustechthesis-*.bst` 或在 `sustech-setup.tex` 中配置 |
+| LaTeX 文档类 | `sustechthesis-undergraduate.cls` | `sustechthesis.cls` |
+| Liii STEM 模板 | `SUSTech-thesis-undergraduate-v20260308.tmu` | — |
+| 编译脚本与配置 | `Makefile`、`latexmkrc` | `Makefile`、`latexmkrc` |
+
+两套模板的 `Makefile` 和 `latexmkrc` 各自独立。请按 [Makefile](#使用-makefile-编译) 或 [Latexmk](#使用-latexmk-编译) 表格中的目录运行命令。
+
+### 共用源码与字体
+
+以下路径相对于仓库或全部包的根目录。两个独立包均在根目录的 `fonts/` 中提供各自所需的字体。
+
+| 适用范围 | 文件 | 用途 |
+| --- | --- | --- |
+| 本科和硕博共用 | `sustechthesis.dtx`、`sustechthesis.ins` | 前者包含两套文档类的实现，后者将它们提取到各自的模板目录 |
+| 本科和硕博共用 | `fonts/SimSun.ttc`、`fonts/SimHei.ttf`、`fonts/times*.ttf` | 宋体、黑体和 Times New Roman |
+| 仅本科 | `fonts/SimSunB.ttf` | 宋体缺字时使用的扩展汉字字体 |
+| 仅硕博 | `fonts/SimKai.ttf`、`fonts/SimFang.ttf` | 楷体和仿宋 |
+| 仅硕博 | `fonts/arial*.ttf`、`fonts/cour*.ttf`、`fonts/CambriaMath.otf` | Arial、Courier New 和 Cambria Math |
+
+## 升级
+
+### 发布版
+
+下载对应的发布包，保留自己的论文正文和配置文件。升级时同步更新包根目录的 `fonts/`。旧版本科包中 `fonts/times/` 下的四个字体已移到 `fonts/`，请以新包的目录结构和文件名大小写为准。
+
+* 本科 LaTeX 模板更新 `main.tex` 所在目录中的 `sustechthesis-undergraduate.cls`。
+* 硕博模板更新根目录的 `sustechthesis.dtx`、`sustechthesis.ins` 和 `sustechthesis.cls`。
+* 使用全部模板包时，按上述目录分别更新。
+
+### 开发版
+
+克隆仓库或下载源码后，在根目录运行 `make cls` 或 `xetex sustechthesis.ins`，生成[两份文档类](#本科与硕博文件对照)。
 
 ## 使用
 
-### 编译前的建议
+编译和清理命令见 [Latexmk](#使用-latexmk-编译) 或 [Makefile](#使用-makefile-编译)。
 
-1. 在撰写论文时，我们不推荐使用原有的 `sustechthesis-example.tex` 这一名称。建议将其复制一份，改为其他的名字（如 `thesis.tex` 或 `main.tex`）。需要注意，如果使用了来自 `data` 目录中的 `tex` 文件，则重命名主文件后，其顶端的 `!TeX root` 选项也需要相应修改。
-2. 需要注意，如果更改了主文件的名称，则需要修改 `Makefile` 顶端的 `THESIS` 变量定义；或修改 `latexmk` 命令后的参数。
-3. 如果出现中文字体找不到的编译错误或期望与 Windows 下编译的字体一致，可以设置 `font` 和 `cjk-font` 参数 为 `external`，导入包内字体。
-4. ⚠️ 提交最终正式版本时，需要确保所有字体选择正确且被正确嵌入，以满足《规定》：
-   * Windows 中无需特别设定。其他系统（包括在线编辑器）设置 `font` 和 `cjk-font` 参数 为 `external`。
+### 本科毕业论文
 
-### 切换文档类型
+[本科模板](undergraduate/) 引自 [sustechthesis v1.4.0](https://github.com/iydon/sustechthesis/tree/v1.4.0)。请参阅南科大教学工作部[毕业论文页面](https://tao.sustech.edu.cn/xueshengfuwu/biyelunwen/)中的《南方科技大学本科生毕业设计论文撰写规范》和中英文样例。排版要求以学校发布的撰写规范为准。
+
+#### Liii STEM 模板
+
+安装 [Liii STEM](https://www.liiistem.cn/install.html) 后，打开 [`SUSTech-thesis-undergraduate-v20260308.tmu`](undergraduate/SUSTech-thesis-undergraduate-v20260308.tmu) 即可编辑论文，并在软件内直接导出 PDF。
+
+详细操作请参考 [Liii STEM 官方文档](https://liiistem.cn/docs/welcome.html)。如遇问题，可加入[南科大墨干/Liii STEM 社区（QQ群 775378763）](https://qm.qq.com/q/uY6BssNdkW) 反馈。
+
+#### LaTeX 模板
+
+本科模板使用 XeLaTeX 和 Biber。请按[文件对照表](#本科与硕博文件对照)中的本科一列填写论文信息、编辑章节。源码和全部包共用根目录的 `fonts/`，请保留目录结构。在线编辑时建议上传本科独立包。
+
+### 硕博学位论文
+
+在 `sustech-setup.tex` 中填写论文信息，在 `data/` 中编辑章节。建议将 `sustechthesis-example.tex` 复制为自己的主文档，例如 `thesis.tex`。重命名后，请同步更新章节文件中的 `!TeX root`，以及 Makefile 的 `THESIS` 变量或 Latexmk 命令中的文件名。
+
+在非 Windows 系统、在线编辑器或系统缺少字体时，将主文档的 `font` 和 `cjk-font` 设为 `external`，使用包内字体。提交前请确认 PDF 中的字体已正确嵌入。
+
+#### 切换文档类型
 
 模板默认生成南科大学位论文。如需生成报告，修改 `sustech-setup.tex` 中 `\thusetup{...}` 里的 `type` 参数：
 
@@ -61,95 +137,61 @@
 * 实践计划需要额外填写 `industrial-supervisor`（业界导师）及其英文 `industrial-supervisor*`；培养层次 `training-level` 默认按 `degree` 显示“硕士”或“博士”，一般无需设置。
 
 ### 使用 LaTeX 在线编辑器
-* 使用 [南科大 ShareLaTeX](https://sharelatex.cra.ac.cn/)（[校外地址](https://sharelatex-ext.cra.ac.cn/login)），使用方式与Overleaf相同，上传 zip 压缩包后，更改编译器为 `XeLaTeX`，并在主文档的头部 `\documentclass[degree=master,language=english,cjk-font=external]` 设置 `cjk-font` 参数 为 `external`。
-* 使用 [LoongTeX](https://www.loongtex.com/)，上传 zip 压缩包后，选择编译的主文档，并将编译选项设置为 `XeLaTeX`。
-* 使用 [TeXPage](https://www.texpage.com/)，上传 zip 压缩包后，选择编译的主文档，并将编译选项设置为 `XeLaTeX`。
-* 使用 [Overleaf](https://www.overleaf.com/)（需要科学上网保证稳定使用），上传 zip 压缩包后，更改编译器为 `XeLaTeX`
-  * ⚠️ 由于Overleaf将免费账户的超时时间缩短到20秒，而本项目的常规编译时间为30秒以上，因此如果您在使用免费账户，可能无法成功完成项目的编译。[Overleaf官方声明](https://www.overleaf.com/blog/changes-to-free-compile-timeouts-and-servers)
 
-### 使用 [VSCode](https://code.visualstudio.com/) + [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop)
+将对应的独立包上传到 [南科大 ShareLaTeX](https://sharelatex.cra.ac.cn/)（[校外地址](https://sharelatex-ext.cra.ac.cn/login)）、[LoongTeX](https://www.loongtex.com/)、[TeXPage](https://www.texpage.com/) 或 [Overleaf](https://www.overleaf.com/)，选择[下载表格](#下载)中的主文档，并将编译器设为 XeLaTeX。使用 Overleaf 免费账户时请留意[编译超时限制](https://www.overleaf.com/blog/changes-to-free-compile-timeouts-and-servers)。
 
-本项目已内置 VSCode 项目配置：
-* `latexmk for sustechthesis`：使用 `latexmk` 生成学位论文示例文档 sustechthesis-example.pdf
-* `build cls (sustechthesis style file)`：生成 cls 文件，仅供开发者使用。**发布版** 或 **开发版-预构建** 已包含 cls 文件，无需自行生成
+### 使用 VS Code 编译
 
-### 使用 Latexmk（Windows / Linux / macOS）
-1. `latexmk sustechthesis-example.tex` 生成学位论文示例文档 sustechthesis-example.pdf；
-2. `latexmk sustechthesis-example-report.tex` 生成报告示例文档 sustechthesis-example-report.pdf；
-3. `latexmk sustechthesis.dtx` 生成说明文档 sustechthesis.pdf；
-4. `latexmk -c` 清理编译生成的辅助文件；
+在 [VS Code](https://code.visualstudio.com/) 中安装 [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop)，打开仓库根目录。首次使用源码时，先运行 `build cls (sustechthesis style file)`，随后打开主文档，选择 `latexmk for sustechthesis` 编译。
+
+### 使用 Latexmk 编译
+
+Windows、Linux 和 macOS 均可使用下列命令。直接编译源码前，请先[生成文档类](#开发版)。
+
+| 用途 | 常用命令 | 运行目录 |
+| --- | --- | --- |
+| 硕博论文 | `latexmk sustechthesis-example.tex` | 根目录 |
+| 本科中文论文 | `latexmk main.tex` | 本科模板目录 |
+| 本科英文论文 | `latexmk main_english.tex` | 本科模板目录 |
+| 本科中英文论文 | `latexmk main.tex main_english.tex` | 本科模板目录 |
+| 硕博报告 | `latexmk sustechthesis-example-report.tex` | 根目录 |
+| 模板说明书 | `latexmk sustechthesis.dtx` | 根目录 |
+| 清理中间文件，保留 PDF | `latexmk -c` | 对应模板目录 |
+| 同时删除编译生成的 PDF | `latexmk -C` | 对应模板目录 |
+
+默认生成与入口文件同名的 PDF。清理单个文档时，在命令后指定入口文件，例如 `latexmk -c main.tex` 或 `latexmk -c sustechthesis-example.tex`。
 
 ### 使用 Makefile 编译
-* `make thesis`     生成论文
-* `make report`     生成报告
-* `make all`        生成论文，与 `make thesis` 等效
-* `make clean`      删除示例文件的中间文件（不含 pdf）
-* `make cleanall`   删除示例文件的中间文件和 pdf
-* `make wordcount`  论文字数统计
-* `make doc`        生成文档，也可用 `l3build doc` 在 `build/doc/` 中编译并将生成的 `sustechthesis.pdf` 复制到仓库根目录
-* `make cls`        仅生成 cls 模板类文件
-* `make test` 依次运行日志回归测试和 PDF 编译测试
-* `make test-regression` 仅运行日志回归测试，等价于 `l3build check`
-* `make test-portable` 运行跨版本的配置、编号、报告字段和版面尺寸检查
-* `make test-pdf` 仅编译中英文论文、Biber 论文和三类中英文报告，结果保存在 `public-test/`
 
-### 维护回归测试
+使用源码时，Make 会自动生成文档类。根目录默认编译硕博论文，本科模板目录默认编译中英文论文。
 
-在仓库根目录运行 `l3build check`。测试从 `sustechthesis.dtx` 提取模板类，
-用 XeLaTeX 和仓库内的字体编译各用例，并与同名的 `.tlg` 基准比较。
-完整检查还需要 BibTeX、Biber 和 biblatex-gb7714-2015。
-PDF 测试需要 Bash、Make、Python 3 和 latexmk，运行时会临时修改示例文件。
+| 用途 | 仓库或全部包根目录 | 本科模板目录 |
+| --- | --- | --- |
+| 硕博论文（根目录默认） | `make`、`make graduate` 或 `make thesis` | — |
+| 本科中英文论文 | `make undergraduate` | `make` 或 `make thesis` |
+| 本科中文论文 | `make undergraduate-cn` | `make cn` |
+| 本科英文论文 | `make undergraduate-en` | `make en` |
+| 编译并打开本科中英文论文 | — | `make viewthesis` |
+| 仅清理本科中间文件 | `make clean-undergraduate` | `make clean` |
+| 同时删除本科编译生成的 PDF | `make cleanall-undergraduate` | `make cleanall` |
 
-| 用例 | 检查内容 |
-| --- | --- |
-| `thesis`、`english`、`reports`、`layout` | 默认选项、语言、报告字段、跨章编号、字号、行距、页边距、页码 |
-| `01-title-page/` | 硕博论文、中英文、学术和专业学位封面，三类报告封面 |
-| `02` 至 `05` | 评阅人及答辩委员会、中英文原创性声明与授权说明、中英文摘要和关键词 |
-| `06` 至 `09` | 目录、图表清单、符号表、章节、脚注、公式与图表交叉引用 |
-| `10-bibtex/`、`10-biblatex/` | BibTeX 顺序编码制与著者出版年制、Biber 顺序编码制的引用与文献表 |
-| `11` 至 `14` | 附录、致谢、个人简历、双面打印时的页眉页脚 |
+以下命令在根目录运行。硕博独立包只提供硕博相关功能。
 
-GitHub Actions 在 TeX Live 2022 至 2025 的年度镜像和 `latest` 上分别运行完整回归、
-文档编译和 9 份 PDF 编译。各版本独立执行。发布流程仍运行 `make test-portable`
-和 `make test-pdf`，本地用 `make test` 运行完整回归与 PDF 测试。
+| 用途 | 常用命令 | 其他写法 |
+| --- | --- | --- |
+| 全部论文示例（含本科和硕博） | `make all` | |
+| 说明书和全部论文示例（含本科和硕博） | `make all-dev` | `make doc all` |
+| 硕博报告 | `make report` | |
+| 模板说明书 | `make doc` | `l3build doc` |
+| 说明书和硕博论文 | `make doc graduate` | `make doc thesis` |
+| 生成本科和硕博文档类 | `make cls` | `xetex sustechthesis.ins` |
+| 统计硕博论文字数 | `make wordcount` | |
+| 硕博论文、Biber 示例和报告预览 | `make graduate-previews` | |
+| 本科中英文论文预览 | `make undergraduate-previews` | |
+| 清理中间文件，保留 PDF | `make clean` | |
+| 同时删除生成的 PDF、文档类和发布产物 | `make cleanall` | |
 
-排版用例通过 `\showoutput` 记录页面结构、字体和间距。各版本共用测试输入和默认
-`.tlg`（当前来自 TeX Live 2026）。只有与默认输出不同的用例才在
-`testfiles/baselines/TL年份/` 下保存同名基准。例如 TeX Live 2025 优先使用
-`testfiles/baselines/TL2025/09-main.tlg`，文件不存在时使用 `testfiles/09-main.tlg`。
-各组的用例名应保持全局唯一。CI 通过 `SUSTECH_TEXLIVE` 传入镜像标签，
-本地根据 TeX Live 版本选择基准。MiKTeX 用户可先运行 `make test-portable`。
-
-本地失败时查看 `build/test/` 或 `build/test-testfiles/config-*/` 下的差异文件。
-在 GitHub Actions 对应运行页面的 **Artifacts** 区域可下载各版本的诊断包，
-例如 `l3build-failures-TL2025-historic` 或 `l3build-failures-latest`（保留 14 天）。
-先检查 `regression.log`、`.diff` 和编译日志。确认版本差异符合预期后，
-将对应的 `用例名.xetex.log` 作为该年度的 `用例名.tlg`。如果与默认基准重新一致，
-删除该年度的覆盖文件。更新默认基准时使用与 `latest` 一致的环境。
-
-沿用 [ThuThesis](https://github.com/tuna/thuthesis) 的约定，用 `.tex` 作为输入。
-单独检查时，多轮编译和子目录用例需指定配置。例如：
-
-```sh
-l3build check layout
-l3build check -c testfiles/config-title-page 01-title-page-master-academic-chinese
-l3build check -c testfiles/config-crossref 07-figures-tables
-l3build check -c testfiles/config-bibtex 10-bibtex-author-year
-l3build check -c testfiles/config-biblatex 10-biblatex-numeric
-```
-
-新增用例时，可参照 `testfiles/layout.tex` 用 `\TYPE` 输出具体数值，或参照
-`testfiles/14-page-style.tex` 记录整页排版。确认变更符合预期后，将上面对应命令的
-`check` 换成 `save` 更新单个基准。审阅差异，重新运行 `l3build check`，并将输入和基准一起提交。
-
-也可以使用 Bash 脚本自动选择配置。无参数或传入 `all` 会重写所有基准，
-建议优先指定单个用例或分组。可选分组有 `main`、`title-page`、`crossref`、`bibtex` 和 `biblatex`。
-
-```sh
-bash testfiles/save.sh 09-main
-bash testfiles/save.sh title-page
-bash testfiles/save.sh all
-```
+报告需单独编译。两组预览 PDF 均保存在 `public-test/`。`l3build doc` 在 `build/doc/` 中编译说明书，再将 `sustechthesis.pdf` 复制到根目录。
 
 ### 使用 Docker 编译
 
@@ -192,43 +234,11 @@ docker run -it --rm \
   - P3: LaTeX 入门及本地环境搭建指南，时长07:58
 - [模板使用培训材料（PDF）](https://github.com/SUSTech-CRA/latex-talk-master)
 
-## 模板结构
-
-### 文档内容
-* `sustech-setup.tex` 示例文档基本配置（论文标题、作者等元数据）
-* `sustechthesis-example.tex` 学位论文示例文档
-* `sustechthesis-example-report.tex` 报告示例文档，包括开题报告，年度考核报告，专业学位研究生实践计划
-* `data/` 示例文档章节具体内容
-* `figures/` 示例文档图片目录
-* `ref/` 示例文档参考文献目录
-
-### 样式控制
-* `sustechthesis.cls` 模板类文件，由同名 dtx 文件和 ins 文件生成（开发版不含，运行时生成）
-* `sustechthesis-*.bst` BIBTEX 参考文献表样式文件
-
-### 编译脚本
-* `Makefile` 构建脚本
-* `latexmkrc` latexmk 配置文件
-
-## 升级
-
-### 发布版
-
-下载发布版的 zip 包，复制其中的 `sustechthesis.*` 开头的文件，覆盖现有项目内的旧文件即可（必须包括 `dtx`、`ins`、`cls`）。
-
-### 开发版
-
-从 GitHub clone 项目源码或下载源码 zip 包，在项目目录下执行以下命令生成 `sustechthesis.cls` 等模板文件：
-
-```shell
-xetex sustechthesis.ins
-```
-
 ## 更新日志
 
 每个版本的详细更新日志，请见 [CHANGELOG.md](CHANGELOG.md)。模板使用说明（sustechthesis.pdf）中也包含了这一内容。
 
-维护者发布正式版本时，请遵循 [RELEASE.md](RELEASE.md) 中的流程。
+发布正式版本前，请参阅[发布流程](RELEASE.md)。
 
 ## 问题反馈
 

@@ -26,7 +26,7 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Check all regression cases
+      - name: Check graduate regression cases
         env:
           SUSTECH_TEXLIVE: ${{ matrix.texlive }}
         shell: bash
@@ -62,8 +62,11 @@ jobs:
       - name: Meta-data normalization
         run: python test/update-dist.py --dev --sha ${GITHUB_SHA}
 
-      - name: run texlive docker container
-        run: make doc test-pdf
+      - name: Build documentation and graduate examples
+        run: make doc graduate-previews
+
+      - name: Build Chinese and English undergraduate examples
+        run: make undergraduate-previews
 
       - name: Publish PDF as actions assets
         uses: actions/upload-artifact@v7

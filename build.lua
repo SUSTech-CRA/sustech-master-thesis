@@ -27,6 +27,7 @@ excludetests = {
 }
 
 unpackexe  = "xetex"
+unpackopts = [["\def\graduateonly{}\input"]]
 typesetexe = "xelatex"
 typesetruns = 4 -- Stabilize index hyperlinks after makeindex.
 typesetopts = "-shell-escape -file-line-error -halt-on-error -interaction=nonstopmode"

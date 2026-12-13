@@ -6,6 +6,10 @@ REPORT  = sustechthesis-example-report
 
 SOURCES = $(PACKAGE).ins $(PACKAGE).dtx
 CLSFILE = dtx-style.sty $(PACKAGE).cls
+ifneq ($(wildcard undergraduate/main.tex),)
+CLSFILE += undergraduate/$(PACKAGE)-undergraduate.cls
+endif
+VERSION ?= dev-build
 
 LATEXMK = latexmk
 SHELL  := /bin/bash
@@ -18,12 +22,15 @@ else
 	RM = rm -f
 endif
 
-.PHONY: all all-dev clean cleanall thesis viewthesis report viewreport dist dist-github doc viewdoc cls test test-pdf test-regression test-portable wordcount FORCE_MAKE
+.PHONY: all all-dev clean cleanall clean-graduate graduate thesis viewthesis report viewreport dist dist-github graduate-previews undergraduate-previews doc viewdoc cls test test-pdf test-regression test-portable wordcount FORCE_MAKE
 
-thesis: $(THESIS).pdf
+.DEFAULT_GOAL := graduate
+
+graduate: $(THESIS).pdf
+thesis: graduate
 report: $(REPORT).pdf
 
-all: thesis
+all: graduate
 
 all-dev: doc all
 
@@ -34,12 +41,36 @@ $(CLSFILE): $(SOURCES)
 
 doc: $(PACKAGE).pdf
 
-dist-github: doc thesis test-portable test-pdf clean
+ifneq ($(wildcard undergraduate/Makefile),)
+all: undergraduate
+
+.PHONY: undergraduate undergraduate-cn undergraduate-en clean-undergraduate cleanall-undergraduate
+undergraduate: undergraduate-cn undergraduate-en
+undergraduate-cn undergraduate-en: cls
+	$(MAKE) -C undergraduate $(@:undergraduate-%=%)
+
+clean-undergraduate cleanall-undergraduate:
+	$(MAKE) -C undergraduate $(@:%-undergraduate=%)
+
+clean: clean-undergraduate
+cleanall: cleanall-undergraduate
+endif
+
+# CI and releases share these PDF builds. Only graduate templates use l3build.
+graduate-previews: cls
+	bash test/test.sh
+
+undergraduate-previews: cls
+	mkdir -p public-test undergraduate/build/release-cn undergraduate/build/release-en
+	cd undergraduate && $(LATEXMK) -outdir=build/release-cn main.tex
+	cd undergraduate && $(LATEXMK) -outdir=build/release-en main_english.tex
+	cp undergraduate/build/release-cn/main.pdf public-test/$(PACKAGE)-undergraduate-cn.pdf
+	cp undergraduate/build/release-en/main_english.pdf public-test/$(PACKAGE)-undergraduate-en.pdf
+
+dist-github: doc thesis test-portable graduate-previews clean undergraduate-previews
 
 dist: dist-github
-	rm -rf dist/
-	mkdir -p dist/
-	zip -r dist/sustech-thesis-dev-build.zip . -x *.git* /*node_modules/* .editorconfig *dist/*
+	python3 test/package-release.py "$(VERSION)"
 
 $(PACKAGE).pdf: cls FORCE_MAKE
 	$(LATEXMK) $(PACKAGE).dtx
@@ -59,7 +90,7 @@ viewthesis: thesis
 viewreport: report
 	$(LATEXMK) -pv $(REPORT)
 
-test: test-regression test-pdf
+test: test-regression graduate-previews
 
 test-regression:
 	l3build check
@@ -68,17 +99,19 @@ test-regression:
 test-portable:
 	l3build check thesis english reports layout
 
-test-pdf: cls FORCE_MAKE
-	bash test/test.sh
+# Backward compatibility for existing scripts.
+test-pdf: graduate-previews
 
-clean:
+clean: clean-graduate
+
+clean-graduate:
 	l3build clean
 	$(LATEXMK) -c $(PACKAGE).dtx $(THESIS) $(REPORT)
 	-@$(RM) -rf *.aux *.bbl *.blg
 	-@$(RM) -rf _minted-*
 	-@$(RM) -rf *~ *_markdown_* *.markdown.*
 
-cleanall: clean
+cleanall: clean-graduate
 	-@$(RM) $(CLSFILE)
 	-@$(RM) -rf public-test dist
 	-@$(RM) $(PACKAGE).pdf $(THESIS).pdf $(REPORT).pdf
